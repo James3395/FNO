@@ -1,0 +1,22 @@
+{
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "metric": "centred_p_mean",
+  "full_mean": 0.14,
+  "fusion_coord_mean_per_seed": [
+    0.1203,
+    0.1172,
+    0.1208
+  ],
+  "delta_full_minus_fusioncoord": 0.0206,
+  "ci95": [
+    0.0183,
+    0.0228
+  ],
+  "ci_excludes_zero": true,
+  "verdict": "negative result robust across 3 seeds (feature gate not superior on centred-p)",
+  "seed_perturbation": "per-sample independent"
+}

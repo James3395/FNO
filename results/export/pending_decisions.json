@@ -1,0 +1,208 @@
+{
+  "created_at_utc": "2026-11-28T15:21:53.362290+00:00",
+  "items": [
+    {
+      "id": "E09_TEST_UY_RANGE",
+      "status": "evidence_complete_pending_author_admin_signoff",
+      "conflict": "legacy recomputed table: -32.0 to 32.0; per-sample records: -37.26 to 36.46",
+      "rescan_result": {
+        "n_files": 90,
+        "parsed_Uy_range": [
+          -37.26,
+          36.46
+        ],
+        "stored_Uy_range": [
+          -37.262761430781396,
+          36.465075047224616
+        ],
+        "max_abs_dUx": 0.00992380338615817,
+        "max_abs_dUy": 0.009998153014212252,
+        "legacy_table1_test_Uy_range": [
+          -32.0,
+          32.0
+        ],
+        "per_sample_records_Uy_range": [
+          -37.26,
+          36.46
+        ],
+        "recommended_range": [
+          -37.26,
+          36.46
+        ],
+        "recommendation": "use -37.26 to 36.46 m/s; direct NPZ channel rescan validates the per-sample records and rejects the legacy -32.0 to 32.0 row",
+        "status": "evidence_complete_pending_author_admin_signoff"
+      },
+      "evidence_files": [
+        "e09_uy_rescan.csv",
+        "e09_uy_resolution.json",
+        "test_meta.csv"
+      ],
+      "recommended_decision": "adopt -37.26 to 36.46 m/s"
+    },
+    {
+      "id": "E07_NATIVE_CENTRED_PIPELINE",
+      "status": "data_complete_pending_author_admin_signoff",
+      "conflict": "legacy native centred 0.129/0.099 versus per-sample native centred about 0.140/0.108",
+      "resolution_data": {
+        "selected_pipeline": "one unified physical-field pipeline for native 128 and zero-shot 64; per-sample fluid-mean removal; masked relative L2; near-wall <=5 px; high-pass cutoff 12",
+        "legacy_native_centred": {
+          "p_cent_mean": 0.129,
+          "p_cent_median": 0.099
+        },
+        "legacy_zero64_centred": {
+          "p_cent_mean": 0.165,
+          "p_cent_median": 0.125
+        },
+        "current": {
+          "seed_0": {
+            "native_128": {
+              "p_cent_mean": 0.1399999998923805,
+              "p_cent_median": 0.11025568470358849
+            },
+            "zero_shot_64": {
+              "p_cent_mean": 0.2430844720866945,
+              "p_cent_median": 0.2179531306028366
+            }
+          },
+          "seed_1": {
+            "native_128": {
+              "p_cent_mean": 0.12469999533560541,
+              "p_cent_median": 0.09560995921492577
+            },
+            "zero_shot_64": {
+              "p_cent_mean": 0.22727979959713088,
+              "p_cent_median": 0.1981411725282669
+            }
+          },
+          "seed_2": {
+            "native_128": {
+              "p_cent_mean": 0.13540001722673575,
+              "p_cent_median": 0.10660379007458687
+            },
+            "zero_shot_64": {
+              "p_cent_mean": 0.23899169125490718,
+              "p_cent_median": 0.21421264857053757
+            }
+          }
+        },
+        "per_sample_files": [
+          "seed_0_e07_64cols.csv",
+          "seed_1_e07_64cols.csv",
+          "seed_2_e07_64cols.csv"
+        ],
+        "column_count_per_file": 64,
+        "column_layout": {
+          "metadata": [
+            "file",
+            "airfoil",
+            "velocity",
+            "aoa",
+            "speed",
+            "alpha_deg",
+            "shear"
+          ],
+          "native_128_metrics": [
+            "rel_l2_p",
+            "rel_l2_u",
+            "rel_l2_v",
+            "rel_l2_mean",
+            "rel_l2_p_centered",
+            "div_pred",
+            "div_pred_near",
+            "div_pred_bulk",
+            "div_ref",
+            "div_ref_near",
+            "div_ref_bulk",
+            "rel_l2_p_near",
+            "rel_l2_p_bulk",
+            "rel_l2_p_hf",
+            "rel_grad_p",
+            "rel_l2_u_near",
+            "rel_l2_u_bulk",
+            "rel_l2_u_hf",
+            "rel_grad_u",
+            "rel_l2_v_near",
+            "rel_l2_v_bulk",
+            "rel_l2_v_hf",
+            "rel_grad_v",
+            "rel_l2_p_centered_near",
+            "rel_l2_p_centered_bulk"
+          ],
+          "zero_shot_64_metrics": [
+            "z64_rel_l2_p",
+            "z64_rel_l2_u",
+            "z64_rel_l2_v",
+            "z64_rel_l2_mean",
+            "z64_rel_l2_p_centered",
+            "z64_div_pred",
+            "z64_div_pred_near",
+            "z64_div_pred_bulk",
+            "z64_div_ref",
+            "z64_div_ref_near",
+            "z64_div_ref_bulk",
+            "z64_rel_l2_p_near",
+            "z64_rel_l2_p_bulk",
+            "z64_rel_l2_p_hf",
+            "z64_rel_grad_p",
+            "z64_rel_l2_u_near",
+            "z64_rel_l2_u_bulk",
+            "z64_rel_l2_u_hf",
+            "z64_rel_grad_u",
+            "z64_rel_l2_v_near",
+            "z64_rel_l2_v_bulk",
+            "z64_rel_l2_v_hf",
+            "z64_rel_grad_v",
+            "z64_rel_l2_p_centered_near",
+            "z64_rel_l2_p_centered_bulk"
+          ],
+          "native_forces": [
+            "CL_true",
+            "CL_pred",
+            "CD_true",
+            "CD_pred",
+            "chord_px",
+            "closure_x",
+            "closure_y"
+          ]
+        },
+        "status": "data_complete_pending_author_admin_signoff",
+        "recommendation": "use current unified pipeline; do not mix legacy native centred values with current per-sample values"
+      },
+      "evidence_files": [
+        "e07_pipeline_resolution.json",
+        "seed_0_e07_64cols.csv",
+        "seed_1_e07_64cols.csv",
+        "seed_2_e07_64cols.csv"
+      ],
+      "recommended_decision": "use the unified current pipeline and regenerate all dependent tables/figures from it"
+    },
+    {
+      "id": "R2_M8_AIRFOIL_PARTITION_ENUMERATION",
+      "status": "data_complete_pending_author_admin_signoff",
+      "conflict": "previous manifest exposed test airfoils and partition totals but not a direct train/val airfoil-to-partition table",
+      "resolution_data": {
+        "sample_counts": {
+          "train": 51133,
+          "val": 2697,
+          "test": 90
+        },
+        "airfoil_counts": {
+          "train": 1410,
+          "val": 74,
+          "test": 30
+        },
+        "matches_previous_split_manifest": {
+          "train": true,
+          "val": true,
+          "test": true
+        }
+      },
+      "evidence_files": [
+        "airfoil_partitions.csv",
+        "sample_partitions.csv",
+        "split_enumeration.json"
+      ],
+      "recommended_decision": "accept the enumeration as the split evidence; retain the parser grouping note for hybrid cases"
+    }
+  ]
+}

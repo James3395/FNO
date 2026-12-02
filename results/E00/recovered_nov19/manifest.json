@@ -1,0 +1,175 @@
+{
+  "run_dir": "/root/autodl-tmp/FNO_Airfoil/outputs/output_20261119_103253_main",
+  "project_root": "/root/autodl-tmp/FNO_Airfoil",
+  "started_at": "2026-11-19T10:32:53",
+  "finished_at": "2026-11-19T14:24:42",
+  "elapsed_sec": 13909.1,
+  "status": "success",
+  "message": "训练完成，最优 val_relL2=0.19886",
+  "notes": [],
+  "n_files": 20,
+  "total_bytes": 3586015224,
+  "total_size": "3.3 GB",
+  "files": [
+    {
+      "path": "checkpoints/best.pth",
+      "absolute": "/root/autodl-tmp/FNO_Airfoil/outputs/output_20261119_103253_main/checkpoints/best.pth",
+      "size_bytes": 1789523997,
+      "size": "1.7 GB",
+      "desc": "验证集最优权重",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "checkpoints/final.pth",
+      "absolute": "/root/autodl-tmp/FNO_Airfoil/outputs/output_20261119_103253_main/checkpoints/final.pth",
+      "size_bytes": 1789526003,
+      "size": "1.7 GB",
+      "desc": "最后一个 epoch 的权重",
+      "kind": "checkpoint"
+    },
+    {
+      "path": "config_resolved.yaml",
+      "absolute": "/root/autodl-tmp/FNO_Airfoil/outputs/output_20261119_103253_main/config_resolved.yaml",
+      "size_bytes": 1392,
+      "size": "1.4 KB",
+      "desc": "本次运行实际生效的完整配置",
+      "kind": "config"
+    },
+    {
+      "path": "figures/train_progress/epoch_000.png",
+      "absolute": "/root/autodl-tmp/FNO_Airfoil/outputs/output_20261119_103253_main/figures/train_progress/epoch_000.png",
+      "size_bytes": 515303,
+      "size": "503.2 KB",
+      "desc": "",
+      "kind": "figure"
+    },
+    {
+      "path": "figures/train_progress/epoch_005.png",
+      "absolute": "/root/autodl-tmp/FNO_Airfoil/outputs/output_20261119_103253_main/figures/train_progress/epoch_005.png",
+      "size_bytes": 519520,
+      "size": "507.3 KB",
+      "desc": "",
+      "kind": "figure"
+    },
+    {
+      "path": "figures/train_progress/epoch_010.png",
+      "absolute": "/root/autodl-tmp/FNO_Airfoil/outputs/output_20261119_103253_main/figures/train_progress/epoch_010.png",
+      "size_bytes": 511313,
+      "size": "499.3 KB",
+      "desc": "",
+      "kind": "figure"
+    },
+    {
+      "path": "figures/train_progress/epoch_015.png",
+      "absolute": "/root/autodl-tmp/FNO_Airfoil/outputs/output_20261119_103253_main/figures/train_progress/epoch_015.png",
+      "size_bytes": 511927,
+      "size": "499.9 KB",
+      "desc": "",
+      "kind": "figure"
+    },
+    {
+      "path": "figures/train_progress/epoch_020.png",
+      "absolute": "/root/autodl-tmp/FNO_Airfoil/outputs/output_20261119_103253_main/figures/train_progress/epoch_020.png",
+      "size_bytes": 500496,
+      "size": "488.8 KB",
+      "desc": "",
+      "kind": "figure"
+    },
+    {
+      "path": "figures/train_progress/epoch_025.png",
+      "absolute": "/root/autodl-tmp/FNO_Airfoil/outputs/output_20261119_103253_main/figures/train_progress/epoch_025.png",
+      "size_bytes": 515790,
+      "size": "503.7 KB",
+      "desc": "",
+      "kind": "figure"
+    },
+    {
+      "path": "figures/train_progress/epoch_030.png",
+      "absolute": "/root/autodl-tmp/FNO_Airfoil/outputs/output_20261119_103253_main/figures/train_progress/epoch_030.png",
+      "size_bytes": 487240,
+      "size": "475.8 KB",
+      "desc": "",
+      "kind": "figure"
+    },
+    {
+      "path": "figures/train_progress/epoch_035.png",
+      "absolute": "/root/autodl-tmp/FNO_Airfoil/outputs/output_20261119_103253_main/figures/train_progress/epoch_035.png",
+      "size_bytes": 493725,
+      "size": "482.2 KB",
+      "desc": "",
+      "kind": "figure"
+    },
+    {
+      "path": "figures/train_progress/epoch_040.png",
+      "absolute": "/root/autodl-tmp/FNO_Airfoil/outputs/output_20261119_103253_main/figures/train_progress/epoch_040.png",
+      "size_bytes": 491582,
+      "size": "480.1 KB",
+      "desc": "",
+      "kind": "figure"
+    },
+    {
+      "path": "figures/train_progress/epoch_045.png",
+      "absolute": "/root/autodl-tmp/FNO_Airfoil/outputs/output_20261119_103253_main/figures/train_progress/epoch_045.png",
+      "size_bytes": 486086,
+      "size": "474.7 KB",
+      "desc": "",
+      "kind": "figure"
+    },
+    {
+      "path": "figures/train_progress/epoch_049.png",
+      "absolute": "/root/autodl-tmp/FNO_Airfoil/outputs/output_20261119_103253_main/figures/train_progress/epoch_049.png",
+      "size_bytes": 486414,
+      "size": "475.0 KB",
+      "desc": "",
+      "kind": "figure"
+    },
+    {
+      "path": "history.json",
+      "absolute": "/root/autodl-tmp/FNO_Airfoil/outputs/output_20261119_103253_main/history.json",
+      "size_bytes": 5182,
+      "size": "5.1 KB",
+      "desc": "逐 epoch 训练/验证损失与 rel-L2",
+      "kind": "metrics"
+    },
+    {
+      "path": "logs/run.log",
+      "absolute": "/root/autodl-tmp/FNO_Airfoil/outputs/output_20261119_103253_main/logs/run.log",
+      "size_bytes": 11051,
+      "size": "10.8 KB",
+      "desc": "",
+      "kind": "log"
+    },
+    {
+      "path": "loss_curves.png",
+      "absolute": "/root/autodl-tmp/FNO_Airfoil/outputs/output_20261119_103253_main/loss_curves.png",
+      "size_bytes": 217420,
+      "size": "212.3 KB",
+      "desc": "训练曲线图",
+      "kind": "figure"
+    },
+    {
+      "path": "norm_stats.json",
+      "absolute": "/root/autodl-tmp/FNO_Airfoil/outputs/output_20261119_103253_main/norm_stats.json",
+      "size_bytes": 559,
+      "size": "559 B",
+      "desc": "归一化统计量",
+      "kind": "metrics"
+    },
+    {
+      "path": "split_manifest.json",
+      "absolute": "/root/autodl-tmp/FNO_Airfoil/outputs/output_20261119_103253_main/split_manifest.json",
+      "size_bytes": 1210104,
+      "size": "1.2 MB",
+      "desc": "",
+      "kind": "metrics"
+    },
+    {
+      "path": "status.txt",
+      "absolute": "/root/autodl-tmp/FNO_Airfoil/outputs/output_20261119_103253_main/status.txt",
+      "size_bytes": 120,
+      "size": "120 B",
+      "desc": "",
+      "kind": "report"
+    }
+  ]
+}

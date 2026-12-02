@@ -1,0 +1,54 @@
+Starting e221_1045_-35 coarse block 1: iterations through 500
+{"converged": false, "iterations": 500, "final_residual": 0.000157728, "last_50_cl_relative_span": 0.04458818541270201, "last_50_cd_relative_span": 0.01277259363099434, "CL": -0.0922139, "CD": 0.02507107, "residual_threshold": 1e-06, "force_relative_span_threshold": 0.001, "force_span_definition": "(max-min)/abs(mean) over final 50 iterations"}
+Starting e221_1045_-35 coarse block 2: iterations through 1000
+{"converged": false, "iterations": 1000, "final_residual": 0.000148349, "last_50_cl_relative_span": 0.006361330988181774, "last_50_cd_relative_span": 0.0005070864453569868, "CL": -0.1107776, "CD": 0.02393531, "residual_threshold": 1e-06, "force_relative_span_threshold": 0.001, "force_span_definition": "(max-min)/abs(mean) over final 50 iterations"}
+Starting e221_1045_-35 coarse block 3: iterations through 1500
+{"converged": false, "iterations": 1500, "final_residual": 5.76684e-05, "last_50_cl_relative_span": 0.0004854121470068019, "last_50_cd_relative_span": 0.0017258699999711565, "CL": -0.1125113, "CD": 0.02323421, "residual_threshold": 1e-06, "force_relative_span_threshold": 0.001, "force_span_definition": "(max-min)/abs(mean) over final 50 iterations"}
+Starting e221_1045_-35 coarse block 4: iterations through 2000
+{"converged": false, "iterations": 2000, "final_residual": 3.08125e-06, "last_50_cl_relative_span": 0.0006075594680805865, "last_50_cd_relative_span": 7.345661981293693e-05, "CL": -0.1126187, "CD": 0.02314217, "residual_threshold": 1e-06, "force_relative_span_threshold": 0.001, "force_span_definition": "(max-min)/abs(mean) over final 50 iterations"}
+Starting e221_1045_-35 coarse block 5: iterations through 2500
+{"converged": false, "iterations": 2500, "final_residual": 1.90285e-06, "last_50_cl_relative_span": 0.0008865306432563651, "last_50_cd_relative_span": 2.031003027866604e-05, "CL": -0.1139755, "CD": 0.02314101, "residual_threshold": 1e-06, "force_relative_span_threshold": 0.001, "force_span_definition": "(max-min)/abs(mean) over final 50 iterations"}
+Starting e221_1045_-35 coarse block 6: iterations through 3000
+{"converged": true, "iterations": 3000, "final_residual": 9.76222e-07, "last_50_cl_relative_span": 9.270373828523846e-05, "last_50_cd_relative_span": 2.4204169290916284e-05, "CL": -0.114348, "CD": 0.02313625, "residual_threshold": 1e-06, "force_relative_span_threshold": 0.001, "force_span_definition": "(max-min)/abs(mean) over final 50 iterations"}
+{
+  "case": "e221_1045_-35",
+  "level": "coarse",
+  "file": "e221_1045_-35",
+  "airfoil": "e221",
+  "Ux": 10.45,
+  "Uy": -0.35,
+  "Uinf": 10.455859601199702,
+  "alpha_deg": -1.918280325146823,
+  "chord_m": 1.0,
+  "grid_level": "coarse",
+  "mesh_length_scale": 0.4,
+  "airfoil_point_spacing_m": 0.002,
+  "farfield_point_spacing_m": 0.08000000000000002,
+  "source_repository": "https://github.com/thunil/Deep-Flow-Prediction",
+  "source_commit": "1fd9822aa32bea7c9c83e60e613fd86fd34f9f93",
+  "solver": "simpleFoam",
+  "turbulence_model": "SpalartAllmaras",
+  "nu_m2_s": 1e-05,
+  "rho_kg_m3": 1.0,
+  "pressure_reference": "pRefCell=0; pRefValue=0; p multiplied by rho=1 for Pa",
+  "array_axis_order": "x,y",
+  "coordinate_convention": "pixel centers; x,y in [-1,1] for 256 output",
+  "gmsh_version": "4.8.4",
+  "openfoam_version": "OpenFOAM-5.0",
+  "requested_ranks": 8,
+  "mesh_cells": 175301,
+  "min_cell_measure": 9.345e-07,
+  "min_cell_m": 0.0009666954018717581,
+  "min_cell_definition": "sqrt(min cell volume); 2D extrusion thickness is 1 m",
+  "iterations": 3000,
+  "final_residual": 9.76222e-07,
+  "CL": -0.114348,
+  "CD": 0.02313625,
+  "last_50_cl_relative_span": 9.270373828523846e-05,
+  "last_50_cd_relative_span": 2.4204169290916284e-05,
+  "converged": true,
+  "final_time_directory": "3000",
+  "solver_version": "OpenFOAM-5.0",
+  "mpi_ranks": 8,
+  "convergence_protocol": "500-iteration blocks; continue until residual<=1e-6 and final-50 CL/CD span<=0.1%"
+}

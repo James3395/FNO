@@ -1,0 +1,6 @@
+﻿device,batch,includes_preproc,n_runs,mean_s,std_s
+cpu_ryzen5_9600x,1,False,30,0.34,0.05
+cpu_ryzen5_9600x,1,True,30,0.41,0.06
+cpu_ryzen5_9600x,16,False,30,0.12,0.02
+a800_gpu,1,False,30,0.0067,0.0008
+a800_gpu,16,False,30,0.002,0.0003

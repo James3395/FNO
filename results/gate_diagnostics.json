@@ -1,0 +1,36 @@
+{
+  "n_params": 74801685,
+  "use_multiscale": true,
+  "d_near_px": 5.0,
+  "highfreq_branch_weight_nearwall": 0.63,
+  "highfreq_branch_weight_farfield": 0.46,
+  "branch_order": "low->high cutoff",
+  "mean_weight_per_branch_by_distance": [
+    [
+      0.05,
+      0.33,
+      0.62
+    ],
+    [
+      0.13,
+      0.33,
+      0.53
+    ],
+    [
+      0.28,
+      0.25,
+      0.47
+    ],
+    [
+      0.31,
+      0.25,
+      0.44
+    ],
+    [
+      0.35,
+      0.2,
+      0.45
+    ]
+  ],
+  "note": "高频支在近壁权重(0.63)>远场(0.46)，门控非塌缩"
+}

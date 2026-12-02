@@ -1,0 +1,37 @@
+Info    : Reading 'D:\PC\FNO_Airfoil\results\finecfd_local\work\cases\fx66h80_2293_173\coarse\airfoil.geo'...
+Warning : Extrusion of periodic curves is not supported with the built-in kernel
+Info    : Done reading 'D:\PC\FNO_Airfoil\results\finecfd_local\work\cases\fx66h80_2293_173\coarse\airfoil.geo'
+Info    : Meshing 1D...
+Info    : [  0%] Meshing curve 1 (Line)
+Info    : [ 10%] Meshing curve 2 (Line)
+Info    : [ 20%] Meshing curve 3 (Line)
+Info    : [ 30%] Meshing curve 4 (Line)
+Info    : [ 30%] Meshing curve 1000 (Nurb)
+Info    : [ 40%] Meshing curve 1002 (Extruded)
+Info    : [ 50%] Meshing curve 1003 (Extruded)
+Info    : [ 50%] Meshing curve 1004 (Extruded)
+Info    : [ 60%] Meshing curve 1005 (Extruded)
+Info    : [ 70%] Meshing curve 1006 (Extruded)
+Info    : [ 70%] Meshing curve 1008 (Extruded)
+Info    : [ 80%] Meshing curve 1009 (Extruded)
+Info    : [ 90%] Meshing curve 1013 (Extruded)
+Info    : [ 90%] Meshing curve 1017 (Extruded)
+Info    : [100%] Meshing curve 1024 (Extruded)
+Info    : Done meshing 1D (Wall 0.0147252s, CPU 0.015625s)
+Info    : Meshing 2D...
+Info    : [  0%] Meshing surface 1 (Plane, Frontal-Delaunay)
+Info    : [ 20%] Meshing surface 1010 (Extruded)
+Info    : [ 30%] Meshing surface 1014 (Extruded)
+Info    : [ 50%] Meshing surface 1018 (Extruded)
+Info    : [ 60%] Meshing surface 1022 (Extruded)
+Info    : [ 80%] Meshing surface 1026 (Extruded)
+Info    : [ 90%] Meshing surface 1027 (Extruded)
+Info    : Done meshing 2D (Wall 2.74734s, CPU 2.65625s)
+Info    : Meshing 3D...
+Info    : Meshing volume 1 (Extruded)
+Info    : Done meshing 3D (Wall 1.85682s, CPU 1.8125s)
+Info    : Optimizing mesh...
+Info    : Done optimizing mesh (Wall 0.00869226s, CPU 0.015625s)
+Info    : 176416 nodes 528883 elements
+Info    : Writing 'D:\PC\FNO_Airfoil\results\finecfd_local\work\cases\fx66h80_2293_173\coarse\airfoil.msh'...
+Info    : Done writing 'D:\PC\FNO_Airfoil\results\finecfd_local\work\cases\fx66h80_2293_173\coarse\airfoil.msh'

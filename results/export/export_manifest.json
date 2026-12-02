@@ -1,0 +1,271 @@
+{
+  "created_at_utc": "2026-11-28T15:21:53.363354+00:00",
+  "source_checkpoint_sha256": "76baa7545c53285e8eb08ffa2b1c8d9cf8a03b0c7e61226f4be108fd219b5ceb",
+  "dataset_root": "D:\\PC\\FNO\\dataset",
+  "norm_stats_sha256": "ff3118986d3af59350776484869c859d3b9cfbe374feff2eea93e9a627952a74",
+  "device": "cuda",
+  "software": {
+    "python": "3.14.2",
+    "numpy": "2.4.4",
+    "pandas": "3.0.5",
+    "torch": "2.12.0+cu132"
+  },
+  "counts": {
+    "test_samples": 90,
+    "seeds": 3,
+    "fields": 3,
+    "standalone_seed_checkpoints": 2,
+    "fine_grid_samples": 90,
+    "fine_grid": [
+      256,
+      256
+    ]
+  },
+  "pipeline": {
+    "native_grid": [
+      128,
+      128
+    ],
+    "zero_shot_grid": [
+      64,
+      64
+    ],
+    "resampling": "bilinear, align_corners=False",
+    "mask_resampling": "threshold at 0.5 after interpolation",
+    "sdf": "recomputed from resampled mask",
+    "coordinates": "rebuilt on target grid",
+    "normalization": "same norm_stats.json as checkpoint evaluation",
+    "pressure_centering": "subtract each sample's fluid-domain mean from pred and ref separately",
+    "masked_relative_l2": "fluid mask only",
+    "near_wall_px": 5.0,
+    "highpass_cutoff": 12,
+    "force_integration": "evaluate.compute_forces with alpha=atan2(Uy,Ux), Uinf=hypot(Ux,Uy)",
+    "superresolution_reference": {
+      "scope": "out_of_scope",
+      "method": "SDF-based subpixel geometry plus nearest-fluid-filled cubic field interpolation",
+      "pressure_datum": "native per-sample fluid mean preserved",
+      "solid_values": "zero",
+      "global_scaling": false,
+      "provenance": "constructed from test_fields.npz; not CFD solver output"
+    }
+  },
+  "files": [
+    {
+      "name": "airfoil_partitions.csv",
+      "size_bytes": 94341,
+      "sha256": "f44f6faeb48887efd96aeb856347c3f493402d627b305d5fe9655bfe741bc688"
+    },
+    {
+      "name": "array_layout.json",
+      "size_bytes": 3010,
+      "sha256": "17be6afa63a03db71a3773640cea2eae93c2562a38a15fcc95ced542387f23ae"
+    },
+    {
+      "name": "config_used.json",
+      "size_bytes": 1816,
+      "sha256": "343f1dd4dcce4bcd984ae9fa7e636f017a097df679b1c34894682808a4870cbe"
+    },
+    {
+      "name": "e07_pipeline_resolution.json",
+      "size_bytes": 3206,
+      "sha256": "0ecbc59419bb59ab36502628af173681bc78dbc85ba9a3cb31bd67a5bc944882"
+    },
+    {
+      "name": "e09_uy_rescan.csv",
+      "size_bytes": 13912,
+      "sha256": "56a213b7a9b4cd6efcca4357ad58ee2f81b793d8b41b8b72e54a29352ad4b368"
+    },
+    {
+      "name": "e09_uy_resolution.json",
+      "size_bytes": 632,
+      "sha256": "d763968312657fd03086e0df70b443973d0038bc7316b06dc5cd8084a8b58cb4"
+    },
+    {
+      "name": "norm_stats.json",
+      "size_bytes": 559,
+      "sha256": "ff3118986d3af59350776484869c859d3b9cfbe374feff2eea93e9a627952a74"
+    },
+    {
+      "name": "pending_decisions.json",
+      "size_bytes": 6725,
+      "sha256": "4546ee98c9d6df6ce5b98633822fa5d22c173c9fcd90fbf36bdf2e3c638d65f4"
+    },
+    {
+      "name": "reference_256.npz",
+      "size_bytes": 66794912,
+      "sha256": "05ef6d58e4800d47d462be1735de75f0feff30a12ca59b4cf1f5e11c1eae8676"
+    },
+    {
+      "name": "reference_256_meta.csv",
+      "size_bytes": 43904,
+      "sha256": "89a161fa67c720e35d5b995c52a62f3fab61f501f073db45592d7e3c70b0eb00"
+    },
+    {
+      "name": "sample_partitions.csv",
+      "size_bytes": 4781750,
+      "sha256": "9f7b8b2cef3c50b0a68b950905efd3d1d6fae91b7d3f3fa9163b6d24ebdbb724"
+    },
+    {
+      "name": "seed_0_e07_64cols.csv",
+      "size_bytes": 102385,
+      "sha256": "be13f46e86b29ef6e91e922aa1e1b8423949683d3a609335874e77216f8185b3"
+    },
+    {
+      "name": "seed_0_forces.csv",
+      "size_bytes": 13530,
+      "sha256": "e34bd660c60ebf1ae87abe10ef0a3daeaeb9689dd8fcaafc91d50a5164bdc3d0"
+    },
+    {
+      "name": "seed_0_metrics.csv",
+      "size_bytes": 50767,
+      "sha256": "f9cdb535b4333191c6bfd6f5c6ce4031b53d3e19c782fb6ad5e56f3e947bf6f7"
+    },
+    {
+      "name": "seed_0_metrics_64.csv",
+      "size_bytes": 50495,
+      "sha256": "26d38b0ab8da3e4391cb49c035e05752447de124dcda773b1cdf0cecb1f1575b"
+    },
+    {
+      "name": "seed_0_pressure_gauge.json",
+      "size_bytes": 604,
+      "sha256": "9f85db865146b6698013fec39dab1870c7a273664711ce4912abd1228a0050bb"
+    },
+    {
+      "name": "seed_0_summary.json",
+      "size_bytes": 5562,
+      "sha256": "d3a6be3d710f6f3b5d8e6a0b31ff9a7607b5c45834aedad2c9b689c00fc88bac"
+    },
+    {
+      "name": "seed_1.pth",
+      "size_bytes": 596508725,
+      "sha256": "7ce48f587828c4a87f6873252a377ab30da5f159e9e4eed88b52e331d3fe00c4"
+    },
+    {
+      "name": "seed_1_e07_64cols.csv",
+      "size_bytes": 102455,
+      "sha256": "0963254f2a5bac7ee85375b5b3412863bf4bb1a5d5d36d11d2b9219907de9d29"
+    },
+    {
+      "name": "seed_1_forces.csv",
+      "size_bytes": 13535,
+      "sha256": "74aaa6f7de72dd7521ed4509ab5b8daf692f6486350f107b45558f4f0fc6b749"
+    },
+    {
+      "name": "seed_1_metrics.csv",
+      "size_bytes": 50780,
+      "sha256": "19908d8ac9a2a4e124cfb94192a0737535dfbbc03ce277686a5d2fc3b736a802"
+    },
+    {
+      "name": "seed_1_metrics_64.csv",
+      "size_bytes": 50547,
+      "sha256": "d3eff4cb97cdd6b278cc36393d02ee9296705ee8b1930325b0f843d1b6d5054a"
+    },
+    {
+      "name": "seed_1_pressure_gauge.json",
+      "size_bytes": 601,
+      "sha256": "55f7353fb0f2a1d648102f53cb80210f80d3609d405397b0a8f5337d18c927d7"
+    },
+    {
+      "name": "seed_1_summary.json",
+      "size_bytes": 5578,
+      "sha256": "9d64b31650013536f64e7b5fb06c40c2f7cba1cd65606072edc0dcba96682cc4"
+    },
+    {
+      "name": "seed_2.pth",
+      "size_bytes": 596508725,
+      "sha256": "302e94992b4c59b8cc063f8bb5c5ff510c7cc2931dbc694008cea1ab8fc897d1"
+    },
+    {
+      "name": "seed_2_e07_64cols.csv",
+      "size_bytes": 102411,
+      "sha256": "b1ba10b9c5de7673c21252bf74b0c668b6df299caa0b5c32a59507524d88fce3"
+    },
+    {
+      "name": "seed_2_forces.csv",
+      "size_bytes": 13510,
+      "sha256": "a13f4f2c3e90159569e4b3922efcda8986a156d8d8ee4f8a156f8ff51e0b344f"
+    },
+    {
+      "name": "seed_2_metrics.csv",
+      "size_bytes": 50807,
+      "sha256": "7718fe83fbc7058f288fa1e70207ca3ae949628ed5548b7b7646d36ea42c7429"
+    },
+    {
+      "name": "seed_2_metrics_64.csv",
+      "size_bytes": 50501,
+      "sha256": "9130b5c48388a8c1b8e00df2942b93af6430534d28c50c6e6cf12573d1762bc0"
+    },
+    {
+      "name": "seed_2_pressure_gauge.json",
+      "size_bytes": 603,
+      "sha256": "86e1f4009a2942c0f494ff810eed8a62808544f63edc5bf758219904a6d2d198"
+    },
+    {
+      "name": "seed_2_summary.json",
+      "size_bytes": 5573,
+      "sha256": "47cf4a9f03d8a0bdfd29df1097b386209dba5e95620bf815fcaf8450b443ca8b"
+    },
+    {
+      "name": "split_enumeration.json",
+      "size_bytes": 23608,
+      "sha256": "0ad9531294dfdf74acecea4ac52450980f8a9f7f809d7d29b4e384a88725b4ff"
+    },
+    {
+      "name": "superresolution_targets.json",
+      "size_bytes": 4433,
+      "sha256": "6bae73c13b95a12bee1ef8076bf506ae00e1d0e8d0ebfed70c0c2f5d5241449d"
+    },
+    {
+      "name": "test_fields.npz",
+      "size_bytes": 76686378,
+      "sha256": "9de05a8e4f2016a9b3c1ef387dc4d091432684c2fb82f99cd8b1cea1d994045c"
+    },
+    {
+      "name": "test_meta.csv",
+      "size_bytes": 6973,
+      "sha256": "ed2cc12b8410f7c530e08b3cb8e7bbc0a82e084db53c37ed55fbac729e6466f5"
+    },
+    {
+      "name": "validation.json",
+      "size_bytes": 12234,
+      "sha256": "b8c75056aecb22740b4c65840bb20acbcde0a33eca172597ac810657b5f380e0"
+    },
+    {
+      "name": "zero64_fields.npz",
+      "size_bytes": 19178538,
+      "sha256": "36fe0a29104cb4d5419d6bcdeeb33d9a43d430dee4a9aae6900a54e5bbbd1efe"
+    }
+  ],
+  "finalized_at_utc": "2026-11-29T02:57:02.123043+00:00",
+  "validation": {
+    "all_passed": true,
+    "n_checks": 29,
+    "n_passed": 29,
+    "report": "validation.json"
+  },
+  "total_payload_bytes": 1361344625,
+  "updated_at_utc": "2026-11-29T02:57:02.123043+00:00",
+  "standalone_seed_checkpoints": [
+    {
+      "name": "seed_1.pth",
+      "seed": 1,
+      "format": "model/config/history/calibration; no optimizer"
+    },
+    {
+      "name": "seed_2.pth",
+      "seed": 2,
+      "format": "model/config/history/calibration; no optimizer"
+    }
+  ],
+  "fine_grid_reference": {
+    "file": "reference_256.npz",
+    "metadata": "reference_256_meta.csv",
+    "quality_report": "superresolution_targets.json",
+    "grid": [
+      256,
+      256
+    ],
+    "samples": 90,
+
+  }
+}

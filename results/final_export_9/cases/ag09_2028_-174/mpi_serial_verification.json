@@ -1,0 +1,22 @@
+{
+  "comparison": "pilot coarse serial versus independent 8-rank MPI rerun",
+  "serial": {
+    "CL": -0.3526063,
+    "CD": 0.03057681,
+    "iterations": 3000
+  },
+  "mpi": {
+    "CL": -0.3526016,
+    "CD": 0.03057628,
+    "iterations": 3000
+  },
+  "raw_pressure": {
+    "serial_fluid_mean_Pa": 29.93013516033841,
+    "mpi_fluid_mean_Pa": 0.8243872444444957,
+    "mean_shift_Pa": -29.105747915893915
+  },
+  "centered_pressure_relative_l2": 1.2570430115876009e-05,
+  "u_relative_l2": 1.6334019231610614e-06,
+  "v_relative_l2": 4.467264505393207e-06,
+  "note": "OpenFOAM pressure datum is arbitrary; compare fluid-mean-centered pressure for solver equivalence"
+}

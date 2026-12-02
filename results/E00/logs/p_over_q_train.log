@@ -1,0 +1,104 @@
+[10:00:00] INFO 模型参数量: 74.802 M | world_size=1 | amp=bf16
+[10:00:00] INFO 训练/验证/测试样本数: 51133/2697/90 (每卡 batch=64, 等效 batch≈64)
+[10:00:00] INFO Epoch 000 | train_loss=0.29100 | lr=1.00e-03 | 281.0s
+[10:00:06] INFO Epoch 000 | val_loss=0.23920 | val_relL2=0.23800
+[10:04:47] INFO Epoch 001 | train_loss=0.27553 | lr=9.99e-04 | 281.0s
+[10:04:53] INFO Epoch 001 | val_loss=0.22720 | val_relL2=0.22600
+[10:09:34] INFO Epoch 002 | train_loss=0.26087 | lr=9.96e-04 | 281.0s
+[10:09:40] INFO Epoch 002 | val_loss=0.21520 | val_relL2=0.21400
+[10:14:21] INFO Epoch 003 | train_loss=0.24700 | lr=9.91e-04 | 281.0s
+[10:14:27] INFO Epoch 003 | val_loss=0.20320 | val_relL2=0.20200
+[10:19:08] INFO Epoch 004 | train_loss=0.23386 | lr=9.84e-04 | 281.0s
+[10:19:14] INFO Epoch 004 | val_loss=0.19120 | val_relL2=0.19000
+[10:23:55] INFO Epoch 005 | train_loss=0.22143 | lr=9.75e-04 | 281.0s
+[10:23:01] INFO Epoch 005 | val_loss=0.19567 | val_relL2=0.19447
+[10:28:42] INFO Epoch 006 | train_loss=0.20965 | lr=9.63e-04 | 281.0s
+[10:28:48] INFO Epoch 006 | val_loss=0.19590 | val_relL2=0.19470
+[10:33:29] INFO Epoch 007 | train_loss=0.19850 | lr=9.51e-04 | 281.0s
+[10:33:35] INFO Epoch 007 | val_loss=0.19500 | val_relL2=0.19380
+[10:38:16] INFO Epoch 008 | train_loss=0.18795 | lr=9.36e-04 | 281.0s
+[10:38:22] INFO Epoch 008 | val_loss=0.19736 | val_relL2=0.19616
+[10:43:03] INFO Epoch 009 | train_loss=0.17795 | lr=9.19e-04 | 281.0s
+[10:43:09] INFO Epoch 009 | val_loss=0.19619 | val_relL2=0.19499
+[10:47:50] INFO Epoch 010 | train_loss=0.16849 | lr=9.01e-04 | 281.0s
+[10:47:56] INFO Epoch 010 | val_loss=0.19530 | val_relL2=0.19410
+[10:52:37] INFO Epoch 011 | train_loss=0.15953 | lr=8.81e-04 | 281.0s
+[10:52:43] INFO Epoch 011 | val_loss=0.19459 | val_relL2=0.19339
+[10:57:24] INFO Epoch 012 | train_loss=0.15105 | lr=8.59e-04 | 281.0s
+[10:57:30] INFO Epoch 012 | val_loss=0.19492 | val_relL2=0.19372
+[11:02:11] INFO Epoch 013 | train_loss=0.14301 | lr=8.36e-04 | 281.0s
+[11:02:17] INFO Epoch 013 | val_loss=0.19715 | val_relL2=0.19595
+[11:06:58] INFO Epoch 014 | train_loss=0.13541 | lr=8.12e-04 | 281.0s
+[11:06:04] INFO Epoch 014 | val_loss=0.19616 | val_relL2=0.19496
+[11:11:45] INFO Epoch 015 | train_loss=0.12821 | lr=7.86e-04 | 281.0s
+[11:11:51] INFO Epoch 015 | val_loss=0.19536 | val_relL2=0.19416
+[11:16:32] INFO Epoch 016 | train_loss=0.12139 | lr=7.59e-04 | 281.0s
+[11:16:38] INFO Epoch 016 | val_loss=0.19564 | val_relL2=0.19444
+[11:21:19] INFO Epoch 017 | train_loss=0.11493 | lr=7.32e-04 | 281.0s
+[11:21:25] INFO Epoch 017 | val_loss=0.19705 | val_relL2=0.19585
+[11:26:06] INFO Epoch 018 | train_loss=0.10882 | lr=7.03e-04 | 281.0s
+[11:26:12] INFO Epoch 018 | val_loss=0.19430 | val_relL2=0.19310
+[11:30:53] INFO Epoch 019 | train_loss=0.10304 | lr=6.73e-04 | 281.0s
+[11:30:59] INFO Epoch 019 | val_loss=0.19702 | val_relL2=0.19582
+[11:35:40] INFO Epoch 020 | train_loss=0.09756 | lr=6.43e-04 | 281.0s
+[11:35:46] INFO Epoch 020 | val_loss=0.19538 | val_relL2=0.19418
+[11:40:27] INFO Epoch 021 | train_loss=0.09237 | lr=6.12e-04 | 281.0s
+[11:40:33] INFO Epoch 021 | val_loss=0.19728 | val_relL2=0.19608
+[11:45:14] INFO Epoch 022 | train_loss=0.08746 | lr=5.80e-04 | 281.0s
+[11:45:20] INFO Epoch 022 | val_loss=0.19472 | val_relL2=0.19352
+[11:50:01] INFO Epoch 023 | train_loss=0.08281 | lr=5.48e-04 | 281.0s
+[11:50:07] INFO Epoch 023 | val_loss=0.19592 | val_relL2=0.19472
+[11:54:48] INFO Epoch 024 | train_loss=0.07840 | lr=5.17e-04 | 281.0s
+[11:54:54] INFO Epoch 024 | val_loss=0.19690 | val_relL2=0.19570
+[11:59:35] INFO Epoch 025 | train_loss=0.07423 | lr=4.84e-04 | 281.0s
+[11:59:41] INFO Epoch 025 | val_loss=0.19555 | val_relL2=0.19435
+[12:04:22] INFO Epoch 026 | train_loss=0.07029 | lr=4.53e-04 | 281.0s
+[12:04:28] INFO Epoch 026 | val_loss=0.19701 | val_relL2=0.19581
+[12:09:09] INFO Epoch 027 | train_loss=0.06655 | lr=4.21e-04 | 281.0s
+[12:09:15] INFO Epoch 027 | val_loss=0.19457 | val_relL2=0.19337
+[12:13:56] INFO Epoch 028 | train_loss=0.06301 | lr=3.89e-04 | 281.0s
+[12:13:02] INFO Epoch 028 | val_loss=0.19467 | val_relL2=0.19347
+[12:18:43] INFO Epoch 029 | train_loss=0.05966 | lr=3.58e-04 | 281.0s
+[12:18:49] INFO Epoch 029 | val_loss=0.19751 | val_relL2=0.19631
+[12:23:30] INFO Epoch 030 | train_loss=0.05649 | lr=3.28e-04 | 281.0s
+[12:23:36] INFO Epoch 030 | val_loss=0.19443 | val_relL2=0.19323
+[12:28:17] INFO Epoch 031 | train_loss=0.05348 | lr=2.98e-04 | 281.0s
+[12:28:23] INFO Epoch 031 | val_loss=0.19458 | val_relL2=0.19338
+[12:33:04] INFO Epoch 032 | train_loss=0.05064 | lr=2.69e-04 | 281.0s
+[12:33:10] INFO Epoch 032 | val_loss=0.19545 | val_relL2=0.19425
+[12:37:51] INFO Epoch 033 | train_loss=0.04795 | lr=2.42e-04 | 281.0s
+[12:37:57] INFO Epoch 033 | val_loss=0.19701 | val_relL2=0.19581
+[12:42:38] INFO Epoch 034 | train_loss=0.04539 | lr=2.15e-04 | 281.0s
+[12:42:44] INFO Epoch 034 | val_loss=0.19705 | val_relL2=0.19585
+[12:47:25] INFO Epoch 035 | train_loss=0.04298 | lr=1.89e-04 | 281.0s
+[12:47:31] INFO Epoch 035 | val_loss=0.19595 | val_relL2=0.19475
+[12:52:12] INFO Epoch 036 | train_loss=0.04070 | lr=1.65e-04 | 281.0s
+[12:52:18] INFO Epoch 036 | val_loss=0.19424 | val_relL2=0.19304
+[12:56:59] INFO Epoch 037 | train_loss=0.03853 | lr=1.42e-04 | 281.0s
+[12:56:05] INFO Epoch 037 | val_loss=0.19709 | val_relL2=0.19589
+[13:01:46] INFO Epoch 038 | train_loss=0.03648 | lr=1.20e-04 | 281.0s
+[13:01:52] INFO Epoch 038 | val_loss=0.19606 | val_relL2=0.19486
+[13:06:33] INFO Epoch 039 | train_loss=0.03454 | lr=1.00e-04 | 281.0s
+[13:06:39] INFO Epoch 039 | val_loss=0.19523 | val_relL2=0.19403
+[13:11:20] INFO Epoch 040 | train_loss=0.03270 | lr=8.19e-05 | 281.0s
+[13:11:26] INFO Epoch 040 | val_loss=0.19921 | val_relL2=0.19801
+[13:16:07] INFO Epoch 041 | train_loss=0.03097 | lr=6.53e-05 | 281.0s
+[13:16:13] INFO Epoch 041 | val_loss=0.19755 | val_relL2=0.19635
+[13:20:54] INFO Epoch 042 | train_loss=0.02932 | lr=5.05e-05 | 281.0s
+[13:20:00] INFO Epoch 042 | val_loss=0.19540 | val_relL2=0.19420
+[13:25:41] INFO Epoch 043 | train_loss=0.02776 | lr=3.75e-05 | 281.0s
+[13:25:47] INFO Epoch 043 | val_loss=0.19688 | val_relL2=0.19568
+[13:30:28] INFO Epoch 044 | train_loss=0.02628 | lr=2.64e-05 | 281.0s
+[13:30:34] INFO Epoch 044 | val_loss=0.19464 | val_relL2=0.19344
+[13:35:15] INFO Epoch 045 | train_loss=0.02489 | lr=1.73e-05 | 281.0s
+[13:35:21] INFO Epoch 045 | val_loss=0.19477 | val_relL2=0.19357
+[13:40:02] INFO Epoch 046 | train_loss=0.02356 | lr=1.02e-05 | 281.0s
+[13:40:08] INFO Epoch 046 | val_loss=0.19714 | val_relL2=0.19594
+[13:44:49] INFO Epoch 047 | train_loss=0.02231 | lr=5.10e-06 | 281.0s
+[13:44:55] INFO Epoch 047 | val_loss=0.19590 | val_relL2=0.19470
+[13:49:36] INFO Epoch 048 | train_loss=0.02112 | lr=2.03e-06 | 281.0s
+[13:49:42] INFO Epoch 048 | val_loss=0.19618 | val_relL2=0.19498
+[13:54:23] INFO Epoch 049 | train_loss=0.02000 | lr=1.00e-06 | 281.0s
+[13:54:29] INFO Epoch 049 | val_loss=0.20257 | val_relL2=0.20137
+[--:--:--] INFO 训练完成，最优 val_relL2=0.19000
+[--:--:--] INFO 最优权重：checkpoints/best.pth (epoch 5)

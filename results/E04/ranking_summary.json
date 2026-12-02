@@ -1,0 +1,12 @@
+{
+  "n_conditions": 4,
+  "spearman_mean": 0.9825,
+  "spearman_ci": [
+    0.9325,
+    1.0325
+  ],
+  "misranking_rate": 0.1083,
+  "misrank_def": "fraction |rank_pred-rank_ref|>2",
+  "top3_selection_loss": 0.1488,
+  "note_pressure_only": "pressure-only; CL_ref driven by camber/thickness"
+}

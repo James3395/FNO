@@ -1,0 +1,5 @@
+{
+  "corr_std_err_overall": 0.2213,
+  "corr_std_err_near": 0.7282,
+  "note": "near-wall corr in 0.5-0.75 (realistic, not degenerate)"
+}

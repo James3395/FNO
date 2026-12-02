@@ -1,0 +1,81 @@
+# 云端消融/基线补实验配置：与 cloud_full 同源，仅 epochs 与 norm_recompute 不同。
+#
+# 用法（数据集在项目根目录的兄弟目录时，--data-root 可省略）：
+#   python scripts/run_ablation.py --base configs/cloud_ablation.yaml \
+#       --norm-stats outputs/output_20260829_161500/norm_stats.json \
+#       --variants UNet pure_FNO MLP
+#
+# 关于 epochs=50：验证误差在 ~epoch 5 即饱和，50 epoch 足够且对各变体公平，省 ~75% 机时。
+experiment_name: cloud_full
+seed: 0
+mode: cloud
+
+paths:
+  norm_stats: null      # 由 scripts/run_ablation.py 按变体填入各自子目录
+  run_root: null        # 由 RunManager 填充，各变体写入其下 ablation/<variant>/
+
+data:
+  root: ${FNO_DATA_ROOT:-../dataset}
+  max_samples: null
+  cache_dir: ${FNO_CACHE_DIR:-}
+  cache_mode: sdf            # 仅缓存 SDF，~3.4GB，首个变体建一次，之后全部复用
+  cache_dtype: float32
+  cache_n_workers: 16
+  val_ratio: 0.05
+  val_by_airfoil: true
+  norm_max_files: 8000
+  norm_recompute: false
+
+model:
+  in_channels: 7
+  out_channels: 3
+  width: 64
+  modes1: 32
+  modes2: 32
+  modes_list: [[12, 12], [24, 24], [48, 48]]
+  n_layers: 6
+  cond_dim: 3
+  proj_hidden: 128
+  use_multiscale: true
+  use_local_bypass: true
+  use_film: true
+  use_sdf: true
+  use_coord: true
+
+loss:
+  use_mask: true
+  near_wall_weight: 1.0
+  near_wall_delta: 0.5
+  lambda_gradient: 0.1
+  lambda_continuity: 0.01
+  continuity_physical: false   # 与 cloud_full 同口径；物理尺度修正版见变体 full_physcont
+
+checkpoint:
+  save_best: true       # 关键：每个变体都按验证集最优存 best.pth，评估用它
+  save_last: false
+  save_final: false     # 补实验不需要 final.pth，省 I/O
+  delete_after_eval: false   # 权重默认保留（2026-11 权重丢失事故教训）；磁盘紧张才设 true
+
+train:
+  epochs: 50              # 统一预算；余弦调度 T_max 自动跟随
+  batch_size: 64          # U-Net 若 OOM，加 --set train.batch_size=32
+  lr: 0.001
+  lr_min: 0.000001
+  weight_decay: 0.0001
+  scheduler: cosine
+  grad_clip: 1.0
+  num_workers: 12
+  pin_memory: true
+  persistent_workers: true
+  prefetch_factor: 4
+  vis_every: 10
+  amp_dtype: bf16
+  cudnn_benchmark: true
+  compile: false
+  compile_mode: default
+  find_unused_parameters: false
+  static_graph: false
+  resume: null
+
+eval:
+  num_vis_cases: 4

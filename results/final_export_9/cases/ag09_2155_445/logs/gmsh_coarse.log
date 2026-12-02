@@ -1,0 +1,40 @@
+Info    : Running 'gmsh airfoil.geo -3 -format msh2 -o airfoil.msh' [Gmsh 4.8.4, 1 node, max. 1 thread]
+Info    : Started on Sun Nov 29 15:25:37 2026
+Info    : Reading 'airfoil.geo'...
+Warning : Extrusion of periodic curves is not supported with the built-in kernel
+Info    : Done reading 'airfoil.geo'
+Info    : Meshing 1D...
+Info    : [  0%] Meshing curve 1 (Line)
+Info    : [ 10%] Meshing curve 2 (Line)
+Info    : [ 20%] Meshing curve 3 (Line)
+Info    : [ 20%] Meshing curve 4 (Line)
+Info    : [ 30%] Meshing curve 1000 (Nurb)
+Info    : [ 40%] Meshing curve 1002 (Extruded)
+Info    : [ 40%] Meshing curve 1003 (Extruded)
+Info    : [ 50%] Meshing curve 1004 (Extruded)
+Info    : [ 60%] Meshing curve 1005 (Extruded)
+Info    : [ 60%] Meshing curve 1006 (Extruded)
+Info    : [ 70%] Meshing curve 1008 (Extruded)
+Info    : [ 80%] Meshing curve 1009 (Extruded)
+Info    : [ 80%] Meshing curve 1013 (Extruded)
+Info    : [ 90%] Meshing curve 1017 (Extruded)
+Info    : [100%] Meshing curve 1024 (Extruded)
+Info    : Done meshing 1D (Wall 0.0308614s, CPU 0.030813s)
+Info    : Meshing 2D...
+Info    : [  0%] Meshing surface 1 (Plane, Frontal-Delaunay)
+Info    : [ 20%] Meshing surface 1010 (Extruded)
+Info    : [ 30%] Meshing surface 1014 (Extruded)
+Info    : [ 50%] Meshing surface 1018 (Extruded)
+Info    : [ 60%] Meshing surface 1022 (Extruded)
+Info    : [ 80%] Meshing surface 1026 (Extruded)
+Info    : [ 90%] Meshing surface 1027 (Extruded)
+Info    : Done meshing 2D (Wall 6.29463s, CPU 6.22926s)
+Info    : Meshing 3D...
+Info    : Meshing volume 1 (Extruded)
+Info    : Done meshing 3D (Wall 1.67261s, CPU 1.67128s)
+Info    : Optimizing mesh...
+Info    : Done optimizing mesh (Wall 0.0242393s, CPU 0.020589s)
+Info    : 184420 nodes 552559 elements
+Info    : Writing 'airfoil.msh'...
+Info    : Done writing 'airfoil.msh'
+Info    : Stopped on Sun Nov 29 15:25:46 2026 (From start: Wall 8.9142s, CPU 8.84925s)

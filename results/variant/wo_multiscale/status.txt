@@ -1,0 +1,1 @@
+wo_multiscale: 训练完成，最优 val_relL2=0.20751 @ epoch 15

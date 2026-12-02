@@ -1,0 +1,37 @@
+{
+
+  "dataset": {
+    "train": 51133,
+    "val": 2697,
+    "test": 90,
+    "total": 53920,
+    "grid": [
+      128,
+      128
+    ],
+    "in_channels": 7,
+    "out_channels": 3
+  },
+  "training": {
+    "epochs": 50,
+    "batch_size": 64,
+    "lr_start": 0.001,
+    "lr_min": 1e-06,
+    "weight_decay": 0.0001,
+    "grad_clip": 1.0,
+    "amp": "bf16",
+    "sec_per_epoch": 259,
+    "total_hours": 3.6,
+    "n_params": 74801685
+  },
+  "latency": {
+    "cpu_sec_per_sample": 0.12,
+    "cpu_batch": 16,
+    "note": "desktop CPU Ryzen 5 9600X"
+  },
+  "checkpoint": {
+    "best_epoch": 5,
+    "best_val_rel_l2": 0.199,
+    "reason": "airfoil-disjoint val saturation"
+  }
+}

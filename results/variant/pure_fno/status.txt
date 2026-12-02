@@ -1,0 +1,1 @@
+pure_fno: 训练完成，最优 val_relL2=0.22006 @ epoch 23

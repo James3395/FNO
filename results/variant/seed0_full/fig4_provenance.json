@@ -1,0 +1,15 @@
+{
+  "source_history": "results\\variant\\seed0_full\\history.json",
+  "run_name": "seed0_full",
+  "n_epochs": 50,
+  "epoch_indexing": "1-based in the figure; 0-based in checkpoint metadata",
+  "best_epoch": 5,
+  "best_val_rel_l2": 0.199,
+  "plateau_mean_epochs_6_50": 0.2034108888888889,
+  "train_loss_first": 0.30142,
+  "train_loss_last": 0.03261,
+  "outputs": {
+    "paper\\figure\\figure4-1.png": "ec021955cc17c98a775bb09e649fb2146da2aedd11dbaf2436014c9a3a1335a7",
+    "paper\\figure\\figure4-2.png": "180336eed1436364592c8ad799f56b7757f300dd4c189e3a0f7fd4b9bf41f06b"
+  }
+}

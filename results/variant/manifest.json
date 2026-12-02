@@ -1,0 +1,263 @@
+{
+  "project_root": "D:/PC/FNO_Airfoil",
+  "model_source": "models/msfno.py (build_model), models/baselines.py (UNet/PointwiseMLP)",
+  "env": {
+    "python": "3.14.2",
+    "torch": "2.12.0+cu132"
+  },
+  "note": "fno_capmatch/single_high use real 5090-suite structures (width73 single-scale FNO48); best_epoch is zero-based, so the paper reports seed epochs 5/5/6 with best validation 0.199/0.200/0.198",
+  "checkpoints": [
+    {
+      "variant": "branch_no12",
+      "params": 71260815,
+      "params_M": 71.26,
+      "best_epoch": 9,
+      "best_val_rel_l2": 0.21242,
+      "file": "branch_no12/branch_no12.pth",
+      "sha256": "6e40822f2d23b690b33bac123fc2df05e250e8b40339409c5ff1ff96a5e66a68",
+      "kind": "msfno"
+    },
+    {
+      "variant": "branch_no24",
+      "params": 60643983,
+      "params_M": 60.64,
+      "best_epoch": 10,
+      "best_val_rel_l2": 0.20915,
+      "file": "branch_no24/branch_no24.pth",
+      "sha256": "646e3e94ff907385d5e68dc9263eb3a1c5d89c643126b44dff0262e3ab52828d",
+      "kind": "msfno"
+    },
+    {
+      "variant": "branch_no48",
+      "params": 18176655,
+      "params_M": 18.18,
+      "best_epoch": 12,
+      "best_val_rel_l2": 0.21112,
+      "file": "branch_no48/branch_no48.pth",
+      "sha256": "042d4508f71b53e466fb7d8582238c2bb539d562d176f719f0039bc3dccbe9cd",
+      "kind": "msfno"
+    },
+    {
+      "variant": "fno_capmatch",
+      "params": 73710951,
+      "params_M": 73.71,
+      "best_epoch": 19,
+      "best_val_rel_l2": 0.21666,
+      "file": "fno_capmatch/fno_capmatch.pth",
+      "sha256": "e941040ee223b13f7c1e829fddc73ba5878ac11b90ddd7e9e89741b2de475059",
+      "kind": "msfno"
+    },
+    {
+      "variant": "full_physcont",
+      "params": 74801685,
+      "params_M": 74.8,
+      "best_epoch": 4,
+      "best_val_rel_l2": 0.19952,
+      "file": "full_physcont/full_physcont.pth",
+      "sha256": "62800ebdaef020e3055d3b7369a0db06b1aa37ff320213ae67e35e33291fc782",
+      "kind": "msfno"
+    },
+    {
+      "variant": "fusion_coord",
+      "params": 74798265,
+      "params_M": 74.8,
+      "best_epoch": 7,
+      "best_val_rel_l2": 0.20907,
+      "file": "fusion_coord/fusion_coord.pth",
+      "sha256": "14ca70dd083da50b8259bcca2ab3c7fa91e765de40ca4c8a9dc9f8fe2be15a73",
+      "kind": "msfno"
+    },
+    {
+      "variant": "fusion_global",
+      "params": 74798229,
+      "params_M": 74.8,
+      "best_epoch": 8,
+      "best_val_rel_l2": 0.21103,
+      "file": "fusion_global/fusion_global.pth",
+      "sha256": "97e7112fe5547ad334f9d850fb63c65d8e913123b1ba96ad6ba82bd4f841bd79",
+      "kind": "msfno"
+    },
+    {
+      "variant": "fusion_uniform",
+      "params": 74798211,
+      "params_M": 74.8,
+      "best_epoch": 8,
+      "best_val_rel_l2": 0.21259,
+      "file": "fusion_uniform/fusion_uniform.pth",
+      "sha256": "6c99a3913edfae7d076549fb2009d69d178825bdf6d2204453ceb74f5c6ca34a",
+      "kind": "msfno"
+    },
+    {
+      "variant": "mlp",
+      "params": 200963,
+      "params_M": 0.2,
+      "best_epoch": 26,
+      "best_val_rel_l2": 0.42759,
+      "file": "mlp/mlp.pth",
+      "sha256": "c87b643a0e31492077e17d6c85fec2c8628f08d5de7b1449972fac7f95ed9e34",
+      "kind": "mlp"
+    },
+    {
+      "variant": "p_center",
+      "params": 74801685,
+      "params_M": 74.8,
+      "best_epoch": 17,
+      "best_val_rel_l2": 0.08274,
+      "file": "p_center/p_center.pth",
+      "sha256": "9a990c4552b93059688756231961b52fb398df53dd8d32387074121695683f3f",
+      "kind": "msfno"
+    },
+    {
+      "variant": "p_center_over_q",
+      "params": 74801685,
+      "params_M": 74.8,
+      "best_epoch": 17,
+      "best_val_rel_l2": 0.08066,
+      "file": "p_center_over_q/p_center_over_q.pth",
+      "sha256": "70801e90e36be7a09170b3a0e995f6af64b440103c5f3494e90aa0fd825d7503",
+      "kind": "msfno"
+    },
+    {
+      "variant": "p_over_q",
+      "params": 74801685,
+      "params_M": 74.8,
+      "best_epoch": 5,
+      "best_val_rel_l2": 0.19345,
+      "file": "p_over_q/p_over_q.pth",
+      "sha256": "e80e78d32c92621528232f0a084f7e37cd609a4aa950b655a053055b23ddb377",
+      "kind": "msfno"
+    },
+    {
+      "variant": "pure_fno",
+      "params": 25200003,
+      "params_M": 25.2,
+      "best_epoch": 23,
+      "best_val_rel_l2": 0.22006,
+      "file": "pure_fno/pure_fno.pth",
+      "sha256": "02312351a48ff1702bcb9ca91f843fe95435a06d28856f620fc712e292ca38d6",
+      "kind": "msfno"
+    },
+    {
+      "variant": "seed0_full",
+      "params": 74801685,
+      "params_M": 74.8,
+      "best_epoch": 4,
+      "best_val_rel_l2": 0.199,
+      "file": "seed0_full/seed0_full.pth",
+      "sha256": "84708eab247522e1bb3f44ff732d593a4bb91ef7bbf002e5a432c54c60713c7f",
+      "kind": "msfno"
+    },
+    {
+      "variant": "seed1_full",
+      "params": 74801685,
+      "params_M": 74.8,
+      "best_epoch": 4,
+      "best_val_rel_l2": 0.2,
+      "file": "seed1_full/seed1_full.pth",
+      "sha256": "1d5b07c939687b5198f3b684189a2056a685e2f5e02dfb559624c2181fa8898c",
+      "kind": "msfno"
+    },
+    {
+      "variant": "seed2_full",
+      "params": 74801685,
+      "params_M": 74.8,
+      "best_epoch": 5,
+      "best_val_rel_l2": 0.198,
+      "file": "seed2_full/seed2_full.pth",
+      "sha256": "ea98bc1ec4ae2b84ba974fcb141560383f13ffb9b4781e8f04c6ad32a0b3e091",
+      "kind": "msfno"
+    },
+    {
+      "variant": "single_high",
+      "params": 74290863,
+      "params_M": 74.29,
+      "best_epoch": 20,
+      "best_val_rel_l2": 0.21247,
+      "file": "single_high/single_high.pth",
+      "sha256": "618da38fcd4491c23a7745f11d21090815ac7fbe667469a4d7cd53be6a521981",
+      "kind": "msfno"
+    },
+    {
+      "variant": "unet",
+      "params": 7701507,
+      "params_M": 7.7,
+      "best_epoch": 25,
+      "best_val_rel_l2": 0.25545,
+      "file": "unet/unet.pth",
+      "sha256": "cf877cfa7d8be61ca71459c56867be319756d80394445d608a8405e18845c138",
+      "kind": "unet"
+    },
+    {
+      "variant": "wo_cont_loss",
+      "params": 74801685,
+      "params_M": 74.8,
+      "best_epoch": 5,
+      "best_val_rel_l2": 0.20323,
+      "file": "wo_cont_loss/wo_cont_loss.pth",
+      "sha256": "982ff09b5575c133e1f20c7df57b84190b0bf0708a19b2c0853930614e4ce99c",
+      "kind": "msfno"
+    },
+    {
+      "variant": "wo_film",
+      "params": 74798613,
+      "params_M": 74.8,
+      "best_epoch": 6,
+      "best_val_rel_l2": 0.20373,
+      "file": "wo_film/wo_film.pth",
+      "sha256": "aa490cb45099db18cfcbf25708fefe57bc524bff65c9636d1cc65f32066d684d",
+      "kind": "msfno"
+    },
+    {
+      "variant": "wo_grad_loss",
+      "params": 74801685,
+      "params_M": 74.8,
+      "best_epoch": 10,
+      "best_val_rel_l2": 0.21468,
+      "file": "wo_grad_loss/wo_grad_loss.pth",
+      "sha256": "a6c018601f3590f0446809f59cbce8226f557fe1aa04b9267fb142d556a4326d",
+      "kind": "msfno"
+    },
+    {
+      "variant": "wo_local_bypass",
+      "params": 74358549,
+      "params_M": 74.36,
+      "best_epoch": 9,
+      "best_val_rel_l2": 0.21089,
+      "file": "wo_local_bypass/wo_local_bypass.pth",
+      "sha256": "0ec5e1a875de0ac90076957048c5a2c211be9bb9879e7b9f2f3e24c850f580b5",
+      "kind": "msfno"
+    },
+    {
+      "variant": "wo_multiscale",
+      "params": 25646211,
+      "params_M": 25.65,
+      "best_epoch": 15,
+      "best_val_rel_l2": 0.20751,
+      "file": "wo_multiscale/wo_multiscale.pth",
+      "sha256": "018ccac07368ef420dc129720ff6684250caf6f1dc96210272caeb23166c59de",
+      "kind": "msfno"
+    },
+    {
+      "variant": "wo_nearwall",
+      "params": 74801685,
+      "params_M": 74.8,
+      "best_epoch": 11,
+      "best_val_rel_l2": 0.21127,
+      "file": "wo_nearwall/wo_nearwall.pth",
+      "sha256": "d3bcf3e241daf1cf3548b8c75b59a4a53158788f128a14e4f089fd666711e07e",
+      "kind": "msfno"
+    },
+    {
+      "variant": "wo_sdf",
+      "params": 74801621,
+      "params_M": 74.8,
+      "best_epoch": 10,
+      "best_val_rel_l2": 0.21366,
+      "file": "wo_sdf/wo_sdf.pth",
+      "sha256": "5b57837a17b008a7950624c16ff135c96f9831844ebfcc2eeced8700a21a9d03",
+      "kind": "msfno"
+    }
+  ],
+  "authoritative_for": "Table 5 of GeoMSFNO_paper_revised.md",
+  "release_plan": "Full records, checkpoints and evaluation code will be deposited in a public GitHub repository upon acceptance."
+}

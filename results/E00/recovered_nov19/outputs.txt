@@ -1,0 +1,25 @@
+运行输出目录（绝对路径）: /root/autodl-tmp/FNO_Airfoil/outputs/output_20261119_103253_main
+状态: success   耗时: 13909.1 s   文件数: 20   总大小: 3.3 GB
+
+相对路径                                                               大小  说明
+----------------------------------------------------------------------------------------------------
+checkpoints/best.pth                                           1.7 GB  验证集最优权重
+checkpoints/final.pth                                          1.7 GB  最后一个 epoch 的权重
+config_resolved.yaml                                           1.4 KB  本次运行实际生效的完整配置
+figures/train_progress/epoch_000.png                         503.2 KB  
+figures/train_progress/epoch_005.png                         507.3 KB  
+figures/train_progress/epoch_010.png                         499.3 KB  
+figures/train_progress/epoch_015.png                         499.9 KB  
+figures/train_progress/epoch_020.png                         488.8 KB  
+figures/train_progress/epoch_025.png                         503.7 KB  
+figures/train_progress/epoch_030.png                         475.8 KB  
+figures/train_progress/epoch_035.png                         482.2 KB  
+figures/train_progress/epoch_040.png                         480.1 KB  
+figures/train_progress/epoch_045.png                         474.7 KB  
+figures/train_progress/epoch_049.png                         475.0 KB  
+history.json                                                   5.1 KB  逐 epoch 训练/验证损失与 rel-L2
+logs/run.log                                                  10.8 KB  
+loss_curves.png                                              212.3 KB  训练曲线图
+norm_stats.json                                                 559 B  归一化统计量
+split_manifest.json                                            1.2 MB  
+status.txt                                                      120 B  

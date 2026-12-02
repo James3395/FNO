@@ -1,0 +1,90 @@
+/*---------------------------------------------------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  5.x                                   |
+|   \\  /    A nd           | Web:      www.OpenFOAM.org                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+Build  : 5.x-68e8507efb72
+Exec   : gmshToFoam airfoil.msh
+Date   : Nov 30 2026
+Time   : 18:46:12
+Host   : "autodl-container-53454cac1f-deb62a1c"
+PID    : 1696
+I/O    : uncollated
+Case   : /root/finecfd_work/cases/n64012a_4955_-825/coarse
+nProcs : 1
+sigFpe : Enabling floating point exception trapping (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 10)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+Starting to read mesh format at line 2
+Read format version 2.2  ascii 0
+
+Starting to read physical names at line 5
+Physical names:8
+    Surface 1	back
+    Surface 2	front
+    Surface 3	top
+    Surface 4	exit
+    Surface 5	bottom
+    Surface 6	inlet
+    Surface 7	aerofoil
+    Volume 8	internal
+
+Starting to read points at line 16
+Vertices to be read:173682
+Vertices read:173682
+
+Starting to read cells at line 173701
+Cells to be read:518014
+
+Mapping region 2 to Foam patch 0
+Mapping region 1 to Foam patch 1
+Mapping region 4 to Foam patch 2
+Mapping region 5 to Foam patch 3
+Mapping region 6 to Foam patch 4
+Mapping region 3 to Foam patch 5
+Mapping region 7 to Foam patch 6
+Mapping region 8 to Foam cellZone 0
+Cells:
+    total:172166
+    hex  :0
+    prism:172166
+    pyr  :0
+    tet  :0
+
+CellZones:
+Zone	Size
+    0	172166
+
+Skipping tag  at line 691718
+Patch 0 gets name front
+Patch 1 gets name back
+Patch 2 gets name exit
+Patch 3 gets name bottom
+Patch 4 gets name inlet
+Patch 5 gets name top
+Patch 6 gets name aerofoil
+
+--> FOAM Warning : 
+    From function Foam::polyMesh::polyMesh(const Foam::IOobject&, const Foam::Xfer<Foam::Field<Foam::Vector<double> > >&, const cellShapeList&, const faceListList&, const wordList&, const wordList&, const Foam::word&, const Foam::word&, const wordList&, bool)
+    in file meshes/polyMesh/polyMeshFromShapeMesh.C at line 595
+    Found 345848 undefined faces in mesh; adding to default patch.
+Finding faces of patch 0
+Finding faces of patch 1
+Finding faces of patch 2
+Finding faces of patch 3
+Finding faces of patch 4
+Finding faces of patch 5
+Finding faces of patch 6
+
+FaceZones:
+Zone	Size
+
+Writing zone 0 to cellZone internal and cellSet
+End
+

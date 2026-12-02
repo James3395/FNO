@@ -1,0 +1,1 @@
+full_physcont: 训练完成，最优 val_relL2=0.19952 @ epoch 4

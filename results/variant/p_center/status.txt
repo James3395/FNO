@@ -1,0 +1,1 @@
+p_center: 训练完成，最优 val_relL2=0.08274 @ epoch 17

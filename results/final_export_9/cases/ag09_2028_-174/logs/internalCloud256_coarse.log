@@ -1,0 +1,59 @@
+/*---------------------------------------------------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  5.x                                   |
+|   \\  /    A nd           | Web:      www.OpenFOAM.org                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+Build  : 5.x-68e8507efb72
+Exec   : postProcess -func internalCloud256 -time 3000
+Date   : Nov 29 2026
+Time   : 13:11:08
+Host   : "autodl-container-2201459dc8-93ec1306"
+PID    : 9194
+I/O    : uncollated
+Case   : /root/finecfd_work/cases/ag09_2028_-174/coarse
+nProcs : 1
+sigFpe : Enabling floating point exception trapping (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 10)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+Create mesh for time = 3000
+
+--> FOAM Warning : 
+    From function bool Foam::functionObjectList::read()
+    in file db/functionObjects/functionObjectList/functionObjectList.C at line 675
+    Caught FatalError 
+--> FOAM FATAL ERROR: 
+Unknown function type internalCloud
+
+Valid functions are : 
+
+6
+(
+patchProbes
+probes
+psiReactionThermoMoleFractions
+rhoReactionThermoMoleFractions
+sets
+surfaces
+)
+
+
+
+    From function static Foam::autoPtr<Foam::functionObject> Foam::functionObject::New(const Foam::word&, const Foam::Time&, const Foam::dictionary&)
+    in file db/functionObjects/functionObject/functionObject.C at line 100.
+
+Time = 3000
+
+Reading fields:
+    volScalarFields: p
+    volVectorFields: U
+
+Executing functionObjects
+
+End
+

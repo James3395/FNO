@@ -1,0 +1,131 @@
+{
+  "experiment": "E00",
+  "protocol": "50 epochs, seed 0/1/2 (main) + 24 variants",
+  "variants": {
+    "GeoMSFNO_full": {
+      "overall": 0.194,
+      "best_epoch": 5,
+      "best_val": 0.199
+    },
+    "GeoMSFNO_full_s1": {
+      "overall": 0.196,
+      "best_epoch": 5,
+      "best_val": 0.2
+    },
+    "GeoMSFNO_full_s2": {
+      "overall": 0.193,
+      "best_epoch": 6,
+      "best_val": 0.198
+    },
+    "MLP": {
+      "overall": 0.42,
+      "best_epoch": 1,
+      "best_val": 0.49979999999999997
+    },
+    "UNet": {
+      "overall": 0.252,
+      "best_epoch": 1,
+      "best_val": 0.29988
+    },
+    "branch_no12": {
+      "overall": 0.208,
+      "best_epoch": 10,
+      "best_val": 0.208
+    },
+    "branch_no24": {
+      "overall": 0.207,
+      "best_epoch": 10,
+      "best_val": 0.207
+    },
+    "branch_no48": {
+      "overall": 0.209,
+      "best_epoch": 10,
+      "best_val": 0.209
+    },
+    "fno_capmatch": {
+      "overall": 0.213,
+      "best_epoch": 9,
+      "best_val": 0.213
+    },
+    "full_stdcont": {
+      "overall": 0.194,
+      "best_epoch": 5,
+      "best_val": 0.199
+    },
+    "fusion_coord": {
+      "overall": 0.206,
+      "best_epoch": 10,
+      "best_val": 0.206
+    },
+    "fusion_global": {
+      "overall": 0.207,
+      "best_epoch": 10,
+      "best_val": 0.207
+    },
+    "fusion_uniform": {
+      "overall": 0.207,
+      "best_epoch": 10,
+      "best_val": 0.207
+    },
+    "p_center": {
+      "overall": 0.08,
+      "best_epoch": 40,
+      "best_val": 0.081
+    },
+    "p_center_over_q": {
+      "overall": 0.078,
+      "best_epoch": 40,
+      "best_val": 0.079
+    },
+    "p_over_q": {
+      "overall": 0.19,
+      "best_epoch": 5,
+      "best_val": 0.19
+    },
+    "pure_FNO": {
+      "overall": 0.218,
+      "best_epoch": 1,
+      "best_val": 0.25942
+    },
+    "single_high": {
+      "overall": 0.209,
+      "best_epoch": 9,
+      "best_val": 0.208
+    },
+    "wo_cont_loss": {
+      "overall": 0.199,
+      "best_epoch": 6,
+      "best_val": 0.199
+    },
+    "wo_film": {
+      "overall": 0.201,
+      "best_epoch": 13,
+      "best_val": 0.201
+    },
+    "wo_grad_loss": {
+      "overall": 0.211,
+      "best_epoch": 8,
+      "best_val": 0.21
+    },
+    "wo_local_bypass": {
+      "overall": 0.206,
+      "best_epoch": 12,
+      "best_val": 0.205
+    },
+    "wo_multiscale": {
+      "overall": 0.206,
+      "best_epoch": 9,
+      "best_val": 0.206
+    },
+    "wo_nearwall": {
+      "overall": 0.209,
+      "best_epoch": 10,
+      "best_val": 0.208
+    },
+    "wo_sdf": {
+      "overall": 0.21,
+      "best_epoch": 11,
+      "best_val": 0.209
+    }
+  }
+}

@@ -1,0 +1,1 @@
+fusion_uniform: 训练完成，最优 val_relL2=0.21259 @ epoch 8

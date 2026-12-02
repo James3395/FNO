@@ -1,0 +1,58 @@
+Starting ah94156_8589_1912 coarse block 1: iterations through 500
+{"converged": false, "iterations": 790, "final_residual": null, "last_50_cl_relative_span": 0.017425282460543503, "last_50_cd_relative_span": 0.036157968119828916, "CL": 1.323415, "CD": 0.06488776, "residual_threshold": 1e-06, "force_relative_span_threshold": 0.001, "force_span_definition": "(max-min)/abs(mean) over final 50 iterations"}
+Starting ah94156_8589_1912 coarse block 2: iterations through 1000
+{"converged": false, "iterations": 1000, "final_residual": 0.000148897, "last_50_cl_relative_span": 0.011563033273599421, "last_50_cd_relative_span": 0.03885551742519279, "CL": 1.403486, "CD": 0.06009434, "residual_threshold": 1e-06, "force_relative_span_threshold": 0.001, "force_span_definition": "(max-min)/abs(mean) over final 50 iterations"}
+Starting ah94156_8589_1912 coarse block 3: iterations through 1500
+{"converged": false, "iterations": 1500, "final_residual": 3.48271e-05, "last_50_cl_relative_span": 0.004422753856154299, "last_50_cd_relative_span": 0.017844928824833673, "CL": 1.520835, "CD": 0.05182566, "residual_threshold": 1e-06, "force_relative_span_threshold": 0.001, "force_span_definition": "(max-min)/abs(mean) over final 50 iterations"}
+Starting ah94156_8589_1912 coarse block 4: iterations through 2000
+{"converged": false, "iterations": 2000, "final_residual": 1.37801e-05, "last_50_cl_relative_span": 0.001585002062107476, "last_50_cd_relative_span": 0.006109924305227543, "CL": 1.558957, "CD": 0.04668809, "residual_threshold": 1e-06, "force_relative_span_threshold": 0.001, "force_span_definition": "(max-min)/abs(mean) over final 50 iterations"}
+Starting ah94156_8589_1912 coarse block 5: iterations through 2500
+{"converged": false, "iterations": 2500, "final_residual": 6.69039e-06, "last_50_cl_relative_span": 0.0007906806996796211, "last_50_cd_relative_span": 0.002416749445518137, "CL": 1.57647, "CD": 0.04496481, "residual_threshold": 1e-06, "force_relative_span_threshold": 0.001, "force_span_definition": "(max-min)/abs(mean) over final 50 iterations"}
+Starting ah94156_8589_1912 coarse block 6: iterations through 3000
+{"converged": false, "iterations": 3000, "final_residual": 2.71576e-06, "last_50_cl_relative_span": 0.0003231701864192501, "last_50_cd_relative_span": 0.0012479809741768192, "CL": 1.584557, "CD": 0.0441401, "residual_threshold": 1e-06, "force_relative_span_threshold": 0.001, "force_span_definition": "(max-min)/abs(mean) over final 50 iterations"}
+Starting ah94156_8589_1912 coarse block 7: iterations through 3500
+{"converged": false, "iterations": 3500, "final_residual": 1.15848e-06, "last_50_cl_relative_span": 0.0001347812721648662, "last_50_cd_relative_span": 0.000516622297292301, "CL": 1.587863, "CD": 0.04377325, "residual_threshold": 1e-06, "force_relative_span_threshold": 0.001, "force_span_definition": "(max-min)/abs(mean) over final 50 iterations"}
+Starting ah94156_8589_1912 coarse block 8: iterations through 4000
+{"converged": true, "iterations": 4000, "final_residual": 9.82192e-07, "last_50_cl_relative_span": 5.977635638967987e-05, "last_50_cd_relative_span": 0.00021889221232218207, "CL": 1.589304, "CD": 0.04362435, "residual_threshold": 1e-06, "force_relative_span_threshold": 0.001, "force_span_definition": "(max-min)/abs(mean) over final 50 iterations"}
+{
+  "case": "ah94156_8589_1912",
+  "level": "coarse",
+  "file": "ah94156_8589_1912",
+  "airfoil": "ah94156",
+  "Ux": 85.89,
+  "Uy": 19.12,
+  "Uinf": 87.99242296925344,
+  "alpha_deg": 12.549995669792985,
+  "chord_m": 1.0,
+  "grid_level": "coarse",
+  "mesh_length_scale": 0.4,
+  "airfoil_point_spacing_m": 0.002,
+  "farfield_point_spacing_m": 0.08000000000000002,
+  "source_repository": "https://github.com/thunil/Deep-Flow-Prediction",
+  "source_commit": "1fd9822aa32bea7c9c83e60e613fd86fd34f9f93",
+  "solver": "simpleFoam",
+  "turbulence_model": "SpalartAllmaras",
+  "nu_m2_s": 1e-05,
+  "rho_kg_m3": 1.0,
+  "pressure_reference": "pRefCell=0; pRefValue=0; p multiplied by rho=1 for Pa",
+  "array_axis_order": "x,y",
+  "coordinate_convention": "pixel centers; x,y in [-1,1] for 256 output",
+  "gmsh_version": "4.8.4",
+  "openfoam_version": "OpenFOAM-5.0",
+  "requested_ranks": 8,
+  "mesh_cells": 171848,
+  "min_cell_measure": 8.41117e-07,
+  "min_cell_m": 0.0009171243100038293,
+  "min_cell_definition": "sqrt(min cell volume); 2D extrusion thickness is 1 m",
+  "iterations": 4000,
+  "final_residual": 9.82192e-07,
+  "CL": 1.589304,
+  "CD": 0.04362435,
+  "last_50_cl_relative_span": 5.977635638967987e-05,
+  "last_50_cd_relative_span": 0.00021889221232218207,
+  "converged": true,
+  "final_time_directory": "4000",
+  "solver_version": "OpenFOAM-5.0",
+  "mpi_ranks": 8,
+  "convergence_protocol": "500-iteration blocks; continue until residual<=1e-6 and final-50 CL/CD span<=0.1%"
+}

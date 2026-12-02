@@ -1,0 +1,212 @@
+/*---------------------------------------------------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  5.x                                   |
+|   \\  /    A nd           | Web:      www.OpenFOAM.org                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+Build  : 5.x-68e8507efb72
+Exec   : decomposePar -force
+Date   : Nov 29 2026
+Time   : 18:40:07
+Host   : "autodl-container-48244ca5f1-76848325"
+PID    : 29251
+I/O    : uncollated
+Case   : /root/finecfd_fine/cases/ag09_2028_-174/fine
+nProcs : 1
+sigFpe : Enabling floating point exception trapping (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 10)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+
+
+Decomposing mesh region0
+
+Create mesh
+
+Calculating distribution of cells
+Selecting decompositionMethod simple
+
+Finished decomposition in 1.6 s
+
+Calculating original mesh data
+
+Distributing cells to processors
+
+Distributing faces to processors
+
+Distributing points to processors
+
+Constructing processor meshes
+
+Processor 0
+    Number of cells = 171111
+    Number of faces shared with processor 1 = 834
+    Number of processor patches = 1
+    Number of processor faces = 834
+    Number of boundary faces = 342951
+
+Processor 1
+    Number of cells = 171111
+    Number of faces shared with processor 0 = 834
+    Number of faces shared with processor 2 = 1042
+    Number of processor patches = 2
+    Number of processor faces = 1876
+    Number of boundary faces = 342363
+
+Processor 2
+    Number of cells = 171111
+    Number of faces shared with processor 1 = 1042
+    Number of faces shared with processor 3 = 1290
+    Number of processor patches = 2
+    Number of processor faces = 2332
+    Number of boundary faces = 342305
+
+Processor 3
+    Number of cells = 171111
+    Number of faces shared with processor 2 = 1290
+    Number of faces shared with processor 4 = 1638
+    Number of processor patches = 2
+    Number of processor faces = 2928
+    Number of boundary faces = 342263
+
+Processor 4
+    Number of cells = 171111
+    Number of faces shared with processor 3 = 1638
+    Number of faces shared with processor 5 = 1820
+    Number of processor patches = 2
+    Number of processor faces = 3458
+    Number of boundary faces = 342655
+
+Processor 5
+    Number of cells = 171111
+    Number of faces shared with processor 4 = 1820
+    Number of faces shared with processor 6 = 1898
+    Number of processor patches = 2
+    Number of processor faces = 3718
+    Number of boundary faces = 342723
+
+Processor 6
+    Number of cells = 171111
+    Number of faces shared with processor 5 = 1898
+    Number of faces shared with processor 7 = 1937
+    Number of processor patches = 2
+    Number of processor faces = 3835
+    Number of boundary faces = 342692
+
+Processor 7
+    Number of cells = 171111
+    Number of faces shared with processor 6 = 1937
+    Number of faces shared with processor 8 = 1942
+    Number of processor patches = 2
+    Number of processor faces = 3879
+    Number of boundary faces = 342684
+
+Processor 8
+    Number of cells = 171111
+    Number of faces shared with processor 7 = 1942
+    Number of faces shared with processor 9 = 1937
+    Number of processor patches = 2
+    Number of processor faces = 3879
+    Number of boundary faces = 342682
+
+Processor 9
+    Number of cells = 171110
+    Number of faces shared with processor 8 = 1937
+    Number of faces shared with processor 10 = 1931
+    Number of processor patches = 2
+    Number of processor faces = 3868
+    Number of boundary faces = 342684
+
+Processor 10
+    Number of cells = 171110
+    Number of faces shared with processor 9 = 1931
+    Number of faces shared with processor 11 = 1914
+    Number of processor patches = 2
+    Number of processor faces = 3845
+    Number of boundary faces = 342695
+
+Processor 11
+    Number of cells = 171110
+    Number of faces shared with processor 10 = 1914
+    Number of faces shared with processor 12 = 1824
+    Number of processor patches = 2
+    Number of processor faces = 3738
+    Number of boundary faces = 342726
+
+Processor 12
+    Number of cells = 171110
+    Number of faces shared with processor 11 = 1824
+    Number of faces shared with processor 13 = 1486
+    Number of processor patches = 2
+    Number of processor faces = 3310
+    Number of boundary faces = 342600
+
+Processor 13
+    Number of cells = 171110
+    Number of faces shared with processor 12 = 1486
+    Number of faces shared with processor 14 = 1176
+    Number of processor patches = 2
+    Number of processor faces = 2662
+    Number of boundary faces = 342282
+
+Processor 14
+    Number of cells = 171110
+    Number of faces shared with processor 13 = 1176
+    Number of faces shared with processor 15 = 934
+    Number of processor patches = 2
+    Number of processor faces = 2110
+    Number of boundary faces = 342334
+
+Processor 15
+    Number of cells = 171110
+    Number of faces shared with processor 14 = 934
+    Number of processor patches = 1
+    Number of processor faces = 934
+    Number of boundary faces = 342934
+
+Number of processor faces = 23603
+Max number of cells = 171111 (0.000255683% above average 171111)
+Max number of processor patches = 2 (6.66667% above average 1.875)
+Max number of faces between processors = 3879 (31.4748% above average 2950.38)
+
+Time = 20000
+
+Processor 0: field transfer
+Detected additional non-decomposed files in "/root/finecfd_fine/cases/ag09_2028_-174/fine/20000/uniform"
+Processor 1: field transfer
+Detected additional non-decomposed files in "/root/finecfd_fine/cases/ag09_2028_-174/fine/20000/uniform"
+Processor 2: field transfer
+Detected additional non-decomposed files in "/root/finecfd_fine/cases/ag09_2028_-174/fine/20000/uniform"
+Processor 3: field transfer
+Detected additional non-decomposed files in "/root/finecfd_fine/cases/ag09_2028_-174/fine/20000/uniform"
+Processor 4: field transfer
+Detected additional non-decomposed files in "/root/finecfd_fine/cases/ag09_2028_-174/fine/20000/uniform"
+Processor 5: field transfer
+Detected additional non-decomposed files in "/root/finecfd_fine/cases/ag09_2028_-174/fine/20000/uniform"
+Processor 6: field transfer
+Detected additional non-decomposed files in "/root/finecfd_fine/cases/ag09_2028_-174/fine/20000/uniform"
+Processor 7: field transfer
+Detected additional non-decomposed files in "/root/finecfd_fine/cases/ag09_2028_-174/fine/20000/uniform"
+Processor 8: field transfer
+Detected additional non-decomposed files in "/root/finecfd_fine/cases/ag09_2028_-174/fine/20000/uniform"
+Processor 9: field transfer
+Detected additional non-decomposed files in "/root/finecfd_fine/cases/ag09_2028_-174/fine/20000/uniform"
+Processor 10: field transfer
+Detected additional non-decomposed files in "/root/finecfd_fine/cases/ag09_2028_-174/fine/20000/uniform"
+Processor 11: field transfer
+Detected additional non-decomposed files in "/root/finecfd_fine/cases/ag09_2028_-174/fine/20000/uniform"
+Processor 12: field transfer
+Detected additional non-decomposed files in "/root/finecfd_fine/cases/ag09_2028_-174/fine/20000/uniform"
+Processor 13: field transfer
+Detected additional non-decomposed files in "/root/finecfd_fine/cases/ag09_2028_-174/fine/20000/uniform"
+Processor 14: field transfer
+Detected additional non-decomposed files in "/root/finecfd_fine/cases/ag09_2028_-174/fine/20000/uniform"
+Processor 15: field transfer
+Detected additional non-decomposed files in "/root/finecfd_fine/cases/ag09_2028_-174/fine/20000/uniform"
+
+End
+

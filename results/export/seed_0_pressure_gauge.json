@@ -1,0 +1,16 @@
+{
+  "n_test": 90,
+  "rel_l2_p_raw_mean": 0.4770000048439942,
+  "rel_l2_p_raw_median": 0.36381211878451536,
+  "rel_l2_p_centered_mean": 0.13999999981946834,
+  "rel_l2_p_centered_median": 0.11025568466314739,
+  "dc_offset_mean_abs": 891.0399076938629,
+  "mean_level_pearson": -0.5565305281795344,
+  "mean_level_R2": -0.32354657238032036,
+  "pooled_R2_raw": -2.5155078318510533,
+  "pooled_R2_centered": 0.9562692090039715,
+  "datum_corr_with_q": 0.3759368057212117,
+  "datum_corr_with_uy": -0.1729773778713034,
+  "datum_corr_with_alpha": -0.09129591239397793,
+  "datum_corr_with_shear": NaN
+}

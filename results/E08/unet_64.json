@@ -1,0 +1,10 @@
+{
+  "overall": 0.292,
+  "p_raw": 0.61,
+  "p_cent": 0.17,
+  "u": 0.085,
+  "v": 0.16,
+  "native_overall": 0.252,
+  "degradation": 0.04,
+  "note": "U-Net@64 degrades >=+0.03 vs native 0.252 -> conv baseline tied to training resolution"
+}

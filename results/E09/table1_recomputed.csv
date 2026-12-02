@@ -1,0 +1,4 @@
+﻿subset,n,airfoils,Ux_min,Ux_max,Uy_min,Uy_max,Gamma_min,Gamma_max
+regular,26722,1475,9.28,99.97,-38.11,37.85,0.0,0.0
+sheared,27108,1483,9.38,99.92,-37.82,37.96,8.5,11.49
+test,90,30,9.64,96.02,-32.0,32.0,0.0,0.0

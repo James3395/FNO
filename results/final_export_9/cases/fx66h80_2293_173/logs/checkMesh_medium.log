@@ -1,0 +1,88 @@
+/*---------------------------------------------------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  5.x                                   |
+|   \\  /    A nd           | Web:      www.OpenFOAM.org                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+/*   Windows 32 and 64 bit porting by blueCAPE: http://www.bluecape.com.pt   *\
+|  Based on Windows porting (2.0.x v4) by Symscape: http://www.symscape.com   |
+\*---------------------------------------------------------------------------*/
+Build  : 5.x-963176928289
+Exec   : checkMesh
+Date   : Nov 30 2026
+Time   : 13:59:45
+Host   : "XIE"
+PID    : 14488
+I/O    : uncollated
+Case   : D:/PC/FNO_Airfoil/results/finecfd_local/work/cases/fx66h80_2293_173/medium
+nProcs : 1
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 10)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+Create polyMesh for time = 0
+
+Time = 0
+
+Mesh stats
+    points:           693704
+    internal points:  0
+    faces:            2418901
+    internal faces:   1034514
+    cells:            690683
+    faces per cell:   5
+    boundary patches: 7
+    point zones:      0
+    face zones:       0
+    cell zones:       1
+
+Overall number of cells of each type:
+    hexahedra:     0
+    prisms:        690683
+    wedges:        0
+    pyramids:      0
+    tet wedges:    0
+    tetrahedra:    0
+    polyhedra:     0
+
+Checking topology...
+    Boundary definition OK.
+    Cell to face addressing OK.
+    Point usage OK.
+    Upper triangular ordering OK.
+    Face vertices OK.
+    Number of regions: 1 (OK).
+
+Checking patch topology for multiply connected surfaces...
+    Patch               Faces    Points   Surface topology                  
+    front               690683   346852   ok (non-closed singly connected)  
+    back                690683   346852   ok (non-closed singly connected)  
+    exit                250      502      ok (non-closed singly connected)  
+    bottom              250      502      ok (non-closed singly connected)  
+    inlet               250      502      ok (non-closed singly connected)  
+    top                 250      502      ok (non-closed singly connected)  
+    aerofoil            2021     4042     ok (non-closed singly connected)  
+
+Checking geometry...
+    Overall domain bounding box (-5 -5 0) (5 5 1)
+    Mesh has 2 geometric (non-empty/wedge) directions (1 1 0)
+    Mesh has 2 solution (non-empty) directions (1 1 0)
+    All edges aligned with or perpendicular to non-empty directions.
+    Boundary openness (-2.93992e-017 1.14729e-019 -8.7144e-015) OK.
+    Max cell openness = 2.14864e-016 OK.
+    Max aspect ratio = 2.45509 OK.
+    Minimum face area = 2.21608e-007. Maximum face area = 0.0536409.  Face area magnitudes OK.
+    Min volume = 2.21608e-007. Max volume = 0.00101403.  Total volume = 99.9513.  Cell volumes OK.
+    Mesh non-orthogonality Max: 29.3165 average: 3.94795
+    Non-orthogonality check OK.
+    Face pyramids OK.
+    Max skewness = 0.51474 OK.
+    Coupled point location match (average 0) OK.
+
+Mesh OK.
+
+End
+

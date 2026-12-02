@@ -1,0 +1,1 @@
+seed2_full: 训练完成，最优 val_relL2=0.19800 @ epoch 5

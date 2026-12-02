@@ -1,0 +1,1 @@
+fusion_global: 训练完成，最优 val_relL2=0.21103 @ epoch 8

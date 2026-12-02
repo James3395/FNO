@@ -1,0 +1,1 @@
+branch_no48: 训练完成，最优 val_relL2=0.21112 @ epoch 12

@@ -1,0 +1,73 @@
+Starting n64012a_4955_-825 medium block 1: iterations through 500
+{"converged": false, "iterations": 500, "final_residual": 0.000290895, "last_50_cl_relative_span": 0.045468052736242666, "last_50_cd_relative_span": 0.012605997280249373, "CL": -0.6186679, "CD": 0.07657261, "residual_threshold": 1e-06, "force_relative_span_threshold": 0.001, "force_span_definition": "(max-min)/abs(mean) over final 50 iterations"}
+Starting n64012a_4955_-825 medium block 2: iterations through 1000
+{"converged": false, "iterations": 1000, "final_residual": 0.000124148, "last_50_cl_relative_span": 0.009591419527743962, "last_50_cd_relative_span": 0.02981461551183571, "CL": -0.779308, "CD": 0.06481967, "residual_threshold": 1e-06, "force_relative_span_threshold": 0.001, "force_span_definition": "(max-min)/abs(mean) over final 50 iterations"}
+Starting n64012a_4955_-825 medium block 3: iterations through 1500
+{"converged": false, "iterations": 1500, "final_residual": 7.98277e-05, "last_50_cl_relative_span": 0.0036994917173638108, "last_50_cd_relative_span": 0.0254222579557521, "CL": -0.786975, "CD": 0.0474863, "residual_threshold": 1e-06, "force_relative_span_threshold": 0.001, "force_span_definition": "(max-min)/abs(mean) over final 50 iterations"}
+Starting n64012a_4955_-825 medium block 4: iterations through 2000
+{"converged": false, "iterations": 2000, "final_residual": 8.11059e-05, "last_50_cl_relative_span": 0.003613130204270749, "last_50_cd_relative_span": 0.012334559336860637, "CL": -0.7528092, "CD": 0.03966671, "residual_threshold": 1e-06, "force_relative_span_threshold": 0.001, "force_span_definition": "(max-min)/abs(mean) over final 50 iterations"}
+Starting n64012a_4955_-825 medium block 5: iterations through 2500
+{"converged": false, "iterations": 2500, "final_residual": 5.85891e-05, "last_50_cl_relative_span": 0.002860534698834519, "last_50_cd_relative_span": 0.008288673268739529, "CL": -0.7502625, "CD": 0.03895206, "residual_threshold": 1e-06, "force_relative_span_threshold": 0.001, "force_span_definition": "(max-min)/abs(mean) over final 50 iterations"}
+Starting n64012a_4955_-825 medium block 6: iterations through 3000
+{"converged": false, "iterations": 3000, "final_residual": 8.45534e-05, "last_50_cl_relative_span": 0.004446357904655583, "last_50_cd_relative_span": 0.005831752484923191, "CL": -0.781931, "CD": 0.04277777, "residual_threshold": 1e-06, "force_relative_span_threshold": 0.001, "force_span_definition": "(max-min)/abs(mean) over final 50 iterations"}
+Starting n64012a_4955_-825 medium block 7: iterations through 3500
+{"converged": false, "iterations": 3500, "final_residual": 3.50176e-05, "last_50_cl_relative_span": 0.004089333623347022, "last_50_cd_relative_span": 0.001895207518345766, "CL": -0.8197677, "CD": 0.04358336, "residual_threshold": 1e-06, "force_relative_span_threshold": 0.001, "force_span_definition": "(max-min)/abs(mean) over final 50 iterations"}
+Starting n64012a_4955_-825 medium block 8: iterations through 4000
+{"converged": false, "iterations": 4000, "final_residual": 8.67521e-06, "last_50_cl_relative_span": 0.0020833762902071518, "last_50_cd_relative_span": 0.003287309986567844, "CL": -0.8448746, "CD": 0.04229757, "residual_threshold": 1e-06, "force_relative_span_threshold": 0.001, "force_span_definition": "(max-min)/abs(mean) over final 50 iterations"}
+Starting n64012a_4955_-825 medium block 9: iterations through 4500
+{"converged": false, "iterations": 4500, "final_residual": 6.36222e-06, "last_50_cl_relative_span": 0.0009860096144698814, "last_50_cd_relative_span": 0.002648954937223664, "CL": -0.8575025, "CD": 0.04110093, "residual_threshold": 1e-06, "force_relative_span_threshold": 0.001, "force_span_definition": "(max-min)/abs(mean) over final 50 iterations"}
+Starting n64012a_4955_-825 medium block 10: iterations through 5000
+{"converged": false, "iterations": 5000, "final_residual": 6.9367e-06, "last_50_cl_relative_span": 0.00040435487698484536, "last_50_cd_relative_span": 0.002102562181128113, "CL": -0.86278, "CD": 0.04010461, "residual_threshold": 1e-06, "force_relative_span_threshold": 0.001, "force_span_definition": "(max-min)/abs(mean) over final 50 iterations"}
+Starting n64012a_4955_-825 medium block 11: iterations through 5500
+{"converged": false, "iterations": 5500, "final_residual": 4.30022e-06, "last_50_cl_relative_span": 0.000359144803515936, "last_50_cd_relative_span": 0.0006683032063459997, "CL": -0.8658255, "CD": 0.03958001, "residual_threshold": 1e-06, "force_relative_span_threshold": 0.001, "force_span_definition": "(max-min)/abs(mean) over final 50 iterations"}
+Starting n64012a_4955_-825 medium block 12: iterations through 6000
+{"converged": false, "iterations": 6000, "final_residual": 3.5674e-06, "last_50_cl_relative_span": 0.00037829038287005536, "last_50_cd_relative_span": 0.00015932536584242565, "CL": -0.8690734, "CD": 0.03947535, "residual_threshold": 1e-06, "force_relative_span_threshold": 0.001, "force_span_definition": "(max-min)/abs(mean) over final 50 iterations"}
+Starting n64012a_4955_-825 medium block 13: iterations through 6500
+{"converged": false, "iterations": 6500, "final_residual": 2.94806e-06, "last_50_cl_relative_span": 0.00033138975193174974, "last_50_cd_relative_span": 0.00026339233421421245, "CL": -0.8722252, "CD": 0.03940409, "residual_threshold": 1e-06, "force_relative_span_threshold": 0.001, "force_span_definition": "(max-min)/abs(mean) over final 50 iterations"}
+Starting n64012a_4955_-825 medium block 14: iterations through 7000
+{"converged": false, "iterations": 7000, "final_residual": 1.11367e-06, "last_50_cl_relative_span": 0.00024500796219855797, "last_50_cd_relative_span": 0.00028598590107833775, "CL": -0.874767, "CD": 0.03929663, "residual_threshold": 1e-06, "force_relative_span_threshold": 0.001, "force_span_definition": "(max-min)/abs(mean) over final 50 iterations"}
+Starting n64012a_4955_-825 medium block 15: iterations through 7500
+{"converged": true, "iterations": 7500, "final_residual": 9.6196e-07, "last_50_cl_relative_span": 0.00016543521673408951, "last_50_cd_relative_span": 0.0002494734464978787, "CL": -0.8765458, "CD": 0.03919742, "residual_threshold": 1e-06, "force_relative_span_threshold": 0.001, "force_span_definition": "(max-min)/abs(mean) over final 50 iterations"}
+{
+  "case": "n64012a_4955_-825",
+  "level": "medium",
+  "file": "n64012a_4955_-825",
+  "airfoil": "n64012a",
+  "Ux": 49.55,
+  "Uy": -8.25,
+  "Uinf": 50.232111243705454,
+  "alpha_deg": -9.452946364628193,
+  "chord_m": 1.0,
+  "grid_level": "medium",
+  "mesh_length_scale": 0.2,
+  "airfoil_point_spacing_m": 0.001,
+  "farfield_point_spacing_m": 0.04000000000000001,
+  "source_repository": "https://github.com/thunil/Deep-Flow-Prediction",
+  "source_commit": "1fd9822aa32bea7c9c83e60e613fd86fd34f9f93",
+  "solver": "simpleFoam",
+  "turbulence_model": "SpalartAllmaras",
+  "nu_m2_s": 1e-05,
+  "rho_kg_m3": 1.0,
+  "pressure_reference": "pRefCell=0; pRefValue=0; p multiplied by rho=1 for Pa",
+  "array_axis_order": "x,y",
+  "coordinate_convention": "pixel centers; x,y in [-1,1] for 256 output",
+  "gmsh_version": "4.8.4",
+  "openfoam_version": "OpenFOAM-5.0",
+  "requested_ranks": 8,
+  "mesh_cells": 686018,
+  "min_cell_measure": 2.1763e-07,
+  "min_cell_m": 0.0004665083064640972,
+  "min_cell_definition": "sqrt(min cell volume); 2D extrusion thickness is 1 m",
+  "iterations": 7500,
+  "final_residual": 9.6196e-07,
+  "CL": -0.8765458,
+  "CD": 0.03919742,
+  "last_50_cl_relative_span": 0.00016543521673408951,
+  "last_50_cd_relative_span": 0.0002494734464978787,
+  "converged": true,
+  "final_time_directory": "7500",
+  "solver_version": "OpenFOAM-5.0",
+  "mpi_ranks": 8,
+  "convergence_protocol": "500-iteration blocks; continue until residual<=1e-6 and final-50 CL/CD span<=0.1%",
+  "bounded_budget": false
+}

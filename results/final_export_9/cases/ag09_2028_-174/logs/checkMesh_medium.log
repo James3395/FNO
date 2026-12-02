@@ -1,0 +1,86 @@
+/*---------------------------------------------------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  5.x                                   |
+|   \\  /    A nd           | Web:      www.OpenFOAM.org                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+Build  : 5.x-68e8507efb72
+Exec   : checkMesh
+Date   : Nov 29 2026
+Time   : 14:56:22
+Host   : "autodl-container-48244ca5f1-76848325"
+PID    : 7738
+I/O    : uncollated
+Case   : /root/finecfd_work/cases/ag09_2028_-174/medium
+nProcs : 1
+sigFpe : Enabling floating point exception trapping (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 10)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+Create polyMesh for time = 0
+
+Time = 0
+
+Mesh stats
+    points:           688610
+    internal points:  0
+    faces:            2401081
+    internal faces:   1026879
+    cells:            685592
+    faces per cell:   5
+    boundary patches: 7
+    point zones:      0
+    face zones:       0
+    cell zones:       1
+
+Overall number of cells of each type:
+    hexahedra:     0
+    prisms:        685592
+    wedges:        0
+    pyramids:      0
+    tet wedges:    0
+    tetrahedra:    0
+    polyhedra:     0
+
+Checking topology...
+    Boundary definition OK.
+    Cell to face addressing OK.
+    Point usage OK.
+    Upper triangular ordering OK.
+    Face vertices OK.
+    Number of regions: 1 (OK).
+
+Checking patch topology for multiply connected surfaces...
+    Patch               Faces    Points   Surface topology                  
+    front               685592   344305   ok (non-closed singly connected)  
+    back                685592   344305   ok (non-closed singly connected)  
+    exit                250      502      ok (non-closed singly connected)  
+    bottom              250      502      ok (non-closed singly connected)  
+    inlet               250      502      ok (non-closed singly connected)  
+    top                 250      502      ok (non-closed singly connected)  
+    aerofoil            2018     4036     ok (non-closed singly connected)  
+
+Checking geometry...
+    Overall domain bounding box (-5 -5 0) (5 5 1)
+    Mesh has 2 geometric (non-empty/wedge) directions (1 1 0)
+    Mesh has 2 solution (non-empty) directions (1 1 0)
+    All edges aligned with or perpendicular to non-empty directions.
+    Boundary openness (-1.93688e-17 -3.75975e-17 1.10788e-14) OK.
+    Max cell openness = 2.20302e-16 OK.
+    Max aspect ratio = 2.50566 OK.
+    Minimum face area = 2.26865e-07. Maximum face area = 0.0558543.  Face area magnitudes OK.
+    Min volume = 2.26865e-07. Max volume = 0.00103313.  Total volume = 99.9687.  Cell volumes OK.
+    Mesh non-orthogonality Max: 30.8858 average: 3.89775
+    Non-orthogonality check OK.
+    Face pyramids OK.
+    Max skewness = 0.505514 OK.
+    Coupled point location match (average 0) OK.
+
+Mesh OK.
+
+End
+

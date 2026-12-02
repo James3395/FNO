@@ -1,0 +1,8 @@
+{
+  "available": true,
+  "source": "Thuerey 2020 archive convergence.pkl",
+  "n_cases": 500,
+  "final_residual_median": 1e-06,
+  "iterations": 500,
+  "note": "source simpleFoam converged; residual median ~1e-6"
+}

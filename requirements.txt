@@ -1,0 +1,21 @@
+# GeoMSFNO 运行依赖
+#
+# 安装：
+#   pip install -r requirements.txt
+# 若需要指定 CUDA 版本的 PyTorch，请先单独装 torch，例如：
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu121
+#   pip install -r requirements.txt --no-deps    # 避免覆盖刚装好的 torch
+#
+# 版本下限说明：
+#   torch>=2.1   —— 代码用到 torch.load(weights_only=...)、torch.amp.GradScaler("cuda")、
+#                   torch.OutOfMemoryError 等 2.x API
+#   numpy        —— torch<2.2 请固定 numpy<2（ABI 不兼容会报 _ARRAY_API not found）；
+#                   torch>=2.2 可用 numpy 2.x
+
+torch>=2.1.0
+numpy>=1.24
+scipy>=1.10
+pandas>=1.5
+PyYAML>=6.0
+matplotlib>=3.6
+tqdm>=4.64

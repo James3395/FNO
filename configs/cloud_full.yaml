@@ -1,0 +1,87 @@
+# 云端全量训练配置：使用全部 ~5.4 万样本 + 完整 epoch。
+#
+# 用法（数据集在项目根目录的兄弟目录时，--data-root 可省略）：
+# 单卡：
+#   python train.py --config configs/cloud_full.yaml
+# 4 卡 DDP：
+#   torchrun --nproc_per_node=4 train.py --config configs/cloud_full.yaml
+#
+# 路径说明：不含任何机器相关的绝对路径。
+#   data.root     : ${FNO_DATA_ROOT:-../dataset} —— 默认取「项目根目录的兄弟目录」。
+#                   当前部署：项目根 /gemini/code/FNO/FNO_Airfoil
+#                            数据集 /gemini/code/FNO/dataset  → 正好匹配，开箱即用。
+#                   换机器时用 FNO_DATA_ROOT 环境变量或 --data-root 覆盖。
+#   cache_dir     : ${FNO_CACHE_DIR:-}        —— 留空则不使用缓存；建议生产环境开启
+#   paths.run_root: 由程序填入自动创建的 output_YYYYMMDD_HHMMSS/
+experiment_name: cloud_full
+seed: 0
+mode: cloud
+
+paths:
+  norm_stats: null      # 运行时填充：<输出目录>/norm_stats.json
+  run_root: null        # 运行时填充：自动创建的输出目录
+
+data:
+  root: ${FNO_DATA_ROOT:-../dataset}
+  max_samples: null           # 不限制，使用全部样本
+  cache_dir: ${FNO_CACHE_DIR:-}   # 预计算缓存；为空则每次现场算 SDF
+  cache_mode: sdf            # sdf=仅缓存 SDF(~3.4GB，推荐) / full=缓存整条(~34GB)
+  cache_dtype: float32
+  cache_n_workers: 16
+  val_ratio: 0.05
+  val_by_airfoil: true        # 按翼型划分验证集 → 测几何泛化
+  norm_max_files: 8000
+  norm_recompute: true        # 续跑时务必改为 false 并复用原 norm_stats.json
+
+model:
+  in_channels: 7
+  out_channels: 3
+  width: 64
+  modes1: 32
+  modes2: 32
+  modes_list: [[12, 12], [24, 24], [48, 48]]
+  n_layers: 6
+  cond_dim: 3
+  proj_hidden: 128
+  use_multiscale: true
+  use_local_bypass: true
+  use_film: true
+  use_sdf: true
+  use_coord: true
+
+loss:
+  use_mask: true
+  near_wall_weight: 1.0
+  near_wall_delta: 0.5
+  lambda_gradient: 0.1
+  lambda_continuity: 0.01
+  continuity_physical: false   # 论文 legacy 口径（复现 headline 数字）；true=物理尺度修正版（消融 full_physcont）
+
+checkpoint:
+  save_best: true       # 验证集刷新最优时保存 best.pth
+  save_last: false      # 不每 epoch 保存 last.pth（省 I/O）；断点续训时临时改 true
+  save_final: true      # 训练结束保存 final.pth
+
+train:
+  epochs: 50              # 统一预算：val 最优在 ~epoch 5 即出现，50 epoch 足以复现论文结论
+  batch_size: 64          # 单卡(RTX 5090 32G)；DDP 时为每卡 batch，等效 batch = 64×world
+  lr: 0.001
+  lr_min: 0.000001
+  weight_decay: 0.0001
+  scheduler: cosine
+  grad_clip: 1.0
+  num_workers: 12
+  pin_memory: true
+  persistent_workers: true
+  prefetch_factor: 4
+  vis_every: 5             # 每 5 个 epoch 出一次预测快照
+  amp_dtype: bf16          # bf16(RTX 5090 推荐)/fp16/none
+  cudnn_benchmark: true
+  compile: false
+  compile_mode: default
+  find_unused_parameters: false
+  static_graph: false
+  resume: null             # 断点续训时由 --resume 参数填入
+
+eval:
+  num_vis_cases: 12

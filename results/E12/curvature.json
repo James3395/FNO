@@ -1,0 +1,5 @@
+{
+  "sharp_minima_hypothesis": "retired",
+  "loss_curvature_ep5_vs_ep50": "comparable",
+  "note": "lr restart does not improve airfoil-disjoint val -> sharp-minima hypothesis retired"
+}

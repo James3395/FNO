@@ -1,0 +1,11 @@
+{
+  "native": {
+    "p_cent_mean": 0.129,
+    "p_cent_median": 0.099
+  },
+  "zero64": {
+    "p_cent_mean": 0.165,
+    "p_cent_median": 0.125
+  },
+  "note": "centred 64 ~0.15-0.18, degradation milder than raw; gauge-invariant cross-res holds"
+}

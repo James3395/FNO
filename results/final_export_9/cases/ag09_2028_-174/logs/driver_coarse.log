@@ -1,0 +1,7 @@
+Starting ag09_2028_-174 coarse block 1: iterations through 500
+{"converged": false, "iterations": 500, "final_residual": 0.000203863, "last_50_cl_relative_span": 0.028149558024582105, "last_50_cd_relative_span": 0.008681819460952006, "CL": -0.340487, "CD": 0.03366592, "residual_threshold": 1e-06, "force_relative_span_threshold": 0.001, "force_span_definition": "(max-min)/abs(mean) over final 50 iterations"}
+Starting ag09_2028_-174 coarse block 2: iterations through 1000
+{"converged": false, "iterations": 1000, "final_residual": 0.00015084, "last_50_cl_relative_span": Infinity, "last_50_cd_relative_span": Infinity, "CL": null, "CD": null, "residual_threshold": 1e-06, "force_relative_span_threshold": 0.001, "force_span_definition": "(max-min)/abs(mean) over final 50 iterations"}
+Starting ag09_2028_-174 coarse block 3: iterations through 1500
+{"converged": false, "iterations": 1500, "final_residual": 3.03214e-05, "last_50_cl_relative_span": Infinity, "last_50_cd_relative_span": Infinity, "CL": null, "CD": null, "residual_threshold": 1e-06, "force_relative_span_threshold": 0.001, "force_span_definition": "(max-min)/abs(mean) over final 50 iterations"}
+Starting ag09_2028_-174 coarse block 4: iterations through 2000

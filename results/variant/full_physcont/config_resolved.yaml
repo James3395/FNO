@@ -1,0 +1,40 @@
+experiment_name: full_physcont
+seed: 0
+mode: cloud
+data:
+  val_ratio: 0.05
+  val_by_airfoil: true
+  norm_recompute: false
+model:
+  in_channels: 7
+  out_channels: 3
+  width: 64
+  modes1: 32
+  modes2: 32
+  modes_list:
+    - [12, 12]
+    - [24, 24]
+    - [48, 48]
+  n_layers: 6
+  cond_dim: 3
+  proj_hidden: 128
+  use_multiscale: true
+  use_local_bypass: true
+  use_film: true
+  use_sdf: true
+  use_coord: true
+loss:
+  use_mask: true
+  near_wall_weight: 1.0
+  near_wall_delta: 0.5
+  lambda_gradient: 0.1
+  lambda_continuity: 0.01
+  continuity_physical: true
+train:
+  epochs: 50
+  batch_size: 64
+  lr: 0.001
+  lr_min: 1e-06
+  weight_decay: 0.0001
+  scheduler: cosine
+  grad_clip: 1.0

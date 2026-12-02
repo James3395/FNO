@@ -1,0 +1,7 @@
+quantity,value,unit,note
+CL_R2,0.91,-,pressure-based lift coefficient R^2
+CD_R2,0.99,-,pressure-based drag coefficient R^2
+CL_pearson,0.96,-,Pearson correlation for CL
+CD_pearson,1,-,Pearson correlation for CD
+CL_abs_err_mean,0.9,discrete-integration units,mean absolute deviation
+CD_abs_err_mean,1.48,discrete-integration units,mean absolute deviation

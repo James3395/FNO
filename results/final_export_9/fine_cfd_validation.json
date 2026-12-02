@@ -1,0 +1,1147 @@
+{
+  "all_cases_passed": true,
+  "all_cases_advisory_grid_checks_passed": false,
+  "cases_with_grid_advisories": [
+    "ag09_2028_-174",
+    "ag09_2155_445",
+    "ah94156_3092_1121",
+    "ah94156_8589_1912",
+    "e221_1045_-35",
+    "fx66h80_2293_173",
+    "e221_5250_-564",
+    "n64012a_4955_-825"
+  ],
+  "cases_with_three_level_grid_evidence": [
+    "ag09_2028_-174"
+  ],
+  "artifact_sha256": {
+    "fine_cfd_fields.npz": "56a31b3e1f2ac980fc6c72fba6554fe1a3ebdd890d6fb67bc7d29d97ef92c101",
+    "fine_cfd_meta.csv": "15623ad1e4c26a487ed4b5a5951e30f8986778c081b24e7c012f999ba2314d4c",
+    "fine_cfd_convergence.csv": "50f3a60a107aca00cb0efd7747ea30a45721de390d66e70c92b043f98e9ae511",
+    "fine_cfd_summary.json": "38fd92800c99deaee218f23d5f2733553db46c47732e866de5e452b59a739c29"
+  },
+  "complete_checksum_manifest": "SHA256SUMS.txt",
+  "cases": [
+    {
+      "file": "ag09_2028_-174",
+      "final_time": 8000,
+      "mesh_cells": {
+        "coarse": 182553,
+        "medium": 685592,
+        "fine": 2737769
+      },
+      "medium_over_coarse_cell_ratio": 3.7555778321911992,
+      "convergence": {
+        "coarse": {
+          "iterations": 3000,
+          "final_residual": 7.20828e-07,
+          "last_50_cl_relative_span": 0.00012536038416047107,
+          "last_50_cd_relative_span": 2.6818056031939064e-05,
+          "CL": -0.3526063,
+          "CD": 0.03057681
+        },
+        "medium": {
+          "iterations": 8000,
+          "final_residual": 8.34846e-07,
+          "last_50_cl_relative_span": 7.676792912290138e-05,
+          "last_50_cd_relative_span": 1.3182471328696728e-05,
+          "CL": -0.3334859,
+          "CD": 0.02958495
+        },
+        "fine": {
+          "iterations": 23500,
+          "final_residual": 9.33039e-07,
+          "last_50_cl_relative_span": 7.216868215028219e-05,
+          "last_50_cd_relative_span": 3.767140165564253e-05,
+          "CL": -0.3214809,
+          "CD": 0.03026114
+        }
+      },
+      "converged": {
+        "coarse": true,
+        "medium": true,
+        "fine": true
+      },
+      "coarse_medium_field_relative_l2": {
+        "p_centered": 0.04364391508787477,
+        "u": 0.005014984794952496,
+        "v": 0.013841278390789576
+      },
+      "coarse_medium_force_relative_difference": {
+        "CL": 0.05733495778981954,
+        "CD": 0.03352582985605859
+      },
+      "grid_convergence_evidence": {
+        "levels": [
+          "coarse",
+          "medium",
+          "fine"
+        ],
+        "mesh_cells": {
+          "coarse": 182553,
+          "medium": 685592,
+          "fine": 2737769
+        },
+        "medium_fine_field_relative_l2": {
+          "p_centered": 0.025990737406754776,
+          "u": 0.0026525618867641212,
+          "v": 0.007984745604181307
+        },
+        "medium_fine_force_relative_difference": {
+          "CL": 0.03599852347580509,
+          "CD": 0.022855877735132226
+        },
+        "coarse_medium_force_relative_difference": {
+          "CL": 0.05733495778981954,
+          "CD": 0.03352582985605859
+        },
+        "observed_order": {
+          "CL": 0.6714773013392473,
+          "CD": null
+        },
+        "gci_claimed": false,
+        "note": "three-level observed differences and apparent order; no GCI claim without an asymptotic-range assessment"
+      },
+      "native_128_cloud_overlap_check": {
+        "p": {
+          "relative_l2": 0.0026745325710576906,
+          "correlation": 0.9999961382408734,
+          "points": 12031
+        },
+        "u": {
+          "relative_l2": 0.0030453928166734026,
+          "correlation": 0.998006900051875,
+          "points": 12031
+        },
+        "v": {
+          "relative_l2": 0.002163437583625616,
+          "correlation": 0.9999879555123057,
+          "points": 12031
+        },
+        "native_fluid_overlap_points": 12048,
+        "valid_fluid_stencil_points": 12031,
+        "valid_fluid_stencil_fraction": 0.9985889774236387,
+        "excluded_solid_stencil_points": 17,
+        "excluded_out_of_bounds_points": 0
+      },
+      "stored_128_pixel_center_check": {
+        "p": {
+          "relative_l2": 0.24184100186526156,
+          "correlation": 0.9648867613052595,
+          "points": 16240
+        },
+        "u": {
+          "relative_l2": 0.02615802753078254,
+          "correlation": 0.8868683652761357,
+          "points": 16240
+        },
+        "v": {
+          "relative_l2": 0.09801615025768144,
+          "correlation": 0.9740423696410183,
+          "points": 16240
+        }
+      },
+      "sampling_roundtrip_relative_l2": {
+        "p_datum_restored": 2.566347002614879e-08,
+        "u": 2.7091960026300256e-08,
+        "v": 2.670951704975664e-08
+      },
+      "source_128_fluid_pressure_mean_Pa": -8.780057900366563,
+      "medium_solver_fluid_pressure_mean_Pa": -4.974168810096295,
+      "pressure_datum_shift_Pa": -3.8058890902702682,
+      "pressure_datum_restoration_error_Pa": 0.0,
+      "centered_pressure_fluid_mean_Pa": 2.796724175193506e-17,
+      "solid_pixels_256": 496,
+      "checks": {
+        "geometry_passed": true,
+        "fine_geometry_passed": true,
+        "finite": true,
+        "clouds_complete_in_fluid": true,
+        "solid_fields_zero": true,
+        "sdf_sign_correct": true,
+        "sampling_roundtrip_below_1_percent": true,
+        "native_128_sampling_below_1_percent": true,
+        "pressure_datum_restored": true,
+        "centered_pressure_zero_fluid_mean": true,
+        "medium_converged": true,
+        "coarse_converged": true
+      },
+      "advisory_checks": {
+        "coarse_medium_field_difference_below_10_percent": true,
+        "coarse_medium_force_difference_within_2_percent": false
+      },
+      "passed": true,
+      "advisory_passed": false,
+      "status": "passed_with_advisories",
+      "notes": [
+        "coarse/medium pressure comparison uses independently fluid-mean-centered pressure",
+        "256 fields use OpenFOAM sets/cloud cellPoint interpolation from medium cell-centred fields at pixel centers",
+        "native check uses actual internalCloud128 endpoint coordinates and the same raw solver pressure datum; only fluid nodes whose four bilinear stencil pixels are fluid are checked",
+        "OpenFOAM cloud output omits solid-interior points; missing samples are restored as zero only after mask validation",
+        "stored check uses dataset pixel-center coordinates, datum-restored 256 pressure, and the original 128 reference fields",
+        "three-level observed differences and apparent order are reported without a GCI claim",
+        "coarse/medium field and force thresholds are advisory; failures are reported without claiming grid convergence"
+      ]
+    },
+    {
+      "file": "ag09_2155_445",
+      "final_time": 9000,
+      "mesh_cells": {
+        "coarse": 182553,
+        "medium": 685592
+      },
+      "medium_over_coarse_cell_ratio": 3.7555778321911992,
+      "convergence": {
+        "coarse": {
+          "iterations": 3500,
+          "final_residual": 9.92625e-07,
+          "last_50_cl_relative_span": 0.00018116153903120828,
+          "last_50_cd_relative_span": 2.5359277454593347e-05,
+          "CL": 1.186683,
+          "CD": 0.0918795
+        },
+        "medium": {
+          "iterations": 9000,
+          "final_residual": 4.4184e-07,
+          "last_50_cl_relative_span": 4.6790206849859016e-05,
+          "last_50_cd_relative_span": 9.387912148029105e-05,
+          "CL": 1.196804,
+          "CD": 0.08606419
+        }
+      },
+      "converged": {
+        "coarse": true,
+        "medium": true
+      },
+      "coarse_medium_field_relative_l2": {
+        "p_centered": 0.016843452158170406,
+        "u": 0.00929990700103839,
+        "v": 0.00830911610806053
+      },
+      "coarse_medium_force_relative_difference": {
+        "CL": 0.008456689650101476,
+        "CD": 0.06756945019757932
+      },
+      "grid_convergence_evidence": null,
+      "native_128_cloud_overlap_check": {
+        "p": {
+          "relative_l2": 0.002002920586515332,
+          "correlation": 0.9999979968989825,
+          "points": 12031
+        },
+        "u": {
+          "relative_l2": 0.0018731546758453887,
+          "correlation": 0.9999198355342942,
+          "points": 12031
+        },
+        "v": {
+          "relative_l2": 0.0011605170265005709,
+          "correlation": 0.9999970757871718,
+          "points": 12031
+        },
+        "native_fluid_overlap_points": 12048,
+        "valid_fluid_stencil_points": 12031,
+        "valid_fluid_stencil_fraction": 0.9985889774236387,
+        "excluded_solid_stencil_points": 17,
+        "excluded_out_of_bounds_points": 0
+      },
+      "stored_128_pixel_center_check": {
+        "p": {
+          "relative_l2": 0.16788495798326586,
+          "correlation": 0.9852985162632859,
+          "points": 16240
+        },
+        "u": {
+          "relative_l2": 0.06076227532543909,
+          "correlation": 0.9117159023246656,
+          "points": 16240
+        },
+        "v": {
+          "relative_l2": 0.08833536758139914,
+          "correlation": 0.9854062032985448,
+          "points": 16240
+        }
+      },
+      "sampling_roundtrip_relative_l2": {
+        "p_datum_restored": 2.5694807904156648e-08,
+        "u": 2.5240326041082446e-08,
+        "v": 2.417111316725562e-08
+      },
+      "source_128_fluid_pressure_mean_Pa": 15.522143116780788,
+      "medium_solver_fluid_pressure_mean_Pa": 4.217614940206027,
+      "pressure_datum_shift_Pa": 11.30452817657476,
+      "pressure_datum_restoration_error_Pa": 0.0,
+      "centered_pressure_fluid_mean_Pa": -1.1186896700774025e-15,
+      "solid_pixels_256": 496,
+      "checks": {
+        "geometry_passed": true,
+        "finite": true,
+        "clouds_complete_in_fluid": true,
+        "solid_fields_zero": true,
+        "sdf_sign_correct": true,
+        "sampling_roundtrip_below_1_percent": true,
+        "native_128_sampling_below_1_percent": true,
+        "pressure_datum_restored": true,
+        "centered_pressure_zero_fluid_mean": true,
+        "medium_converged": true,
+        "coarse_converged": true
+      },
+      "advisory_checks": {
+        "coarse_medium_field_difference_below_10_percent": true,
+        "coarse_medium_force_difference_within_2_percent": false
+      },
+      "passed": true,
+      "advisory_passed": false,
+      "status": "passed_with_advisories",
+      "notes": [
+        "coarse/medium pressure comparison uses independently fluid-mean-centered pressure",
+        "256 fields use OpenFOAM sets/cloud cellPoint interpolation from medium cell-centred fields at pixel centers",
+        "native check uses actual internalCloud128 endpoint coordinates and the same raw solver pressure datum; only fluid nodes whose four bilinear stencil pixels are fluid are checked",
+        "OpenFOAM cloud output omits solid-interior points; missing samples are restored as zero only after mask validation",
+        "stored check uses dataset pixel-center coordinates, datum-restored 256 pressure, and the original 128 reference fields",
+        "only two grid levels are available; observed differences are not a GCI estimate",
+        "coarse/medium field and force thresholds are advisory; failures are reported without claiming grid convergence"
+      ]
+    },
+    {
+      "file": "ah94156_3092_1121",
+      "final_time": 18500,
+      "mesh_cells": {
+        "coarse": 171848,
+        "medium": 685759
+      },
+      "medium_over_coarse_cell_ratio": 3.9904974163214004,
+      "convergence": {
+        "coarse": {
+          "iterations": 8500,
+          "final_residual": 9.87884e-07,
+          "last_50_cl_relative_span": 6.440195671852008e-05,
+          "last_50_cd_relative_span": 2.5869783878344294e-05,
+          "CL": 1.475065,
+          "CD": 0.170085
+        },
+        "medium": {
+          "iterations": 18500,
+          "final_residual": 8.04792e-07,
+          "last_50_cl_relative_span": 0.00013113931661359808,
+          "last_50_cd_relative_span": 0.0002515745128364683,
+          "CL": 1.524993,
+          "CD": 0.1629524
+        }
+      },
+      "converged": {
+        "coarse": true,
+        "medium": true
+      },
+      "coarse_medium_field_relative_l2": {
+        "p_centered": 0.039063866068900915,
+        "u": 0.014985913149475553,
+        "v": 0.016401964375367284
+      },
+      "coarse_medium_force_relative_difference": {
+        "CL": 0.03273982241229958,
+        "CD": 0.043771064433540036
+      },
+      "grid_convergence_evidence": null,
+      "native_128_cloud_overlap_check": {
+        "p": {
+          "relative_l2": 0.0023177863493013843,
+          "correlation": 0.9999969524183171,
+          "points": 11731
+        },
+        "u": {
+          "relative_l2": 0.002483932254903768,
+          "correlation": 0.9999405044371101,
+          "points": 11731
+        },
+        "v": {
+          "relative_l2": 0.0021695420366503256,
+          "correlation": 0.999986550215545,
+          "points": 11731
+        },
+        "native_fluid_overlap_points": 11760,
+        "valid_fluid_stencil_points": 11731,
+        "valid_fluid_stencil_fraction": 0.9975340136054421,
+        "excluded_solid_stencil_points": 29,
+        "excluded_out_of_bounds_points": 0
+      },
+      "stored_128_pixel_center_check": {
+        "p": {
+          "relative_l2": 0.31756822074416224,
+          "correlation": 0.9474058131521049,
+          "points": 15952
+        },
+        "u": {
+          "relative_l2": 0.13798578486749874,
+          "correlation": 0.872179912277787,
+          "points": 15952
+        },
+        "v": {
+          "relative_l2": 0.17254395053424695,
+          "correlation": 0.9365282624743647,
+          "points": 15952
+        }
+      },
+      "sampling_roundtrip_relative_l2": {
+        "p_datum_restored": 2.5220827023462812e-08,
+        "u": 2.587757696375758e-08,
+        "v": 2.413440856319898e-08
+      },
+      "source_128_fluid_pressure_mean_Pa": -78.00724383930918,
+      "medium_solver_fluid_pressure_mean_Pa": -81.10215805020968,
+      "pressure_datum_shift_Pa": 3.094914210900498,
+      "pressure_datum_restoration_error_Pa": 1.4210854715202004e-14,
+      "centered_pressure_fluid_mean_Pa": 1.2712830431426029e-14,
+      "solid_pixels_256": 1721,
+      "checks": {
+        "geometry_passed": true,
+        "finite": true,
+        "clouds_complete_in_fluid": true,
+        "solid_fields_zero": true,
+        "sdf_sign_correct": true,
+        "sampling_roundtrip_below_1_percent": true,
+        "native_128_sampling_below_1_percent": true,
+        "pressure_datum_restored": true,
+        "centered_pressure_zero_fluid_mean": true,
+        "medium_converged": true,
+        "coarse_converged": true
+      },
+      "advisory_checks": {
+        "coarse_medium_field_difference_below_10_percent": true,
+        "coarse_medium_force_difference_within_2_percent": false
+      },
+      "passed": true,
+      "advisory_passed": false,
+      "status": "passed_with_advisories",
+      "notes": [
+        "coarse/medium pressure comparison uses independently fluid-mean-centered pressure",
+        "256 fields use OpenFOAM sets/cloud cellPoint interpolation from medium cell-centred fields at pixel centers",
+        "native check uses actual internalCloud128 endpoint coordinates and the same raw solver pressure datum; only fluid nodes whose four bilinear stencil pixels are fluid are checked",
+        "OpenFOAM cloud output omits solid-interior points; missing samples are restored as zero only after mask validation",
+        "stored check uses dataset pixel-center coordinates, datum-restored 256 pressure, and the original 128 reference fields",
+        "only two grid levels are available; observed differences are not a GCI estimate",
+        "coarse/medium field and force thresholds are advisory; failures are reported without claiming grid convergence"
+      ]
+    },
+    {
+      "file": "ah94156_8589_1912",
+      "final_time": 8500,
+      "mesh_cells": {
+        "coarse": 171848,
+        "medium": 685759
+      },
+      "medium_over_coarse_cell_ratio": 3.9904974163214004,
+      "convergence": {
+        "coarse": {
+          "iterations": 4000,
+          "final_residual": 9.82192e-07,
+          "last_50_cl_relative_span": 5.977635638967987e-05,
+          "last_50_cd_relative_span": 0.00021889221232218207,
+          "CL": 1.589304,
+          "CD": 0.04362435
+        },
+        "medium": {
+          "iterations": 8500,
+          "final_residual": 9.63234e-07,
+          "last_50_cl_relative_span": 9.114158251484426e-05,
+          "last_50_cd_relative_span": 0.0003973792822262355,
+          "CL": 1.591005,
+          "CD": 0.04262083
+        }
+      },
+      "converged": {
+        "coarse": true,
+        "medium": true
+      },
+      "coarse_medium_field_relative_l2": {
+        "p_centered": 0.0043404819040640495,
+        "u": 0.007057361026221316,
+        "v": 0.01374620766790419
+      },
+      "coarse_medium_force_relative_difference": {
+        "CL": 0.0010691355463998873,
+        "CD": 0.023545294636448912
+      },
+      "grid_convergence_evidence": null,
+      "native_128_cloud_overlap_check": {
+        "p": {
+          "relative_l2": 0.0016713734004986831,
+          "correlation": 0.9999983992125407,
+          "points": 11731
+        },
+        "u": {
+          "relative_l2": 0.0030101922332382647,
+          "correlation": 0.9998688343901039,
+          "points": 11731
+        },
+        "v": {
+          "relative_l2": 0.002643220233620035,
+          "correlation": 0.9999882766065207,
+          "points": 11731
+        },
+        "native_fluid_overlap_points": 11760,
+        "valid_fluid_stencil_points": 11731,
+        "valid_fluid_stencil_fraction": 0.9975340136054421,
+        "excluded_solid_stencil_points": 29,
+        "excluded_out_of_bounds_points": 0
+      },
+      "stored_128_pixel_center_check": {
+        "p": {
+          "relative_l2": 0.1843659911565097,
+          "correlation": 0.9900887363078847,
+          "points": 15952
+        },
+        "u": {
+          "relative_l2": 0.07414613769382447,
+          "correlation": 0.9134802827682984,
+          "points": 15952
+        },
+        "v": {
+          "relative_l2": 0.11574851869778774,
+          "correlation": 0.9878795259882894,
+          "points": 15952
+        }
+      },
+      "sampling_roundtrip_relative_l2": {
+        "p_datum_restored": 2.550232391750366e-08,
+        "u": 2.5083338032573107e-08,
+        "v": 2.4125096471163192e-08
+      },
+      "source_128_fluid_pressure_mean_Pa": -272.7772343227056,
+      "medium_solver_fluid_pressure_mean_Pa": -579.8255708909379,
+      "pressure_datum_shift_Pa": 307.0483365682323,
+      "pressure_datum_restoration_error_Pa": 0.0,
+      "centered_pressure_fluid_mean_Pa": 3.648525325611057e-14,
+      "solid_pixels_256": 1721,
+      "checks": {
+        "geometry_passed": true,
+        "finite": true,
+        "clouds_complete_in_fluid": true,
+        "solid_fields_zero": true,
+        "sdf_sign_correct": true,
+        "sampling_roundtrip_below_1_percent": true,
+        "native_128_sampling_below_1_percent": true,
+        "pressure_datum_restored": true,
+        "centered_pressure_zero_fluid_mean": true,
+        "medium_converged": true,
+        "coarse_converged": true
+      },
+      "advisory_checks": {
+        "coarse_medium_field_difference_below_10_percent": true,
+        "coarse_medium_force_difference_within_2_percent": false
+      },
+      "passed": true,
+      "advisory_passed": false,
+      "status": "passed_with_advisories",
+      "notes": [
+        "coarse/medium pressure comparison uses independently fluid-mean-centered pressure",
+        "256 fields use OpenFOAM sets/cloud cellPoint interpolation from medium cell-centred fields at pixel centers",
+        "native check uses actual internalCloud128 endpoint coordinates and the same raw solver pressure datum; only fluid nodes whose four bilinear stencil pixels are fluid are checked",
+        "OpenFOAM cloud output omits solid-interior points; missing samples are restored as zero only after mask validation",
+        "stored check uses dataset pixel-center coordinates, datum-restored 256 pressure, and the original 128 reference fields",
+        "only two grid levels are available; observed differences are not a GCI estimate",
+        "coarse/medium field and force thresholds are advisory; failures are reported without claiming grid convergence"
+      ]
+    },
+    {
+      "file": "e221_1045_-35",
+      "final_time": 8000,
+      "mesh_cells": {
+        "coarse": 175301,
+        "medium": 684646
+      },
+      "medium_over_coarse_cell_ratio": 3.905545319193844,
+      "convergence": {
+        "coarse": {
+          "iterations": 3000,
+          "final_residual": 9.76222e-07,
+          "last_50_cl_relative_span": 9.270373828523846e-05,
+          "last_50_cd_relative_span": 2.4204169290916284e-05,
+          "CL": -0.114348,
+          "CD": 0.02313625
+        },
+        "medium": {
+          "iterations": 8000,
+          "final_residual": 8.99198e-07,
+          "last_50_cl_relative_span": 0.00034271232853881644,
+          "last_50_cd_relative_span": 1.776117369972774e-05,
+          "CL": -0.1120666,
+          "CD": 0.02477296
+        }
+      },
+      "converged": {
+        "coarse": true,
+        "medium": true
+      },
+      "coarse_medium_field_relative_l2": {
+        "p_centered": 0.010396333569283336,
+        "u": 0.004610544947038991,
+        "v": 0.016281158900173145
+      },
+      "coarse_medium_force_relative_difference": {
+        "CL": 0.02035753739294315,
+        "CD": 0.06606840684359074
+      },
+      "grid_convergence_evidence": null,
+      "native_128_cloud_overlap_check": {
+        "p": {
+          "relative_l2": 0.003148925754115991,
+          "correlation": 0.9999944009834565,
+          "points": 11903
+        },
+        "u": {
+          "relative_l2": 0.0037874523976478263,
+          "correlation": 0.9934096388758631,
+          "points": 11903
+        },
+        "v": {
+          "relative_l2": 0.005465576775798074,
+          "correlation": 0.999970165149145,
+          "points": 11903
+        },
+        "native_fluid_overlap_points": 11944,
+        "valid_fluid_stencil_points": 11903,
+        "valid_fluid_stencil_fraction": 0.9965673141326189,
+        "excluded_solid_stencil_points": 41,
+        "excluded_out_of_bounds_points": 0
+      },
+      "stored_128_pixel_center_check": {
+        "p": {
+          "relative_l2": 0.24721428917689137,
+          "correlation": 0.9639523290983417,
+          "points": 16136
+        },
+        "u": {
+          "relative_l2": 0.03934866481499443,
+          "correlation": 0.7427500818371812,
+          "points": 16136
+        },
+        "v": {
+          "relative_l2": 0.21854207821758248,
+          "correlation": 0.9518495247983131,
+          "points": 16136
+        }
+      },
+      "sampling_roundtrip_relative_l2": {
+        "p_datum_restored": 2.4720993585319508e-08,
+        "u": 2.610765626800106e-08,
+        "v": 2.520160876416249e-08
+      },
+      "source_128_fluid_pressure_mean_Pa": 1.536673142701227,
+      "medium_solver_fluid_pressure_mean_Pa": -0.9080508864013572,
+      "pressure_datum_shift_Pa": 2.4447240291025842,
+      "pressure_datum_restoration_error_Pa": 2.220446049250313e-16,
+      "centered_pressure_fluid_mean_Pa": -1.338714873776796e-16,
+      "solid_pixels_256": 995,
+      "checks": {
+        "geometry_passed": true,
+        "finite": true,
+        "clouds_complete_in_fluid": true,
+        "solid_fields_zero": true,
+        "sdf_sign_correct": true,
+        "sampling_roundtrip_below_1_percent": true,
+        "native_128_sampling_below_1_percent": true,
+        "pressure_datum_restored": true,
+        "centered_pressure_zero_fluid_mean": true,
+        "medium_converged": true,
+        "coarse_converged": true
+      },
+      "advisory_checks": {
+        "coarse_medium_field_difference_below_10_percent": true,
+        "coarse_medium_force_difference_within_2_percent": false
+      },
+      "passed": true,
+      "advisory_passed": false,
+      "status": "passed_with_advisories",
+      "notes": [
+        "coarse/medium pressure comparison uses independently fluid-mean-centered pressure",
+        "256 fields use OpenFOAM sets/cloud cellPoint interpolation from medium cell-centred fields at pixel centers",
+        "native check uses actual internalCloud128 endpoint coordinates and the same raw solver pressure datum; only fluid nodes whose four bilinear stencil pixels are fluid are checked",
+        "OpenFOAM cloud output omits solid-interior points; missing samples are restored as zero only after mask validation",
+        "stored check uses dataset pixel-center coordinates, datum-restored 256 pressure, and the original 128 reference fields",
+        "only two grid levels are available; observed differences are not a GCI estimate",
+        "coarse/medium field and force thresholds are advisory; failures are reported without claiming grid convergence"
+      ]
+    },
+    {
+      "file": "fx66h80_2293_173",
+      "final_time": 9000,
+      "mesh_cells": {
+        "coarse": 174715,
+        "medium": 690683
+      },
+      "medium_over_coarse_cell_ratio": 3.9531980654208283,
+      "convergence": {
+        "coarse": {
+          "iterations": 4000,
+          "final_residual": 5.72247e-07,
+          "last_50_cl_relative_span": 8.027302131098106e-05,
+          "last_50_cd_relative_span": 0.00011293796012263394,
+          "CL": 0.5107764,
+          "CD": 0.01806201
+        },
+        "medium": {
+          "iterations": 9000,
+          "final_residual": 8.51092e-07,
+          "last_50_cl_relative_span": 0.00017963291859780155,
+          "last_50_cd_relative_span": 0.0003185913199731253,
+          "CL": 0.5088589,
+          "CD": 0.01908085
+        }
+      },
+      "converged": {
+        "coarse": true,
+        "medium": true
+      },
+      "coarse_medium_field_relative_l2": {
+        "p_centered": 0.005594683541346422,
+        "u": 0.003334858043576684,
+        "v": 0.004522250535321913
+      },
+      "coarse_medium_force_relative_difference": {
+        "CL": 0.003768235163028526,
+        "CD": 0.05339594410102275
+      },
+      "grid_convergence_evidence": null,
+      "native_128_cloud_overlap_check": {
+        "p": {
+          "relative_l2": 0.0009299955554314927,
+          "correlation": 0.9999994860010023,
+          "points": 11947
+        },
+        "u": {
+          "relative_l2": 0.002841316770692965,
+          "correlation": 0.9990563947909187,
+          "points": 11947
+        },
+        "v": {
+          "relative_l2": 0.003332241645910128,
+          "correlation": 0.999985087080543,
+          "points": 11947
+        },
+        "native_fluid_overlap_points": 11987,
+        "valid_fluid_stencil_points": 11947,
+        "valid_fluid_stencil_fraction": 0.9966630516392759,
+        "excluded_solid_stencil_points": 40,
+        "excluded_out_of_bounds_points": 0
+      },
+      "stored_128_pixel_center_check": {
+        "p": {
+          "relative_l2": 0.13196141698515673,
+          "correlation": 0.9896262883445044,
+          "points": 16179
+        },
+        "u": {
+          "relative_l2": 0.033207127539991915,
+          "correlation": 0.8887391889560816,
+          "points": 16179
+        },
+        "v": {
+          "relative_l2": 0.10576222796527948,
+          "correlation": 0.9867705415274441,
+          "points": 16179
+        }
+      },
+      "sampling_roundtrip_relative_l2": {
+        "p_datum_restored": 2.5691783451936755e-08,
+        "u": 2.3849807381552903e-08,
+        "v": 2.6089819983391692e-08
+      },
+      "source_128_fluid_pressure_mean_Pa": 19.187366398629887,
+      "medium_solver_fluid_pressure_mean_Pa": -14.93638515472419,
+      "pressure_datum_shift_Pa": 34.123751553354076,
+      "pressure_datum_restoration_error_Pa": 7.105427357601002e-15,
+      "centered_pressure_fluid_mean_Pa": 5.618933982688567e-17,
+      "solid_pixels_256": 791,
+      "checks": {
+        "geometry_passed": true,
+        "finite": true,
+        "clouds_complete_in_fluid": true,
+        "solid_fields_zero": true,
+        "sdf_sign_correct": true,
+        "sampling_roundtrip_below_1_percent": true,
+        "native_128_sampling_below_1_percent": true,
+        "pressure_datum_restored": true,
+        "centered_pressure_zero_fluid_mean": true,
+        "medium_converged": true,
+        "coarse_converged": true
+      },
+      "advisory_checks": {
+        "coarse_medium_field_difference_below_10_percent": true,
+        "coarse_medium_force_difference_within_2_percent": false
+      },
+      "passed": true,
+      "advisory_passed": false,
+      "status": "passed_with_advisories",
+      "notes": [
+        "coarse/medium pressure comparison uses independently fluid-mean-centered pressure",
+        "256 fields use OpenFOAM sets/cloud cellPoint interpolation from medium cell-centred fields at pixel centers",
+        "native check uses actual internalCloud128 endpoint coordinates and the same raw solver pressure datum; only fluid nodes whose four bilinear stencil pixels are fluid are checked",
+        "OpenFOAM cloud output omits solid-interior points; missing samples are restored as zero only after mask validation",
+        "stored check uses dataset pixel-center coordinates, datum-restored 256 pressure, and the original 128 reference fields",
+        "only two grid levels are available; observed differences are not a GCI estimate",
+        "coarse/medium field and force thresholds are advisory; failures are reported without claiming grid convergence"
+      ]
+    },
+    {
+      "file": "e221_5250_-564",
+      "final_time": 7500,
+      "mesh_cells": {
+        "coarse": 175301,
+        "medium": 684646
+      },
+      "medium_over_coarse_cell_ratio": 3.905545319193844,
+      "convergence": {
+        "coarse": {
+          "iterations": 2500,
+          "final_residual": 9.02026e-07,
+          "last_50_cl_relative_span": 0.00022912504875259208,
+          "last_50_cd_relative_span": 0.00013891220450754294,
+          "CL": -0.5539103,
+          "CD": 0.02886531
+        },
+        "medium": {
+          "iterations": 7500,
+          "final_residual": 9.14335e-07,
+          "last_50_cl_relative_span": 9.164953188819713e-05,
+          "last_50_cd_relative_span": 7.417524863542804e-05,
+          "CL": -0.556492,
+          "CD": 0.02790581
+        }
+      },
+      "converged": {
+        "coarse": true,
+        "medium": true
+      },
+      "coarse_medium_field_relative_l2": {
+        "p_centered": 0.006021551912305083,
+        "u": 0.005348794991688914,
+        "v": 0.005689848223915135
+      },
+      "coarse_medium_force_relative_difference": {
+        "CL": 0.004639240096892714,
+        "CD": 0.03438352085103432
+      },
+      "grid_convergence_evidence": null,
+      "native_128_cloud_overlap_check": {
+        "p": {
+          "relative_l2": 0.0026149564275977865,
+          "correlation": 0.9999964999999381,
+          "points": 11903
+        },
+        "u": {
+          "relative_l2": 0.0033024110457076056,
+          "correlation": 0.9989719662101013,
+          "points": 11903
+        },
+        "v": {
+          "relative_l2": 0.002093460592927582,
+          "correlation": 0.999990686691192,
+          "points": 11903
+        },
+        "native_fluid_overlap_points": 11944,
+        "valid_fluid_stencil_points": 11903,
+        "valid_fluid_stencil_fraction": 0.9965673141326189,
+        "excluded_solid_stencil_points": 41,
+        "excluded_out_of_bounds_points": 0
+      },
+      "stored_128_pixel_center_check": {
+        "p": {
+          "relative_l2": 0.14729358926140854,
+          "correlation": 0.9742382524151803,
+          "points": 16136
+        },
+        "u": {
+          "relative_l2": 0.03529052018647209,
+          "correlation": 0.9097547430352416,
+          "points": 16136
+        },
+        "v": {
+          "relative_l2": 0.111646555171693,
+          "correlation": 0.9769350380154256,
+          "points": 16136
+        }
+      },
+      "sampling_roundtrip_relative_l2": {
+        "p_datum_restored": 2.462265739442069e-08,
+        "u": 2.103265702590125e-08,
+        "v": 2.5064752545486472e-08
+      },
+      "source_128_fluid_pressure_mean_Pa": 237.03852133000683,
+      "medium_solver_fluid_pressure_mean_Pa": -22.24673262815079,
+      "pressure_datum_shift_Pa": 259.2852539581576,
+      "pressure_datum_restoration_error_Pa": 0.0,
+      "centered_pressure_fluid_mean_Pa": 1.8037421457203144e-15,
+      "solid_pixels_256": 995,
+      "checks": {
+        "geometry_passed": true,
+        "finite": true,
+        "clouds_complete_in_fluid": true,
+        "solid_fields_zero": true,
+        "sdf_sign_correct": true,
+        "sampling_roundtrip_below_1_percent": true,
+        "native_128_sampling_below_1_percent": true,
+        "pressure_datum_restored": true,
+        "centered_pressure_zero_fluid_mean": true,
+        "medium_converged": true,
+        "coarse_converged": true
+      },
+      "advisory_checks": {
+        "coarse_medium_field_difference_below_10_percent": true,
+        "coarse_medium_force_difference_within_2_percent": false
+      },
+      "passed": true,
+      "advisory_passed": false,
+      "status": "passed_with_advisories",
+      "notes": [
+        "coarse/medium pressure comparison uses independently fluid-mean-centered pressure",
+        "256 fields use OpenFOAM sets/cloud cellPoint interpolation from medium cell-centred fields at pixel centers",
+        "native check uses actual internalCloud128 endpoint coordinates and the same raw solver pressure datum; only fluid nodes whose four bilinear stencil pixels are fluid are checked",
+        "OpenFOAM cloud output omits solid-interior points; missing samples are restored as zero only after mask validation",
+        "stored check uses dataset pixel-center coordinates, datum-restored 256 pressure, and the original 128 reference fields",
+        "only two grid levels are available; observed differences are not a GCI estimate",
+        "coarse/medium field and force thresholds are advisory; failures are reported without claiming grid convergence"
+      ]
+    },
+    {
+      "file": "n64012a_4955_-825",
+      "final_time": 7500,
+      "mesh_cells": {
+        "coarse": 172166,
+        "medium": 686018
+      },
+      "medium_over_coarse_cell_ratio": 3.9846311118339277,
+      "convergence": {
+        "coarse": {
+          "iterations": 3500,
+          "final_residual": 6.72561e-07,
+          "last_50_cl_relative_span": 3.6731162961944535e-05,
+          "last_50_cd_relative_span": 5.956710233343985e-05,
+          "CL": -0.8657657,
+          "CD": 0.0409609
+        },
+        "medium": {
+          "iterations": 7500,
+          "final_residual": 9.6196e-07,
+          "last_50_cl_relative_span": 0.00016543521673408951,
+          "last_50_cd_relative_span": 0.0002494734464978787,
+          "CL": -0.8765458,
+          "CD": 0.03919742
+        }
+      },
+      "converged": {
+        "coarse": true,
+        "medium": true
+      },
+      "coarse_medium_field_relative_l2": {
+        "p_centered": 0.01122170260672567,
+        "u": 0.006255988722345413,
+        "v": 0.006432957613736848
+      },
+      "coarse_medium_force_relative_difference": {
+        "CL": 0.012298387602792768,
+        "CD": 0.044989695750383696
+      },
+      "grid_convergence_evidence": null,
+      "native_128_cloud_overlap_check": {
+        "p": {
+          "relative_l2": 0.004528825125277182,
+          "correlation": 0.999989193337165,
+          "points": 11830
+        },
+        "u": {
+          "relative_l2": 0.0038804622149970604,
+          "correlation": 0.9993928160125247,
+          "points": 11830
+        },
+        "v": {
+          "relative_l2": 0.00253377570824834,
+          "correlation": 0.9999864085281857,
+          "points": 11830
+        },
+        "native_fluid_overlap_points": 11873,
+        "valid_fluid_stencil_points": 11830,
+        "valid_fluid_stencil_fraction": 0.9963783374041943,
+        "excluded_solid_stencil_points": 43,
+        "excluded_out_of_bounds_points": 0
+      },
+      "stored_128_pixel_center_check": {
+        "p": {
+          "relative_l2": 0.17904452347612498,
+          "correlation": 0.9693205268226142,
+          "points": 16064
+        },
+        "u": {
+          "relative_l2": 0.043278941174972566,
+          "correlation": 0.9295996243028448,
+          "points": 16064
+        },
+        "v": {
+          "relative_l2": 0.09327673490566317,
+          "correlation": 0.983394197978657,
+          "points": 16064
+        }
+      },
+      "sampling_roundtrip_relative_l2": {
+        "p_datum_restored": 2.5045438826785942e-08,
+        "u": 2.235399294827678e-08,
+        "v": 2.472299494036811e-08
+      },
+      "source_128_fluid_pressure_mean_Pa": -264.84704366695905,
+      "medium_solver_fluid_pressure_mean_Pa": -64.283619987343,
+      "pressure_datum_shift_Pa": -200.56342367961605,
+      "pressure_datum_restoration_error_Pa": 5.684341886080802e-14,
+      "centered_pressure_fluid_mean_Pa": 1.0874516299688767e-14,
+      "solid_pixels_256": 1304,
+      "checks": {
+        "geometry_passed": true,
+        "finite": true,
+        "clouds_complete_in_fluid": true,
+        "solid_fields_zero": true,
+        "sdf_sign_correct": true,
+        "sampling_roundtrip_below_1_percent": true,
+        "native_128_sampling_below_1_percent": true,
+        "pressure_datum_restored": true,
+        "centered_pressure_zero_fluid_mean": true,
+        "medium_converged": true,
+        "coarse_converged": true
+      },
+      "advisory_checks": {
+        "coarse_medium_field_difference_below_10_percent": true,
+        "coarse_medium_force_difference_within_2_percent": false
+      },
+      "passed": true,
+      "advisory_passed": false,
+      "status": "passed_with_advisories",
+      "notes": [
+        "coarse/medium pressure comparison uses independently fluid-mean-centered pressure",
+        "256 fields use OpenFOAM sets/cloud cellPoint interpolation from medium cell-centred fields at pixel centers",
+        "native check uses actual internalCloud128 endpoint coordinates and the same raw solver pressure datum; only fluid nodes whose four bilinear stencil pixels are fluid are checked",
+        "OpenFOAM cloud output omits solid-interior points; missing samples are restored as zero only after mask validation",
+        "stored check uses dataset pixel-center coordinates, datum-restored 256 pressure, and the original 128 reference fields",
+        "only two grid levels are available; observed differences are not a GCI estimate",
+        "coarse/medium field and force thresholds are advisory; failures are reported without claiming grid convergence"
+      ]
+    },
+    {
+      "file": "hq1511_5527_734",
+      "final_time": 9000,
+      "mesh_cells": {
+        "coarse": 174272,
+        "medium": 680526
+      },
+      "medium_over_coarse_cell_ratio": 3.904964652956298,
+      "convergence": {
+        "coarse": {
+          "iterations": 3500,
+          "final_residual": 8.53642e-07,
+          "last_50_cl_relative_span": 6.439544653257144e-05,
+          "last_50_cd_relative_span": 0.00020528301699373238,
+          "CL": 1.009419,
+          "CD": 0.02834829
+        },
+        "medium": {
+          "iterations": 9000,
+          "final_residual": 7.58499e-07,
+          "last_50_cl_relative_span": 6.658813507170563e-05,
+          "last_50_cd_relative_span": 0.00018053740463869225,
+          "CL": 1.006219,
+          "CD": 0.02846808
+        }
+      },
+      "converged": {
+        "coarse": true,
+        "medium": true
+      },
+      "coarse_medium_field_relative_l2": {
+        "p_centered": 0.0041268211778888505,
+        "u": 0.004765505136807495,
+        "v": 0.004805235290852075
+      },
+      "coarse_medium_force_relative_difference": {
+        "CL": 0.003180222198149798,
+        "CD": 0.004207870709931899
+      },
+      "grid_convergence_evidence": null,
+      "native_128_cloud_overlap_check": {
+        "p": {
+          "relative_l2": 0.0014677614176729727,
+          "correlation": 0.9999987994364875,
+          "points": 11867
+        },
+        "u": {
+          "relative_l2": 0.0019208533031327153,
+          "correlation": 0.9998655467896056,
+          "points": 11867
+        },
+        "v": {
+          "relative_l2": 0.0014883838783982068,
+          "correlation": 0.9999964457905631,
+          "points": 11867
+        },
+        "native_fluid_overlap_points": 11890,
+        "valid_fluid_stencil_points": 11867,
+        "valid_fluid_stencil_fraction": 0.9980656013456686,
+        "excluded_solid_stencil_points": 23,
+        "excluded_out_of_bounds_points": 0
+      },
+      "stored_128_pixel_center_check": {
+        "p": {
+          "relative_l2": 0.1133443417527525,
+          "correlation": 0.9920283701405709,
+          "points": 16082
+        },
+        "u": {
+          "relative_l2": 0.03924107457655963,
+          "correlation": 0.9411620855048148,
+          "points": 16082
+        },
+        "v": {
+          "relative_l2": 0.10586324278351282,
+          "correlation": 0.9875517158242847,
+          "points": 16082
+        }
+      },
+      "sampling_roundtrip_relative_l2": {
+        "p_datum_restored": 2.5135877213922497e-08,
+        "u": 2.1661914138918636e-08,
+        "v": 2.531425909862164e-08
+      },
+      "source_128_fluid_pressure_mean_Pa": -262.5678809819052,
+      "medium_solver_fluid_pressure_mean_Pa": -124.30113814837304,
+      "pressure_datum_shift_Pa": -138.26674283353216,
+      "pressure_datum_restoration_error_Pa": 5.684341886080802e-14,
+      "centered_pressure_fluid_mean_Pa": 1.085305755157179e-14,
+      "solid_pixels_256": 1177,
+      "checks": {
+        "geometry_passed": true,
+        "finite": true,
+        "clouds_complete_in_fluid": true,
+        "solid_fields_zero": true,
+        "sdf_sign_correct": true,
+        "sampling_roundtrip_below_1_percent": true,
+        "native_128_sampling_below_1_percent": true,
+        "pressure_datum_restored": true,
+        "centered_pressure_zero_fluid_mean": true,
+        "medium_converged": true,
+        "coarse_converged": true
+      },
+      "advisory_checks": {
+        "coarse_medium_field_difference_below_10_percent": true,
+        "coarse_medium_force_difference_within_2_percent": true
+      },
+      "passed": true,
+      "advisory_passed": true,
+      "status": "passed",
+      "notes": [
+        "coarse/medium pressure comparison uses independently fluid-mean-centered pressure",
+        "256 fields use OpenFOAM sets/cloud cellPoint interpolation from medium cell-centred fields at pixel centers",
+        "native check uses actual internalCloud128 endpoint coordinates and the same raw solver pressure datum; only fluid nodes whose four bilinear stencil pixels are fluid are checked",
+        "OpenFOAM cloud output omits solid-interior points; missing samples are restored as zero only after mask validation",
+        "stored check uses dataset pixel-center coordinates, datum-restored 256 pressure, and the original 128 reference fields",
+        "only two grid levels are available; observed differences are not a GCI estimate",
+        "coarse/medium field and force thresholds are advisory; failures are reported without claiming grid convergence"
+      ]
+    }
+  ]
+}

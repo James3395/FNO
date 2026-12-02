@@ -1,0 +1,159 @@
+{
+  "ag09": {
+    "partition": "test",
+    "n_samples": 3,
+    "subset": "regular"
+  },
+  "ah63k127": {
+    "partition": "test",
+    "n_samples": 3,
+    "subset": "regular"
+  },
+  "ah94156": {
+    "partition": "test",
+    "n_samples": 3,
+    "subset": "regular"
+  },
+  "bw3": {
+    "partition": "test",
+    "n_samples": 3,
+    "subset": "regular"
+  },
+  "clarym18": {
+    "partition": "test",
+    "n_samples": 3,
+    "subset": "regular"
+  },
+  "e221": {
+    "partition": "test",
+    "n_samples": 3,
+    "subset": "regular"
+  },
+  "e342": {
+    "partition": "test",
+    "n_samples": 3,
+    "subset": "regular"
+  },
+  "e473": {
+    "partition": "test",
+    "n_samples": 3,
+    "subset": "regular"
+  },
+  "e59": {
+    "partition": "test",
+    "n_samples": 3,
+    "subset": "regular"
+  },
+  "e598": {
+    "partition": "test",
+    "n_samples": 3,
+    "subset": "regular"
+  },
+  "e864": {
+    "partition": "test",
+    "n_samples": 3,
+    "subset": "regular"
+  },
+  "fx66h80": {
+    "partition": "test",
+    "n_samples": 3,
+    "subset": "regular"
+  },
+  "fx75141": {
+    "partition": "test",
+    "n_samples": 3,
+    "subset": "regular"
+  },
+  "fx84w097": {
+    "partition": "test",
+    "n_samples": 3,
+    "subset": "regular"
+  },
+  "goe07k": {
+    "partition": "test",
+    "n_samples": 3,
+    "subset": "regular"
+  },
+  "goe147": {
+    "partition": "test",
+    "n_samples": 3,
+    "subset": "regular"
+  },
+  "goe265": {
+    "partition": "test",
+    "n_samples": 3,
+    "subset": "regular"
+  },
+  "goe331": {
+    "partition": "test",
+    "n_samples": 3,
+    "subset": "regular"
+  },
+  "goe398": {
+    "partition": "test",
+    "n_samples": 3,
+    "subset": "regular"
+  },
+  "goe439": {
+    "partition": "test",
+    "n_samples": 3,
+    "subset": "regular"
+  },
+  "goe501": {
+    "partition": "test",
+    "n_samples": 3,
+    "subset": "regular"
+  },
+  "goe566": {
+    "partition": "test",
+    "n_samples": 3,
+    "subset": "regular"
+  },
+  "goe626": {
+    "partition": "test",
+    "n_samples": 3,
+    "subset": "regular"
+  },
+  "goe775": {
+    "partition": "test",
+    "n_samples": 3,
+    "subset": "regular"
+  },
+  "hq1511": {
+    "partition": "test",
+    "n_samples": 3,
+    "subset": "regular"
+  },
+  "kc135d": {
+    "partition": "test",
+    "n_samples": 3,
+    "subset": "regular"
+  },
+  "m17": {
+    "partition": "test",
+    "n_samples": 3,
+    "subset": "regular"
+  },
+  "mh49": {
+    "partition": "test",
+    "n_samples": 3,
+    "subset": "regular"
+  },
+  "mue139": {
+    "partition": "test",
+    "n_samples": 3,
+    "subset": "regular"
+  },
+  "n64012a": {
+    "partition": "test",
+    "n_samples": 3,
+    "subset": "regular"
+  },
+  "_summary": {
+    "train": 51133,
+    "val": 2697,
+    "test": 90,
+    "test_airfoils_disjoint": true,
+    "n_test_airfoils": 30
+  }
+}

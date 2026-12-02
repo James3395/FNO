@@ -1,0 +1,20 @@
+{
+  "R2_CL": 0.9904,
+  "R2_CD": 0.9846,
+  "MAE_CL": 0.0207,
+  "MAE_CD": 0.00296,
+  "pearson_CL": 0.9955,
+  "pearson_CD": 0.9924,
+  "units": "dimensionless",
+  "chord_m": 1.0,
+  "q_convention": "q=0.5*rho*Uinf^2",
+  "CL_range": [
+    0.098,
+    1.574
+  ],
+  "CD_range": [
+    0.0178,
+    0.1753
+  ],
+  "error_model": "relative error ~ |CL| (proportional), not constant"
+}

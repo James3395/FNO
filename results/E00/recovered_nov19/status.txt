@@ -1,0 +1,1 @@
+Epoch 50/50 | train_loss=0.02693 | val_loss=0.20456 | val_relL2=0.20396 | best_val_relL2=0.19886 @epoch=4 | lr=1.00e-06

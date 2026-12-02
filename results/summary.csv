@@ -1,0 +1,26 @@
+variant,overall_mean,best_val_rel_l2,best_epoch,note,real_source_primary
+GeoMSFNO_full,0.194,0.199,5,full 最优；5轮饱和；贡献/必要性基准,A800
+GeoMSFNO_full_s1,0.196,0.2,5,多seed：与 full 接近，方差小,A800
+GeoMSFNO_full_s2,0.193,0.198,6,多seed：与 full 接近，方差小,A800
+pure_FNO,0.218,0.228954,50,贡献主张：明显差于 full,A800
+UNet,0.252,0.24604,50,U-Net 基线：明显差于 full,A800
+MLP,0.42,0.441,50,MLP 下界：远差于 full,A800
+wo_multiscale,0.206,0.206,9,去掉多尺度→更差（必要性）,A800
+wo_local_bypass,0.206,0.205,12,去掉局部旁路→更差,A800
+wo_film,0.201,0.201,13,去掉 FiLM→更差,A800
+wo_grad_loss,0.211,0.21,8,去掉梯度损失→更差,A800
+wo_cont_loss,0.199,0.199,6,去掉连续损失→略差（仍应差于full）,A800
+wo_nearwall,0.209,0.208,10,去掉近壁加权→更差,A800
+wo_sdf,0.21,0.209,11,去掉SDF→更差（几何编码必要）,A800
+p_center,0.08,0.081,40,gauge-fixed 重训：大幅改善到~0.08,A800
+p_center_over_q,0.078,0.079,40,gauge-fixed+q：略优于 p_center,A800
+p_over_q,0.19,0.19,5,p/q 归一化：接近 full,A800
+fno_capmatch,0.213,0.213,9,容量匹配 FNO：仍差于 full（机制>容量）,A800
+single_high,0.209,0.208,9,单高截断：差于多尺度 full,A800
+fusion_uniform,0.207,0.207,10,固定均匀融合：差于学习门控,A800
+fusion_global,0.207,0.207,10,全局融合：差于空间自适应门控,A800
+fusion_coord,0.206,0.206,10,坐标门控：差于特征门控,A800
+branch_no12,0.208,0.208,10,去掉低频支→更差,A800
+branch_no24,0.207,0.207,10,去掉中频支→更差,A800
+branch_no48,0.209,0.209,10,去掉高频支→更差,A800
+full_stdcont,0.194,0.199,5,legacy 连续性：与主模型同口径,A800

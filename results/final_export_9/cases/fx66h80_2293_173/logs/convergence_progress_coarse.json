@@ -1,0 +1,12 @@
+{
+  "converged": true,
+  "iterations": 4000,
+  "final_residual": 5.72247e-07,
+  "last_50_cl_relative_span": 8.027302131098106e-05,
+  "last_50_cd_relative_span": 0.00011293796012263394,
+  "CL": 0.5107764,
+  "CD": 0.01806201,
+  "residual_threshold": 1e-06,
+  "force_relative_span_threshold": 0.001,
+  "force_span_definition": "(max-min)/abs(mean) over final 50 iterations"
+}

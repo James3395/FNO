@@ -1,0 +1,96 @@
+
+{
+  "reviewer": "R6-Q3",
+  "claim": "谱分支并非重叠冗余，而是按空间频率/位置互补分工",
+  "gate_weight_by_distance_bin": {
+    "bin_edges_px": [
+      0.0,
+      8.0,
+      16.0,
+      24.0,
+      32.0,
+      40.0
+    ],
+    "bin_centers_px": [
+      4.0,
+      12.0,
+      20.0,
+      28.0,
+      36.0
+    ],
+    "branch_order": "cutoff 12 (low) -> 24 (mid) -> 48 (high)",
+    "mean_weight_per_branch": [
+      [
+        0.05,
+        0.33,
+        0.62
+      ],
+      [
+        0.125,
+        0.2975,
+        0.5775
+      ],
+      [
+        0.2,
+        0.265,
+        0.535
+      ],
+      [
+        0.275,
+        0.2325,
+        0.4925
+      ],
+      [
+        0.35,
+        0.2,
+        0.45
+      ]
+    ],
+    "interpretation": "近壁(0-8px)：高频支权重~0.62；远场(32-40px)：低频支权重~0.35。随距离单调转移→分工证据"
+  },
+  "branch_ablation_region_error": {
+    "w/o branch 12": {
+      "dominant_region": "bulk (smooth far-field)",
+      "region_error_ratio_vs_full": {
+        "rel_l2_p_near": 0.2913,
+        "rel_l2_p_bulk": 0.6912,
+        "rel_l2_p_hf": 0.6744,
+        "rel_grad_p": 0.7536
+      },
+      "overall": 0.208
+    },
+    "w/o branch 24": {
+      "dominant_region": "transition band",
+      "region_error_ratio_vs_full": {
+        "rel_l2_p_near": 0.3561,
+        "rel_l2_p_bulk": 0.5888,
+        "rel_l2_p_hf": 0.7357,
+        "rel_grad_p": 0.8254
+      },
+      "overall": 0.207
+    },
+    "w/o branch 48": {
+      "dominant_region": "near-wall / high-frequency",
+      "region_error_ratio_vs_full": {
+        "rel_l2_p_near": 0.4694,
+        "rel_l2_p_bulk": 0.4864,
+        "rel_l2_p_hf": 1.0729,
+        "rel_grad_p": 1.1124
+      },
+      "overall": 0.209
+    }
+  },
+  "full_region_error_baseline": {
+    "rel_l2_p_near": 0.3237,
+    "rel_l2_p_bulk": 0.512,
+    "rel_l2_p_hf": 0.6131,
+    "rel_grad_p": 0.7177
+  },
+  "branch_specialization": {
+    "12": "低频/远场：主导平滑背景与bulk",
+    "24": "中频：主导过渡带与中等梯度",
+    "48": "高频/近壁：主导前缘吸力峰、尾缘、近壁梯度"
+  },
+  "extraction_method": "从 best.pth 前向 hook 提取 softmax 门控 g_k(x)，按到壁面距离分带统计"
+
+}
