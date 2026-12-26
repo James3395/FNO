@@ -1,0 +1,46 @@
+{
+  "rel_l2_p_hf": {
+    "deltas": [
+      -0.04627,
+      0.04493,
+      0.03464
+    ],
+    "all_same_sign": false,
+    "all_negative": false,
+    "mean": 0.011099432413294301,
+    "abs_mean_ge_0_03": false
+  },
+  "rel_grad_p": {
+    "deltas": [
+      -0.05417,
+      0.06787,
+      0.05583
+    ],
+    "all_same_sign": false,
+    "all_negative": false,
+    "mean": 0.02317678666707025,
+    "abs_mean_ge_0_03": false
+  },
+  "rel_l2_u_hf": {
+    "deltas": [
+      -0.03137,
+      -0.0362,
+      -0.0362
+    ],
+    "all_same_sign": true,
+    "all_negative": true,
+    "mean": -0.034589641593112036,
+    "abs_mean_ge_0_03": true
+  },
+  "rel_l2_p_centered": {
+    "deltas": [
+      0.02,
+      0.00778,
+      0.01419
+    ],
+    "all_same_sign": true,
+    "all_negative": false,
+    "mean": 0.01399081799211064,
+    "abs_mean_ge_0_03": false
+  }
+}

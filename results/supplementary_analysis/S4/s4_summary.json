@@ -1,0 +1,9 @@
+{
+  "seeds_completed": [
+    0,
+    1
+  ],
+  "seed2": "在 seed1 完成后为控制费用手动终止（未开始训练）",
+  "interpretation": "两种子 Δ 符号相反且 seed1 区间跨零：bank-less 相对 full 在规范不变口径上无稳健差异；seed0 的 wo 优势不抗种子扰动。",
+  "archived_server_path": "results/supplementary_analysis/S4/ablation/wo_multiscale_s1"
+}

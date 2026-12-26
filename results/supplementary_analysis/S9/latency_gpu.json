@@ -1,0 +1,49 @@
+{
+  "device": "NVIDIA A800-PCIE-40GB",
+  "warmup": 20,
+  "repeats": 100,
+  "measurements": [
+    {
+      "batch": 1,
+      "mode": "model-only",
+      "median_ms": 6.690387185479979,
+      "p95_ms": 7.399342098988672,
+      "n": 100
+    },
+    {
+      "batch": 1,
+      "mode": "end-to-end",
+      "median_ms": 14.822568114926545,
+      "p95_ms": 16.291900483056956,
+      "n": 100
+    },
+    {
+      "batch": 16,
+      "mode": "model-only",
+      "median_ms": 33.550871060791515,
+      "p95_ms": 35.882875974272054,
+      "n": 100
+    },
+    {
+      "batch": 16,
+      "mode": "end-to-end",
+      "median_ms": 46.515226497611806,
+      "p95_ms": 49.92614070446945,
+      "n": 100
+    }
+  ],
+  "per_sample_ms": {
+    "batch1_model_only": 6.690387185479979,
+    "batch1_end_to_end": 14.822568114926545,
+    "batch16_model_only": 2.0969294412994697,
+    "batch16_end_to_end": 2.907201656100738
+  },
+  "preprocessing": {
+    "batch1_ms": 8.132180929446566,
+    "batch16_ms": 12.964355436820291,
+    "share_batch1": 0.5486350857957832,
+    "share_batch16": 0.2787120780221485,
+    "distance_transform_ms": 6.421
+  },
+  "break_even_queries": 34
+}

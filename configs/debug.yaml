@@ -1,0 +1,84 @@
+# 冒烟测试配置：极少样本 + 1~2 epoch，用于上传服务器后先验证环境与代码能跑通。
+#
+# 用法（数据集在项目根目录的兄弟目录时，--data-root 可省略）：
+#   python train.py --config configs/debug.yaml --set train.epochs=1
+#
+# 路径说明：所有路径都是相对路径或 ${ENV} 占位，不含任何机器相关的绝对路径。
+#   data.root    —— 默认 ../dataset，即「项目根目录的兄弟目录」。
+#                   当前部署：项目根 /gemini/code/FNO/FNO_Airfoil
+#                            数据集 /gemini/code/FNO/dataset  → 正好匹配，开箱即用。
+#                   换机器时用 FNO_DATA_ROOT 环境变量或 --data-root 覆盖即可。
+#   cache_dir    —— 为 null 表示不使用预计算缓存（每次现场算 SDF）
+#   paths.*      —— 由程序在运行时填入自动创建的 output_YYYYMMDD_HHMMSS/ 目录，无需手填
+experiment_name: debug
+seed: 0
+mode: debug
+
+paths:
+  norm_stats: null      # 运行时由 utils.runtime.prepare_config 填充
+  run_root: null        # 运行时指向自动创建的输出目录
+
+data:
+  root: ${FNO_DATA_ROOT:-../dataset}
+  max_samples: 64          # 仅取 64 个训练样本
+  cache_dir: null
+  cache_mode: sdf
+  cache_dtype: float32
+  cache_n_workers: 4
+  val_ratio: 0.2
+  val_by_airfoil: false
+  norm_max_files: 64
+  norm_recompute: true
+
+model:
+  in_channels: 7
+  out_channels: 3
+  width: 32
+  modes1: 16
+  modes2: 16
+  modes_list: [[8, 8], [16, 16], [24, 24]]
+  n_layers: 2
+  cond_dim: 3
+  proj_hidden: 64
+  use_multiscale: true
+  use_local_bypass: true
+  use_film: true
+  use_sdf: true
+  use_coord: true
+
+loss:
+  use_mask: true
+  near_wall_weight: 1.0
+  near_wall_delta: 0.5
+  lambda_gradient: 0.1
+  lambda_continuity: 0.01
+  continuity_physical: false   # 与主实验同口径
+
+checkpoint:
+  save_best: true
+  save_last: false
+  save_final: true
+
+train:
+  epochs: 2
+  batch_size: 4
+  lr: 0.001
+  lr_min: 0.000001
+  weight_decay: 0.0001
+  scheduler: cosine
+  grad_clip: 1.0
+  num_workers: 2
+  pin_memory: false
+  persistent_workers: false
+  prefetch_factor: 2
+  vis_every: 1
+  amp_dtype: none
+  cudnn_benchmark: false
+  compile: false
+  compile_mode: default
+  find_unused_parameters: false
+  static_graph: false
+  resume: null
+
+eval:
+  num_vis_cases: 3

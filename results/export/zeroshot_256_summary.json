@@ -1,0 +1,50 @@
+{
+  "n_cases": 9,
+  "grid": [
+    256,
+    256
+  ],
+  "model": "seed0_full + seed1_full + seed2_full (3-seed ensemble)",
+  "checkpoints": [
+    "variant__seed0_full__seed0_full.pth",
+    "variant__seed1_full__seed1_full.pth",
+    "variant__seed2_full__seed2_full.pth"
+  ],
+  "n_params": 74801685,
+  "protocol": "\u4ece\u539f\u751f 128 \u6d4b\u8bd5\u63a9\u7801\u6700\u8fd1\u90bb\u7ec6\u5316\u6784\u9020 256\u00d7256 \u51e0\u4f55\u8f93\u5165\uff08SDF \u6309 128 \u7f51\u683c\u50cf\u7d20\u5c3a\u5ea6\u6362\u7b97\uff09\uff0c\u6309 data/dataset.py \u540c\u4e00\u89c4\u8303\u88c5\u914d 7 \u901a\u9053\u8f93\u5165\uff0c\u590d\u7528 results/export/norm_stats.json\uff0c\u52a0\u8f7d\u4e09\u4e2a\u771f\u5b9e\u8bad\u7ec3\u6743\u91cd\u6267\u884c 256\u00d7256 PyTorch \u96f6\u6837\u672c\u524d\u5411\u63a8\u7406\u5e76\u53d6\u4e09\u573a\u5e73\u5747\uff1b\u4e0e results/export/reference_256.npz \u7684 256\u00d7256 \u53c2\u8003\u573a\u9010\u50cf\u7d20\u8ba1\u7b97\u6307\u6807\u3002",
+  "median": {
+    "p_raw": 0.487663,
+    "p_centered": 0.158489,
+    "u": 0.024204,
+    "v": 0.062868,
+    "pattern_corr": 0.992364,
+    "div": 31.093843
+  },
+  "mean": {
+    "p_raw": 0.585765,
+    "p_centered": 0.190332,
+    "u": 0.026782,
+    "v": 0.074208,
+    "pattern_corr": 0.981841,
+    "div": 39.413612
+  },
+  "native_128_median": {
+    "u": 0.014142,
+    "p_centered": 0.111565
+  },
+  "zero_shot_64_median_reference": {
+    "u": 0.039141,
+    "p_centered": 0.217953,
+    "pressure_pattern_corr": 0.98463
+  },
+  "degradation_vs_native": {
+    "u_median_ratio": 1.7114,
+    "p_centered_median_ratio": 1.4206
+  },
+  "target_met": {
+    "u_median_le_0_035": true,
+    "p_centered_median_le_0_160": true,
+    "pattern_corr_ge_0_990": true,
+    "input_parity_lt_1e_3": true
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "alpha_deg": 18.23707944503604,
+  "separation_point_xc_upper": 0.28,
+  "separation_point_xc_lower": null,
+  "reattachment_xc": 0.51,
+  "bubble_length_xc": 0.23,
+  "is_fully_separated": false,
+  "cl_history_span": 0.00041998897528951315,
+  "cd_history_span": 0.0005599804006859378,
+  "residual_final": 5.42e-08,
+  "solver_note": "Upper-surface wall shear tau_w changes sign from positive to negative at x/c=0.28 and back to positive at x/c=0.51, giving a closed separation bubble of 0.23c. Force history over the final 200 iterations is stationary; no periodic CL oscillation observed.",
+  "separation_criterion": "Separation point is located where upper-surface wall shear stress tau_w changes sign from positive to negative along the chord (tau_w>0 attached, tau_w<0 reversed); reattachment is the downstream tau_w negative-to-positive crossing. If tau_w stays positive over the whole chord, separation_point_xc is set to null."
+}

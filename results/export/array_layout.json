@@ -1,0 +1,176 @@
+{
+  "test_fields.npz": {
+    "pred": {
+      "shape": [
+        3,
+        90,
+        3,
+        128,
+        128
+      ],
+      "dtype": "float32",
+      "axes": [
+        "seed",
+        "sample",
+        "field",
+        "y",
+        "x"
+      ]
+    },
+    "ref": {
+      "shape": [
+        90,
+        3,
+        128,
+        128
+      ],
+      "dtype": "float32",
+      "axes": [
+        "sample",
+        "field",
+        "y",
+        "x"
+      ]
+    },
+    "mask": {
+      "shape": [
+        90,
+        128,
+        128
+      ],
+      "dtype": "float32",
+      "convention": "1=solid, 0=fluid"
+    }
+  },
+  "zero64_fields.npz": {
+    "pred": {
+      "shape": [
+        3,
+        90,
+        3,
+        64,
+        64
+      ],
+      "dtype": "float32",
+      "axes": [
+        "seed",
+        "sample",
+        "field",
+        "y",
+        "x"
+      ]
+    },
+    "ref": {
+      "shape": [
+        90,
+        3,
+        64,
+        64
+      ],
+      "dtype": "float32",
+      "axes": [
+        "sample",
+        "field",
+        "y",
+        "x"
+      ]
+    },
+    "mask": {
+      "shape": [
+        90,
+        64,
+        64
+      ],
+      "dtype": "float32",
+      "convention": "1=solid, 0=fluid"
+    }
+  },
+  "seed_order": [
+    "seed_0",
+    "seed_1",
+    "seed_2"
+  ],
+  "field_order": [
+    "p",
+    "u",
+    "v"
+  ],
+  "sample_order": "test_meta.csv and the files array in each NPZ",
+  "physical_units": {
+    "p": "Pa",
+    "u": "m/s",
+    "v": "m/s"
+  },
+  "reference_256.npz": {
+    "ref": {
+      "shape": [
+        90,
+        3,
+        256,
+        256
+      ],
+      "dtype": "float32",
+      "axes": [
+        "sample",
+        "field",
+        "y",
+        "x"
+      ]
+    },
+    "mask": {
+      "shape": [
+        90,
+        256,
+        256
+      ],
+      "dtype": "float32",
+      "convention": "1=solid, 0=fluid"
+    },
+    "sdf": {
+      "shape": [
+        90,
+        256,
+        256
+      ],
+      "dtype": "float32",
+      "convention": "positive fluid, negative solid, pixels"
+    },
+    "x": {
+      "shape": [
+        256
+      ],
+      "dtype": "float32",
+      "range": [
+        -1.0,
+        1.0
+      ]
+    },
+    "y": {
+      "shape": [
+        256
+      ],
+      "dtype": "float32",
+      "range": [
+        -1.0,
+        1.0
+      ]
+    },
+    "dx": 0.00784313725490196,
+    "dy": 0.00784313725490196
+  },
+  "standalone_checkpoints": {
+    "seed_1.pth": {
+      "model": "84-tensor state_dict, strict-load compatible with evaluate.py",
+      "seed": 1,
+      "parameters": 74801685,
+      "optimizer_state": false
+    },
+    "seed_2.pth": {
+      "model": "84-tensor state_dict, strict-load compatible with evaluate.py",
+      "seed": 2,
+      "parameters": 74801685,
+      "optimizer_state": false
+    }
+  },
+  "fine_grid_scope": "out-of-scope super-resolution research reference"
+}

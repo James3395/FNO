@@ -1,0 +1,57 @@
+{
+  "input_parity_check": {
+    "procedure": "256\u00d7256 \u6784\u9020\u8f93\u5165\u53cc\u7ebf\u6027\u964d\u91c7\u6837\u5230 128\u00d7128\uff0c\u91cd\u4e8c\u503c\u5316\u63a9\u7801\u3001\u6309 128 \u7f51\u683c\u91cd\u7b97 SDF\u3001\u91cd\u5efa\u5750\u6807\u7f51\u683c\uff0c\u4e0e\u539f\u751f 128\u00d7128 \u6d4b\u8bd5 NPZ \u6309 data/dataset.py \u88c5\u914d\u7684\u8f93\u5165\u9010\u901a\u9053\u9010\u50cf\u7d20\u6838\u5bf9",
+    "max_abs_error": 0.00069958,
+    "mean_abs_error": 6.352e-05,
+    "threshold_strict": 0.001,
+    "threshold_relaxed": 0.01,
+    "passed": true,
+    "per_case": [
+      {
+        "file": "ag09_2028_-174",
+        "max_abs_error": 0.00010970234870910645,
+        "mean_abs_error": 1.708700438030064e-05
+      },
+      {
+        "file": "ag09_2155_445",
+        "max_abs_error": 0.00017696619033813477,
+        "mean_abs_error": 2.531189238652587e-05
+      },
+      {
+        "file": "ah94156_3092_1121",
+        "max_abs_error": 0.0006995797157287598,
+        "mean_abs_error": 0.00012816183152608573
+      },
+      {
+        "file": "ah94156_8589_1912",
+        "max_abs_error": 0.0005056858062744141,
+        "mean_abs_error": 9.535656863590702e-05
+      },
+      {
+        "file": "e221_1045_-35",
+        "max_abs_error": 0.00036291033029556274,
+        "mean_abs_error": 8.223896293202415e-05
+      },
+      {
+        "file": "fx66h80_2293_173",
+        "max_abs_error": 0.00030028820037841797,
+        "mean_abs_error": 7.915044989204034e-05
+      },
+      {
+        "file": "e221_5250_-564",
+        "max_abs_error": 0.00036004185676574707,
+        "mean_abs_error": 5.662530384142883e-05
+      },
+      {
+        "file": "n64012a_4955_-825",
+        "max_abs_error": 0.00035578012466430664,
+        "mean_abs_error": 6.434298848034814e-05
+      },
+      {
+        "file": "hq1511_5527_734",
+        "max_abs_error": 0.00014412403106689453,
+        "mean_abs_error": 2.3383585357805714e-05
+      }
+    ]
+  }
+}

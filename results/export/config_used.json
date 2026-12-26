@@ -1,0 +1,86 @@
+{
+  "experiment_name": "cloud_full",
+  "seed": 0,
+  "mode": "cloud",
+  "paths": {
+    "norm_stats": "D:\\PC\\FNO_Airfoil\\results\\a800_retrain\\output_20261119_103253_main\\norm_stats.json",
+    "run_root": null
+  },
+  "data": {
+    "root": "D:\\PC\\FNO\\dataset",
+    "max_samples": null,
+    "cache_dir": null,
+    "cache_mode": "sdf",
+    "cache_dtype": "float32",
+    "cache_n_workers": 8,
+    "val_ratio": 0.05,
+    "val_by_airfoil": true,
+    "norm_max_files": 8000,
+    "norm_recompute": false
+  },
+  "model": {
+    "in_channels": 7,
+    "out_channels": 3,
+    "width": 64,
+    "modes1": 32,
+    "modes2": 32,
+    "modes_list": [
+      [
+        12,
+        12
+      ],
+      [
+        24,
+        24
+      ],
+      [
+        48,
+        48
+      ]
+    ],
+    "n_layers": 6,
+    "cond_dim": 3,
+    "proj_hidden": 128,
+    "use_multiscale": true,
+    "use_local_bypass": true,
+    "use_film": true,
+    "use_sdf": true,
+    "use_coord": true
+  },
+  "loss": {
+    "use_mask": true,
+    "near_wall_weight": 1.0,
+    "near_wall_delta": 0.5,
+    "lambda_gradient": 0.1,
+    "lambda_continuity": 0.01
+  },
+  "checkpoint": {
+    "save_best": true,
+    "save_last": false,
+    "save_final": true
+  },
+  "train": {
+    "epochs": 50,
+    "batch_size": 8,
+    "lr": 0.001,
+    "lr_min": 1e-06,
+    "weight_decay": 0.0001,
+    "scheduler": "cosine",
+    "grad_clip": 1.0,
+    "num_workers": 0,
+    "pin_memory": false,
+    "persistent_workers": false,
+    "prefetch_factor": 2,
+    "vis_every": 5,
+    "amp_dtype": "none",
+    "cudnn_benchmark": false,
+    "compile": false,
+    "compile_mode": "default",
+    "find_unused_parameters": false,
+    "static_graph": false,
+    "resume": null
+  },
+  "eval": {
+    "num_vis_cases": 12
+  }
+}

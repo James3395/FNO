@@ -1,0 +1,43 @@
+{
+  "n_samples": 90,
+  "first_ring_definition": "EDT distance == 1 px, fluid only",
+  "arc_length": 0.015748031496062992,
+  "u_inf_source": "per_sample_metrics.csv:speed",
+  "shared_operator_convention": "ref/full/wo_cont 三组共用同一首层流体环定义（EDT(~solid)==1, fluid only）、同一弧长权重 Δs=2/127 与同一向流体侧外法向（EDT 最近固体索引回传）；E05 与 E06 共用同一坐标域 [-1,1] 与前向差分散度算子",
+  "flux_ref_basis": "每个测试样本一份参考场首层环通量（三组共用）",
+  "ref_row_meaning": "重采样参考场对精确壁面基准的通量误差（插值底噪）",
+  "variants": {
+    "ref": {
+      "vn_rel_err_median": 0.0001,
+      "vn_rel_err_p25": 0.0,
+      "vn_rel_err_p75": 0.0001,
+      "flux_rel_err_median": 0.252449,
+      "flux_rel_err_p25": 0.133549,
+      "flux_rel_err_p75": 0.591274,
+      "flux_ref_median_abs": 0.189,
+      "flux_pred_median_abs": 0.206242
+    },
+    "full": {
+      "vn_rel_err_median": 0.04115,
+      "vn_rel_err_p25": 0.028425,
+      "vn_rel_err_p75": 0.071225,
+      "flux_rel_err_median": 0.527899,
+      "flux_rel_err_p25": 0.237776,
+      "flux_rel_err_p75": 1.036,
+      "flux_ref_median_abs": 0.189,
+      "flux_pred_median_abs": 0.198617
+    },
+    "wo_cont": {
+      "vn_rel_err_median": 0.0893,
+      "vn_rel_err_p25": 0.0598,
+      "vn_rel_err_p75": 0.136275,
+      "flux_rel_err_median": 1.22225,
+      "flux_rel_err_p25": 0.732948,
+      "flux_rel_err_p75": 2.373343,
+      "flux_ref_median_abs": 0.189,
+      "flux_pred_median_abs": 0.238231
+    }
+  },
+  "ratio_full_over_wo_cont_flux": 0.431908,
+  "ratio_full_over_wo_cont_vn": 0.460806
+}

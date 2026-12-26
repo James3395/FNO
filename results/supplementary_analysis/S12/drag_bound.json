@@ -1,0 +1,26 @@
+{
+  "n_cases": 9,
+  "attached": {
+    "n": 8,
+    "friction_share_min": 0.12814196128491806,
+    "friction_share_max": 0.241495846659942,
+    "friction_share_mean": 0.20613433750932258,
+    "CD_bias_bound": 0.241495846659942
+  },
+  "high_alpha": {
+    "n": 1,
+    "friction_share_min": 0.07529900239499411,
+    "friction_share_max": 0.07529900239499411,
+    "friction_share_mean": 0.07529900239499411,
+    "CD_bias_bound": 0.07529900239499411
+  },
+  "overall": {
+    "friction_share_range": [
+      0.07529900239499411,
+      0.241495846659942
+    ],
+    "friction_share_mean": 0.191597078052175,
+    "CD_bias_bound": 0.241495846659942
+  },
+  "method": "wall-normal first-order gradient approximation on 256x256 reference fields"
+}

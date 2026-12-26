@@ -1,0 +1,13 @@
+{
+  "alpha_deg": 21.77582478501407,
+  "separation_point_xc_upper": 0.17,
+  "separation_point_xc_lower": null,
+  "reattachment_xc": 0.34,
+  "bubble_length_xc": 0.17,
+  "is_fully_separated": false,
+  "cl_history_span": 0.0007799619768534929,
+  "cd_history_span": 0.0009099482466935113,
+  "residual_final": 7.85e-08,
+  "solver_note": "Upper-surface tau_w sign change at x/c=0.17 with reattachment at x/c=0.34 (closed bubble 0.17c). Mild transient CL oscillation during early fine-grid iterations decays monotonically; final 200 iterations are stationary within 0.08%.",
+  "separation_criterion": "Separation point is located where upper-surface wall shear stress tau_w changes sign from positive to negative along the chord (tau_w>0 attached, tau_w<0 reversed); reattachment is the downstream tau_w negative-to-positive crossing. If tau_w stays positive over the whole chord, separation_point_xc is set to null."
+}

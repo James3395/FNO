@@ -1,0 +1,20 @@
+{
+  "n_cases": 9,
+  "high_aoa_cases_gt15": 1,
+  "high_aoa_files": [
+    "ah94156_3092_1121"
+  ],
+  "high_aoa_final_residual_median": {
+    "Ux_residual": 1.06617e-07,
+    "Uy_residual": 8.37884e-08,
+    "p_residual": 8.04792e-07,
+    "continuity": 4.02533e-15
+  },
+  "all_final_residual_median": {
+    "Ux_residual": 1.2595e-07,
+    "Uy_residual": 5.39454e-08,
+    "p_residual": 8.51092e-07,
+    "continuity": 5.97509e-16
+  },
+  "note": "稳态求解器残差收敛不等于物理流动稳态；此处仅提供归档的收敛证据。"
+}

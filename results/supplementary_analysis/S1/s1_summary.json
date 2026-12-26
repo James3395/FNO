@@ -1,0 +1,34 @@
+{
+  "n_rows": 120,
+  "n_conditions": 4,
+  "spearman_mean": 0.9825361512791991,
+  "spearman_sd": 0.006963209624210488,
+  "spearman_min": 0.9741935483870968,
+  "spearman_max": 0.9902113459399332,
+  "misrank_sample_rate__abs_drank_gt2": 0.10833333333333334,
+  "misrank_sample_hits": "13/120",
+  "pairwise_inversion_rate": 0.045402298850574715,
+  "far_pair_conditional_rate__ref_gap_gt2_and_pred_gap_gt2": 0.9417989417989417,
+  "adjacent_rank_mean_abs_drank_pred": 2.1206896551724137,
+  "adjacent_rank_frac_drank_pred_gt2": 0.27586206896551724,
+  "top3_candidate_definitions": {
+    "best_minus_worst_in_pred_top3": 0.05339999999999997,
+    "best_minus_mean_in_pred_top3": 0.024841666666666665,
+    "mean_regret_pred_top3": 0.02484166666666666,
+    "pred_error_on_ref_top3": 0.01170833333333335
+  },
+  "archived_top3_selection_loss": 0.1488,
+  "archived_summary": {
+    "n_conditions": 4,
+    "spearman_mean": 0.9825,
+    "spearman_ci": [
+      0.9325,
+      1.0325
+    ],
+    "misranking_rate": 0.1083,
+    "misrank_def": "fraction |rank_pred-rank_ref|>2",
+    "top3_selection_loss": 0.1488,
+    "note_pressure_only": "pressure-only; CL_ref driven by camber/thickness"
+  },
+  "provenance_note": "results/E04/ranking.csv 的生成脚本不在仓库（scripts/ranking_eval.py 作用于 90 个真实测试工况，与此处 4 个人为匹配工况不同）；CL_ref 来源无法从归档判定为求解器实算或插值。"
+}

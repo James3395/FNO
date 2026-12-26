@@ -1,0 +1,27 @@
+{
+  "n_files": 90,
+  "parsed_Uy_range": [
+    -37.26,
+    36.46
+  ],
+  "stored_Uy_range": [
+    -37.262761430781396,
+    36.465075047224616
+  ],
+  "max_abs_dUx": 0.00992380338615817,
+  "max_abs_dUy": 0.009998153014212252,
+  "legacy_table1_test_Uy_range": [
+    -32.0,
+    32.0
+  ],
+  "per_sample_records_Uy_range": [
+    -37.26,
+    36.46
+  ],
+  "recommended_range": [
+    -37.26,
+    36.46
+  ],
+  "recommendation": "use -37.26 to 36.46 m/s; direct NPZ channel rescan validates the per-sample records and rejects the legacy -32.0 to 32.0 row",
+  "status": "evidence_complete_pending_author_admin_signoff"
+}

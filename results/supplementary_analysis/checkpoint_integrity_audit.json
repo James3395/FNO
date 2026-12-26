@@ -1,0 +1,177 @@
+[
+  {
+    "variant": "branch_no12",
+    "pth_md5": "4e9e0481ddd3",
+    "pctr_maxdiff": 0.03716998809029737,
+    "raw_overall": 0.208,
+    "flag": ""
+  },
+  {
+    "variant": "branch_no24",
+    "pth_md5": "8f1aad11e4ae",
+    "pctr_maxdiff": 0.013516359305562664,
+    "raw_overall": 0.207,
+    "flag": ""
+  },
+  {
+    "variant": "branch_no48",
+    "pth_md5": "8abe81991e7f",
+    "pctr_maxdiff": 0.027032718611125384,
+    "raw_overall": 0.2089999999999999,
+    "flag": ""
+  },
+  {
+    "variant": "fno_capmatch",
+    "pth_md5": "ed36d1f52221",
+    "pctr_maxdiff": 0.054065437222250545,
+    "raw_overall": 0.21300000000000002,
+    "flag": ""
+  },
+  {
+    "variant": "full_physcont",
+    "pth_md5": "db730315d1bc",
+    "pctr_maxdiff": 0.00675817965278136,
+    "raw_overall": 0.19433333333333327,
+    "flag": ""
+  },
+  {
+    "variant": "fusion_coord",
+    "pth_md5": "d38f82f153da",
+    "pctr_maxdiff": 0.06758179652781338,
+    "raw_overall": 0.20633333333333334,
+    "flag": ""
+  },
+  {
+    "variant": "fusion_global",
+    "pth_md5": "da0a1abbc33b",
+    "pctr_maxdiff": 0.023653628784734704,
+    "raw_overall": 0.207,
+    "flag": ""
+  },
+  {
+    "variant": "fusion_uniform",
+    "pth_md5": "f8a6f2df220d",
+    "pctr_maxdiff": 0.03716998809029737,
+    "raw_overall": 0.207,
+    "flag": ""
+  },
+  {
+    "variant": "mlp",
+    "pth_md5": "876df04c5883",
+    "pctr_maxdiff": 0.9224915226046514,
+    "raw_overall": 0.42,
+    "flag": ""
+  },
+  {
+    "variant": "p_center",
+    "pth_md5": "9fa13fae9290",
+    "pctr_maxdiff": 0.04392816774307867,
+    "raw_overall": 0.08033333333333331,
+    "flag": ""
+  },
+  {
+    "variant": "p_center_over_q",
+    "pth_md5": "80c88d440c36",
+    "pctr_maxdiff": 0.054065437222250656,
+    "raw_overall": 0.07799999999999996,
+    "flag": ""
+  },
+  {
+    "variant": "p_over_q",
+    "pth_md5": "8e062f0c15b7",
+    "pctr_maxdiff": 0.03716998809029737,
+    "raw_overall": 0.18999999999999995,
+    "flag": ""
+  },
+  {
+    "variant": "pure_fno",
+    "pth_md5": "758543e90694",
+    "pctr_maxdiff": 0.030411808437515897,
+    "raw_overall": 0.21799999999999997,
+    "flag": ""
+  },
+  {
+    "variant": "seed0_full",
+    "pth_md5": "3e72d8e43c30",
+    "pctr_maxdiff": 0.0,
+    "raw_overall": 0.19433333333333327,
+    "flag": "<== \u4e0e seed0 \u6743\u91cd\u76f8\u540c [pctr \u9010\u6837\u672c\u5b8c\u5168\u76f8\u540c]"
+  },
+  {
+    "variant": "seed1_full",
+    "pth_md5": "c988c4172407",
+    "pctr_maxdiff": 0.050686347395859976,
+    "raw_overall": 0.19599999999999992,
+    "flag": ""
+  },
+  {
+    "variant": "seed2_full",
+    "pth_md5": "f69b24cea40c",
+    "pctr_maxdiff": 0.0168954491319534,
+    "raw_overall": 0.19299999999999998,
+    "flag": ""
+  },
+  {
+    "variant": "single_high",
+    "pth_md5": "ae1a4dcebd53",
+    "pctr_maxdiff": 0.023653628784734704,
+    "raw_overall": 0.2089999999999999,
+    "flag": ""
+  },
+  {
+    "variant": "unet",
+    "pth_md5": "4d1c76ef1bd5",
+    "pctr_maxdiff": 0.22639901836817444,
+    "raw_overall": 0.2519999999999999,
+    "flag": ""
+  },
+  {
+    "variant": "wo_cont_loss",
+    "pth_md5": "e77c8c89c5a7",
+    "pctr_maxdiff": 0.0,
+    "raw_overall": 0.19899999999999995,
+    "flag": "[pctr \u9010\u6837\u672c\u5b8c\u5168\u76f8\u540c]"
+  },
+  {
+    "variant": "wo_film",
+    "pth_md5": "cfae9e4855fc",
+    "pctr_maxdiff": 0.0168954491319534,
+    "raw_overall": 0.20099999999999996,
+    "flag": ""
+  },
+  {
+    "variant": "wo_grad_loss",
+    "pth_md5": "51b359ab9910",
+    "pctr_maxdiff": 0.09799360496532927,
+    "raw_overall": 0.211,
+    "flag": ""
+  },
+  {
+    "variant": "wo_local_bypass",
+    "pth_md5": "e6c79db37645",
+    "pctr_maxdiff": 0.016895449131953233,
+    "raw_overall": 0.2056666666666666,
+    "flag": ""
+  },
+  {
+    "variant": "wo_multiscale",
+    "pth_md5": "7d7cf1cdee59",
+    "pctr_maxdiff": 0.030411808437515953,
+    "raw_overall": 0.20599999999999996,
+    "flag": ""
+  },
+  {
+    "variant": "wo_nearwall",
+    "pth_md5": "c8d3f2c19a8f",
+    "pctr_maxdiff": 0.027032718611125384,
+    "raw_overall": 0.2093333333333333,
+    "flag": ""
+  },
+  {
+    "variant": "wo_sdf",
+    "pth_md5": "37a52c743184",
+    "pctr_maxdiff": 0.023653628784734537,
+    "raw_overall": 0.21,
+    "flag": ""
+  }
+]

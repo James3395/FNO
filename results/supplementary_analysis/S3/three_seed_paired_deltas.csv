@@ -1,0 +1,13 @@
+control,seed,metric,delta
+fusion_coord,0,rel_l2_p_centered,0.02000000000000002
+fusion_coord,0,gi_overall,0.0066666666666666775
+fusion_coord,1,rel_l2_p_centered,0.007781660861923825
+fusion_coord,1,gi_overall,0.0003183957829279458
+fusion_coord,2,rel_l2_p_centered,0.014190793114408075
+fusion_coord,2,gi_overall,0.0017204585077907285
+fno_capmatch,0,rel_l2_p_centered,-0.015999999999999973
+fno_capmatch,0,gi_overall,-0.006333333333333325
+fno_capmatch,1,rel_l2_p_centered,-0.026543667945794228
+fno_capmatch,1,gi_overall,-0.012299408503450536
+fno_capmatch,2,rel_l2_p_centered,-0.02118605815169696
+fno_capmatch,2,gi_overall,-0.011261478844887093

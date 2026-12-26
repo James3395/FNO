@@ -1,0 +1,80 @@
+# 评估配置：加载训练好的权重，在测试集(30 个未见翼型)上评估并产出论文图表与原始数据。
+#
+# 用法（数据集在项目根目录的兄弟目录时，--data-root 可省略）：
+#   python evaluate.py --config configs/eval_cloud.yaml \
+#       --ckpt outputs/output_20260829_161500/checkpoints/best.pth
+# 权重路径懒人写法（自动找最近一次运行的 best.pth）：
+#   python evaluate.py --config configs/eval_cloud.yaml --ckpt auto
+#
+# 注意 model.* 必须与训练该权重时的架构完全一致，否则加载会报 shape mismatch。
+experiment_name: cloud_full
+seed: 0
+mode: cloud
+
+paths:
+  norm_stats: null      # 未显式指定时自动沿用检查点同级的 norm_stats.json
+  run_root: null        # 运行时填充：自动创建的输出目录
+
+data:
+  root: ${FNO_DATA_ROOT:-../dataset}
+  max_samples: null
+  cache_dir: ${FNO_CACHE_DIR:-}   # 评估集仅 90 个样本，通常无需缓存
+  cache_mode: sdf
+  cache_dtype: float32
+  cache_n_workers: 8
+  val_ratio: 0.05
+  val_by_airfoil: true      # 与训练一致，保证划分相同
+  norm_max_files: 8000
+  norm_recompute: false     # 关键：加载已缓存的归一化统计，不重算
+
+model:
+  in_channels: 7
+  out_channels: 3
+  width: 64
+  modes1: 32
+  modes2: 32
+  modes_list: [[12, 12], [24, 24], [48, 48]]
+  n_layers: 6
+  cond_dim: 3
+  proj_hidden: 128
+  use_multiscale: true
+  use_local_bypass: true
+  use_film: true
+  use_sdf: true
+  use_coord: true
+
+loss:
+  use_mask: true
+  near_wall_weight: 1.0
+  near_wall_delta: 0.5
+  lambda_gradient: 0.1
+  lambda_continuity: 0.01
+
+checkpoint:
+  save_best: true
+  save_last: false
+  save_final: true
+
+train:
+  epochs: 50              # 与训练协议同源（评估本身不使用 epochs）
+  batch_size: 16            # CPU 推理用小 batch；GPU 可改大
+  lr: 0.001
+  lr_min: 0.000001
+  weight_decay: 0.0001
+  scheduler: cosine
+  grad_clip: 1.0
+  num_workers: 4            # Windows 需设 0（spawn 无法 pickle 局部 collate）
+  pin_memory: false
+  persistent_workers: false
+  prefetch_factor: 2
+  vis_every: 5
+  amp_dtype: none
+  cudnn_benchmark: false
+  compile: false
+  compile_mode: default
+  find_unused_parameters: false
+  static_graph: false
+  resume: null
+
+eval:
+  num_vis_cases: 12

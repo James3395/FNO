@@ -1,0 +1,69 @@
+{
+  "speed_bins_m_s": [
+    [
+      10.0,
+      20.0
+    ],
+    [
+      20.0,
+      45.0
+    ],
+    [
+      45.0,
+      55.0
+    ],
+    [
+      55.0,
+      100.0
+    ]
+  ],
+  "n_groups": 4,
+  "n_samples": 90,
+  "mean_spearman": 0.9828447021861344,
+  "min_spearman": 0.9615384615384615,
+  "mean_misrank_rate": 0.011111111111111112,
+  "min_airfoils_per_group": 12,
+  "denominator": "all archived test samples within each speed bin",
+  "groups": [
+    {
+      "bin": "10-20",
+      "n_samples": 13,
+      "n_airfoils": 12,
+      "spearman": 0.9615384615384615,
+      "misrank_rate": 0.0,
+      "misrank_def": "fraction |rank_pred-rank_ref|>2",
+      "denominator": 13,
+      "pairwise_inversion_rate": 0.0641025641025641
+    },
+    {
+      "bin": "20-45",
+      "n_samples": 16,
+      "n_airfoils": 12,
+      "spearman": 0.9823529411764707,
+      "misrank_rate": 0.0,
+      "misrank_def": "fraction |rank_pred-rank_ref|>2",
+      "denominator": 16,
+      "pairwise_inversion_rate": 0.041666666666666664
+    },
+    {
+      "bin": "45-55",
+      "n_samples": 16,
+      "n_airfoils": 13,
+      "spearman": 0.9911764705882352,
+      "misrank_rate": 0.0,
+      "misrank_def": "fraction |rank_pred-rank_ref|>2",
+      "denominator": 16,
+      "pairwise_inversion_rate": 0.025
+    },
+    {
+      "bin": "55-100",
+      "n_samples": 45,
+      "n_airfoils": 26,
+      "spearman": 0.9963109354413702,
+      "misrank_rate": 0.044444444444444446,
+      "misrank_def": "fraction |rank_pred-rank_ref|>2",
+      "denominator": 45,
+      "pairwise_inversion_rate": 0.01616161616161616
+    }
+  ]
+}

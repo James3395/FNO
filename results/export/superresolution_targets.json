@@ -1,0 +1,153 @@
+{
+  "scope": "out_of_scope_superresolution_reference",
+  "created_at_utc": "2026-11-29T02:53:58.057387+00:00",
+  "source_array": "test_fields.npz",
+  "source_array_sha256": "9de05a8e4f2016a9b3c1ef387dc4d091432684c2fb82f99cd8b1cea1d994045c",
+  "target_file": "reference_256.npz",
+  "samples": 90,
+  "native_grid": [
+    128,
+    128
+  ],
+  "target_grid": [
+    256,
+    256
+  ],
+  "field_order": [
+    "p",
+    "u",
+    "v"
+  ],
+  "units": {
+    "p": "Pa",
+    "u": "m/s",
+    "v": "m/s"
+  },
+  "mask_convention": "1=solid, 0=fluid",
+  "sdf_convention": "positive in fluid, negative in solid, pixels",
+  "coordinate_range": [
+    -1.0,
+    1.0
+  ],
+  "method": {
+    "geometry": "native EDT signed-distance field, pixel-center-aligned linear interpolation, threshold at zero",
+    "fields": "nearest-fluid fill of solid pixels followed by pixel-center-aligned cubic B-spline interpolation",
+    "pressure_datum": "per-sample fluid-domain mean restored to the native 128x128 reference",
+    "solid_values": "p/u/v set to zero on the refined solid mask",
+    "scaling": "none; all samples are processed independently"
+  },
+  "provenance": "Constructed research target from the published 128x128 reference fields; not a CFD solver output.",
+  "quality": {
+    "all_finite": true,
+    "pressure_mean_abs_error_Pa": {
+      "median": 1.775830241967924e-06,
+      "mean": 1.1665108583225779e-05,
+      "min": 1.261547311059985e-09,
+      "max": 0.00012056517516612075
+    },
+    "solid_fraction_abs_diff": {
+      "median": 0.0001068115234375,
+      "mean": 0.00012766520182291667,
+      "min": 0.0,
+      "max": 0.00048828125
+    },
+    "native_node_rel_l2": {
+      "p": {
+        "median": 0.006433857190897438,
+        "mean": 0.006290367133187523,
+        "min": 0.002324558187310673,
+        "max": 0.010219151032620865
+      },
+      "u": {
+        "median": 0.0016643520453185948,
+        "mean": 0.0016600256309932727,
+        "min": 0.001248736580510627,
+        "max": 0.002047258836944435
+      },
+      "v": {
+        "median": 0.0021008964218091975,
+        "mean": 0.0025768818157082675,
+        "min": 0.0005592009138519021,
+        "max": 0.008573644846386255
+      }
+    },
+    "native_node_corr": {
+      "p": {
+        "median": 0.9999695035478819,
+        "mean": 0.9999708394766397,
+        "min": 0.9999372212612422,
+        "max": 0.9999941591552206
+      },
+      "u": {
+        "median": 0.9999418712702952,
+        "mean": 0.9998671022282845,
+        "min": 0.9991919054927126,
+        "max": 0.99999528531707
+      },
+      "v": {
+        "median": 0.9999922863467613,
+        "mean": 0.999988972703183,
+        "min": 0.9999395319534423,
+        "max": 0.9999996710785347
+      }
+    },
+    "std_ratio": {
+      "p": {
+        "median": 1.000053942377888,
+        "mean": 1.0002996571766596,
+        "min": 0.9946002193560207,
+        "max": 1.0063134586173312
+      },
+      "u": {
+        "median": 1.0054289470682871,
+        "mean": 1.0113094969911582,
+        "min": 1.0013745989036478,
+        "max": 1.06850985707217
+      },
+      "v": {
+        "median": 1.0016069533587473,
+        "mean": 1.00159959371664,
+        "min": 0.998224278210253,
+        "max": 1.0032593160449996
+      }
+    },
+    "gradient_rms_ratio": {
+      "p": {
+        "median": 1.4079736936360967,
+        "mean": 1.4140106119064633,
+        "min": 1.1378204434579997,
+        "max": 2.073615321739662
+      },
+      "u": {
+        "median": 1.458503018178249,
+        "mean": 1.5238961601480943,
+        "min": 1.1146194669691514,
+        "max": 2.138321936997158
+      },
+      "v": {
+        "median": 1.4095287659613738,
+        "mean": 1.3603626570955365,
+        "min": 1.0546490664662886,
+        "max": 1.5891233636871784
+      }
+    },
+    "divergence_absmean_native": {
+      "median": 31.854878141544667,
+      "mean": 42.517721503827694,
+      "min": 2.3375994580390387,
+      "max": 141.30845284406968
+    },
+    "divergence_absmean_fine": {
+      "median": 38.71753202032812,
+      "mean": 48.311905010183054,
+      "min": 3.525413653002924,
+      "max": 150.71320413664037
+    },
+    "divergence_absmean_ratio": {
+      "median": 1.1592755745163907,
+      "mean": 1.1974856235759885,
+      "min": 1.0628716617672858,
+      "max": 1.5081341847847265
+    }
+  }
+}

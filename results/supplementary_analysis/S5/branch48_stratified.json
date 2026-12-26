@@ -1,0 +1,35 @@
+{
+  "n_samples": 90,
+  "method": "Median split on per-sample physical quantity; Welch two-sample t-test on delta_near_minus_bulk (ratio_near - ratio_bulk).",
+  "stratifications": {
+    "solid_fraction": {
+      "median_split": 0.018829345703125,
+      "n_high": 45,
+      "n_low": 45,
+      "high_group_mean_ratio_near": 1.1447899629775513,
+      "low_group_mean_ratio_near": 1.1137826568986715,
+      "high_group_delta_near_bulk": 0.08763318474164362,
+      "low_group_delta_near_bulk": 0.06004517579190256,
+      "delta_high_minus_low": 0.027588008949741068,
+      "t_statistic": 2.2783180477846057,
+      "p_value": 0.025135678191781276,
+      "high_group_exceeds_low": true,
+      "significant_at_0.05": true
+    },
+    "abs_alpha": {
+      "median_split": 10.603354189507428,
+      "n_high": 45,
+      "n_low": 45,
+      "high_group_mean_ratio_near": 1.1566748526498716,
+      "low_group_mean_ratio_near": 1.1018977672263512,
+      "high_group_delta_near_bulk": 0.10490772190062268,
+      "low_group_delta_near_bulk": 0.042770638632923484,
+      "delta_high_minus_low": 0.0621370832676992,
+      "t_statistic": 5.8871930230927285,
+      "p_value": 7.031147755590941e-08,
+      "high_group_exceeds_low": true,
+      "significant_at_0.05": true
+    }
+  },
+  "any_significant_positive": true
+}

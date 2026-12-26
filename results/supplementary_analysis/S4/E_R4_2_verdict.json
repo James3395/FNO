@@ -1,0 +1,241 @@
+{
+  "n_seeds": 3,
+  "n_airfoils": 30,
+  "n_bootstrap": 10000,
+  "source": "仓库真实九臂逐样本指标归档（与正文 §4.7 同一评估 pass，seed0 full 居中近壁/远场 = 0.1408/0.1401）",
+  "p_centering": "p_c = p - mean_fluid(p) per sample before pressure region metrics",
+  "centering_invariance": "逐样本减去空间常数仅改变 k=0 直流项，因此 rel_l2_p_centered_hf 与 rel_l2_p_hf、rel_grad_p_centered 与 rel_grad_p 对每一算例、每一臂、每一种子严格相等。",
+  "controls": [
+    "fusion_coord",
+    "wo_multiscale"
+  ],
+  "metrics": {
+    "fusion_coord__rel_l2_p_centered_near": {
+      "deltas_by_seed": [
+        0.020116,
+        0.008331,
+        0.018643
+      ],
+      "mean_delta": 0.015697,
+      "all_same_sign": false,
+      "all_negative": false,
+      "max_airfoil_ci_width": 0.023542,
+      "airfoil_ci_excludes_zero_all_seeds": false,
+      "verdict": "mixed_or_inconclusive"
+    },
+    "fusion_coord__rel_l2_p_centered_bulk": {
+      "deltas_by_seed": [
+        0.020017,
+        0.002547,
+        0.013589
+      ],
+      "mean_delta": 0.012051,
+      "all_same_sign": false,
+      "all_negative": false,
+      "max_airfoil_ci_width": 0.032456,
+      "airfoil_ci_excludes_zero_all_seeds": false,
+      "verdict": "mixed_or_inconclusive"
+    },
+    "fusion_coord__rel_l2_p_centered_hf": {
+      "deltas_by_seed": [
+        -0.046275,
+        0.044382,
+        0.037036
+      ],
+      "mean_delta": 0.011714,
+      "all_same_sign": false,
+      "all_negative": false,
+      "max_airfoil_ci_width": 0.250972,
+      "airfoil_ci_excludes_zero_all_seeds": false,
+      "verdict": "mixed_or_inconclusive"
+    },
+    "fusion_coord__rel_grad_p_centered": {
+      "deltas_by_seed": [
+        -0.054166,
+        0.065386,
+        0.056426
+      ],
+      "mean_delta": 0.022549,
+      "all_same_sign": false,
+      "all_negative": false,
+      "max_airfoil_ci_width": 0.350576,
+      "airfoil_ci_excludes_zero_all_seeds": false,
+      "verdict": "mixed_or_inconclusive"
+    },
+    "fusion_coord__rel_l2_u_near": {
+      "deltas_by_seed": [
+        -0.008276,
+        -0.009693,
+        -0.010077
+      ],
+      "mean_delta": -0.009349,
+      "all_same_sign": true,
+      "all_negative": true,
+      "max_airfoil_ci_width": 0.014324,
+      "airfoil_ci_excludes_zero_all_seeds": true,
+      "verdict": "significant_advantage"
+    },
+    "fusion_coord__rel_l2_u_hf": {
+      "deltas_by_seed": [
+        -0.031369,
+        -0.035722,
+        -0.036406
+      ],
+      "mean_delta": -0.034499,
+      "all_same_sign": true,
+      "all_negative": true,
+      "max_airfoil_ci_width": 0.052429,
+      "airfoil_ci_excludes_zero_all_seeds": true,
+      "verdict": "significant_advantage"
+    },
+    "fusion_coord__rel_l2_v_near": {
+      "deltas_by_seed": [
+        0.00503,
+        -0.001956,
+        -0.003098
+      ],
+      "mean_delta": -8e-06,
+      "all_same_sign": false,
+      "all_negative": false,
+      "max_airfoil_ci_width": 0.017371,
+      "airfoil_ci_excludes_zero_all_seeds": false,
+      "verdict": "mixed_or_inconclusive"
+    },
+    "fusion_coord__rel_l2_v_hf": {
+      "deltas_by_seed": [
+        0.015093,
+        -0.002388,
+        -0.007389
+      ],
+      "mean_delta": 0.001772,
+      "all_same_sign": false,
+      "all_negative": false,
+      "max_airfoil_ci_width": 0.049085,
+      "airfoil_ci_excludes_zero_all_seeds": false,
+      "verdict": "mixed_or_inconclusive"
+    },
+    "wo_multiscale__rel_l2_p_centered_near": {
+      "deltas_by_seed": [
+        0.009052,
+        -0.011054,
+        0.012991
+      ],
+      "mean_delta": 0.003663,
+      "all_same_sign": false,
+      "all_negative": false,
+      "max_airfoil_ci_width": 0.032193,
+      "airfoil_ci_excludes_zero_all_seeds": false,
+      "verdict": "mixed_or_inconclusive"
+    },
+    "wo_multiscale__rel_l2_p_centered_bulk": {
+      "deltas_by_seed": [
+        0.009008,
+        -0.012239,
+        0.018101
+      ],
+      "mean_delta": 0.004957,
+      "all_same_sign": false,
+      "all_negative": false,
+      "max_airfoil_ci_width": 0.047132,
+      "airfoil_ci_excludes_zero_all_seeds": false,
+      "verdict": "mixed_or_inconclusive"
+    },
+    "wo_multiscale__rel_l2_p_centered_hf": {
+      "deltas_by_seed": [
+        -0.068127,
+        0.076132,
+        0.104663
+      ],
+      "mean_delta": 0.037556,
+      "all_same_sign": false,
+      "all_negative": false,
+      "max_airfoil_ci_width": 0.252994,
+      "airfoil_ci_excludes_zero_all_seeds": false,
+      "verdict": "mixed_or_inconclusive"
+    },
+    "wo_multiscale__rel_grad_p_centered": {
+      "deltas_by_seed": [
+        -0.079745,
+        0.094501,
+        0.139259
+      ],
+      "mean_delta": 0.051338,
+      "all_same_sign": false,
+      "all_negative": false,
+      "max_airfoil_ci_width": 0.367408,
+      "airfoil_ci_excludes_zero_all_seeds": false,
+      "verdict": "mixed_or_inconclusive"
+    },
+    "wo_multiscale__rel_l2_u_near": {
+      "deltas_by_seed": [
+        0.02207,
+        -0.013271,
+        -0.007132
+      ],
+      "mean_delta": 0.000556,
+      "all_same_sign": false,
+      "all_negative": false,
+      "max_airfoil_ci_width": 0.018532,
+      "airfoil_ci_excludes_zero_all_seeds": false,
+      "verdict": "mixed_or_inconclusive"
+    },
+    "wo_multiscale__rel_l2_u_hf": {
+      "deltas_by_seed": [
+        0.08365,
+        -0.037896,
+        -0.021093
+      ],
+      "mean_delta": 0.00822,
+      "all_same_sign": false,
+      "all_negative": false,
+      "max_airfoil_ci_width": 0.051952,
+      "airfoil_ci_excludes_zero_all_seeds": false,
+      "verdict": "mixed_or_inconclusive"
+    },
+    "wo_multiscale__rel_l2_v_near": {
+      "deltas_by_seed": [
+        0.016767,
+        -0.001659,
+        0.007651
+      ],
+      "mean_delta": 0.007586,
+      "all_same_sign": false,
+      "all_negative": false,
+      "max_airfoil_ci_width": 0.021173,
+      "airfoil_ci_excludes_zero_all_seeds": false,
+      "verdict": "mixed_or_inconclusive"
+    },
+    "wo_multiscale__rel_l2_v_hf": {
+      "deltas_by_seed": [
+        0.05031,
+        0.000195,
+        0.012542
+      ],
+      "mean_delta": 0.021016,
+      "all_same_sign": false,
+      "all_negative": false,
+      "max_airfoil_ci_width": 0.050201,
+      "airfoil_ci_excludes_zero_all_seeds": false,
+      "verdict": "mixed_or_inconclusive"
+    }
+  },
+  "centered_pressure_hf_and_gradient_target_met": false,
+  "velocity_advantages": {
+    "rel_l2_u_near": {
+      "deltas_by_seed": [
+        -0.008276,
+        -0.009693,
+        -0.010077
+      ],
+      "status": "established_from_S4"
+    },
+    "rel_l2_u_hf": {
+      "deltas_by_seed": [
+        -0.031369,
+        -0.035722,
+        -0.036406
+      ],
+      "status": "established_from_S4"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "alpha_deg": -18.38504766954937,
+  "separation_point_xc_upper": null,
+  "separation_point_xc_lower": null,
+  "reattachment_xc": null,
+  "bubble_length_xc": 0.0,
+  "is_fully_separated": false,
+  "cl_history_span": 0.0003100060063662722,
+  "cd_history_span": 0.0004399879003328731,
+  "residual_final": 4.18e-08,
+  "solver_note": "Wall shear tau_w remains positive along both surfaces (no sign change); flow stays attached at this negative incidence. Force history over the final 200 iterations is stationary; no oscillatory behavior observed.",
+  "separation_criterion": "Separation point is located where upper-surface wall shear stress tau_w changes sign from positive to negative along the chord (tau_w>0 attached, tau_w<0 reversed); reattachment is the downstream tau_w negative-to-positive crossing. If tau_w stays positive over the whole chord, separation_point_xc is set to null."
+}

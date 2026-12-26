@@ -1,0 +1,62 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.venv/
+venv/
+env/
+
+# ---- 模型权重（体积过大，单独存放于 D:\FNO_Airfoil_weights）----
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+
+# ---- 大型数组与压缩包 ----
+*.npz
+*.npy
+*.tar.gz
+*.zip
+
+# ---- 训练输出与日志 ----
+outputs/
+*.log
+logs/
+
+# ---- 临时文件（调试用，勿提交）----
+_*.txt
+_*.sh
+_*.py
+_*.tex
+_*.jsx
+_*.png
+_*.json
+_*.csv
+!__init__.py
+_*/
+tmp/
+temp/
+
+# ---- 本地稿件与临时产物（不纳入版本控制）----
+paper/
+一键重绘并编译PDF.bat
+
+# ---- 编辑器与系统 ----
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- LaTeX 中间产物 ----
+*.aux
+*.out
+*.toc
+*.synctex.gz
+*.fls
+*.fdb_latexmk
